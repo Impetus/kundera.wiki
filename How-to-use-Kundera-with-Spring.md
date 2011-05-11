@@ -127,3 +127,5 @@ public class KuneraService {
 ## Conclusion
 
 We've see how it's easy to work with Spring + Kundera via JPA. With almost no code we've managed in Spring Container a whole set of Cassandra operation like create new Columns, multiple types of queries to cassandra via HQL language.
+
+[[Home]]
