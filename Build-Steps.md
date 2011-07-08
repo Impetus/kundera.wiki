@@ -22,7 +22,8 @@ mvn eclipse:clean eclipse:eclipse
 
 ## Download Jar
 You can download latest Kundera jar from here:
-
+https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.1.jar
+___
 Some important FAQ about the build-
 
 * The unit tests use embedded cassandra server instance at port 9165
