@@ -13,7 +13,6 @@ git remote add origin git@github.com:<your github user ID>/Kundera.git
 git clone git@github.com:impetus-opensource/Kundera.git
 cd Kundera
 git checkout Kundera-2.0.1
-
 mvn clean install
 mvn eclipse:clean eclipse:eclipse
 
