@@ -4,6 +4,4 @@ Welcome to the Kundera wiki!
 
 * [[Maven Usage]]
 
-* [[How to use Kundera with Spring]]
-
-* A demo web application that uses Kundera for persisting and accessing data to Cassandra/ HBase/ MongoDB can be [found here](http://code.google.com/p/teamplan/).
+* Examples on using Kundera for persisting and accessing data to Cassandra/ HBase/ MongoDB can be [found here](http://github.com/impetus-opensource/Kundera-Examples).
