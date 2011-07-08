@@ -1,8 +1,8 @@
 Welcome to the Kundera wiki!
 
-* [[Basic Concepts]]
-
 * [[Get Kundera]]
+
+* [[Basic Concepts]]
 
 * [[Maven Usage]]
 
