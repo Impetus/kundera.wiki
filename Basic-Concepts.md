@@ -12,3 +12,4 @@ Kundera does not add any new annotation to the JPA set of annotations. Rather, i
 * The time to get started with Kundera is very less and you can journey ahead with Kundera, the usual JPA-way.
 * There is a uniformity in annotation set across all data-stores
 
+![Annotation Table](http://goo.gl/8f81S)
