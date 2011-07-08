@@ -6,14 +6,18 @@ You can either build Kundera from source code or directly download Kundera jar f
 ## Build From Source
 ### 1.Setup Git
 git config --global user.name "Your name"
+
 git config --global user.email <You email ID registered with Github>
 
 ### 2. Checkout and build
 git remote add origin git@github.com:<your github user ID>/Kundera.git
 git clone git@github.com:impetus-opensource/Kundera.git
 cd Kundera
+
 git checkout Kundera-2.0.1
+
 mvn clean install
+
 mvn eclipse:clean eclipse:eclipse
 
 ## Download Jar
