@@ -11,7 +11,9 @@ git config --global user.email <You email ID registered with Github>
 
 ### 2. Checkout and build
 git remote add origin git@github.com:<your github user ID>/Kundera.git
+
 git clone git@github.com:impetus-opensource/Kundera.git
+
 cd Kundera
 
 git checkout Kundera-2.0.1
