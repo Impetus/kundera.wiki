@@ -2,7 +2,7 @@ Welcome to the Kundera wiki!
 
 * [[Basic Concepts]]
 
-* [[Build Steps]]
+* [[Get Kundera]]
 
 * [[Maven Usage]]
 
