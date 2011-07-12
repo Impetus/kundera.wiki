@@ -30,14 +30,8 @@ Some important FAQ about the build-
 
 * The unit tests use embedded cassandra server instance at port 9165
 * The unit tests use their own storage-config.xml file in test/resources folder
-* The unit tests can be run on Externally running Cassandra server. However, do copy test's keyspace to storage-config.xml file and change the tests' setup method to comment out embedded mode and also correct the port to point to External cassandra server.
-* The pom.xml file contains system dependency link to 5 jar files copied in trunk/lib folder from Cassandra lib folder. The current trunk code supports cassandra version 0.6.1. Change/replace the jar files from your Cassandra installation in case of other versions and correct the entries in pom.xml file. The jar files are-
-  * apache-cassandra-0.6.1.jar
-  * clhm-production.jar
-  * high-scale-lib.jar
-  * libthrift.jar
-  * pelops.jar
-  * mongo-2.5.3.jar
+* The unit tests can be run on Externally running Cassandra server. What you need to do is modify persistence.xml to provide a property like 
+**<property name="server.config" value="$SERVER_PATH$/cassandra.yaml"/>**. Rest will be taken care by Kundera.
 
 
 [[Home]]
