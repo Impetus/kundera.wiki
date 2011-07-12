@@ -24,7 +24,7 @@ mvn eclipse:clean eclipse:eclipse (To generate eclipse project)
 
 ## Download Jar
 You can download latest Kundera jar from here:
-https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.1.jar
+"https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.1.jar":https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.1.jar
 
 ## Using Kundera with any maven project
  Step1:All you need to do is to point to kundera maven repository as given below **(under repositories section in your pom.xml)**:
