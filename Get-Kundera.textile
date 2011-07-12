@@ -54,7 +54,7 @@ ___
 Some important FAQ about the build-
 
 * The unit tests use embedded cassandra server instance at port 9165
-* The unit tests use their own storage-config.xml file in test/resources folder
+* In case to run test cases in embedded mode, you need to point your own cassandra.yaml in test/resources folder and it is not required to specfiy given below property in persistence provider.
 * The unit tests can be run on Externally running Cassandra server. What you need to do is modify persistence.xml to provide a property like 
 **<property name="server.config" value="$SERVER_PATH$/cassandra.yaml"/>**. Rest will be taken care by Kundera.
 
