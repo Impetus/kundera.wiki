@@ -1,1 +1,2 @@
-coming soon.
+In order to demonstrate Kundera's power, we'll use the below entities and write code for persisting them in our favourite data-stores.
+(Code for this example can be found at separate project:http://github.com/impetus-opensource/Kundera-Examples)
