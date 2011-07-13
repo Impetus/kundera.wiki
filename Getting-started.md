@@ -1,6 +1,8 @@
 In order to demonstrate Kundera's power, we'll make a twitter like application for persisting users and their tweets in our favorite data-stores.
 (Code for this example can be found at separate project: http://github.com/impetus-opensource/Kundera-Examples)
 
+# Data Model
+ coming soon...
 # Entities
 ## User
     import javax.persistence.CascadeType;
@@ -157,4 +159,137 @@ persistence.xml is the only file where you are required to put all your settings
 		</persistence-unit>	
 	</persistence>
 
- 
+# Twitter Service
+This service provides methods for reading and writing user details and their tweets.
+
+	import javax.persistence.EntityManager;
+	import javax.persistence.Query;
+	
+	//Other imports omitted	
+	public class TwitterService
+	{
+	    private EntityManager em;
+	    public TwitterService2(String persistenceUnitName)
+	    {
+	        if (em == null)
+	        {
+	            try
+	            {
+	                em = getEntityManager(persistenceUnitName);
+	            }
+	            catch (Exception e)
+	            {
+	                e.printStackTrace();
+	            }
+	        }
+	    }
+	    
+	    private EntityManager getEntityManager(String persistenceUnitName)
+	    {
+	        Configuration conf = new Configuration();
+	        return conf.getEntityManager(persistenceUnitName);
+	    }
+	
+	    public void close()
+	    {
+	        if (em != null)
+	        {
+	            em.close();
+	        }
+	    }	
+	    
+	    public void addUser(String userId, String name, String password, String relationshipStatus)
+	    {
+	        User user = new User(userId, name, password, relationshipStatus);
+	        em.persist(user);
+	    }	
+	    
+	    public void savePreference(String userId, Preference preference)
+	    {
+	        User user = em.find(User.class, userId);
+	        user.setPreference(preference);
+	        em.persist(user);
+	    }	
+	    
+	    public void addExternalLink(String userId, String linkType, String linkAddress)
+	    {
+	        User user = em.find(User.class, userId);
+	        user.addExternalLink(new ExternalLink(linkType, linkAddress));
+	
+	        em.persist(user);
+	    }	
+	    
+	    public void addTweet(String userId, String tweetBody, String device)
+	    {
+	        User user = em.find(User.class, userId);
+	        user.addTweet(new Tweet(tweetBody, device));
+	        em.persist(user);
+	    }	
+	    
+	    public void startFollowing(String userId, String friendUserId)
+	    {
+	        User user = em.find(User.class, userId);
+	        User friend = em.find(User.class, friendUserId);
+	
+	        user.addFriend(friend);
+	        em.persist(user);
+	
+	        friend.addFollower(user);
+	        em.persist(friend);
+	    }	
+	    
+	    public void addFollower(String userId, String followerUserId)
+	    {
+	        User user = em.find(User.class, userId);
+	        User follower = em.find(User.class, followerUserId);
+	
+	        user.addFollower(follower);
+	        em.persist(user);
+	    }	
+	    
+	    public List<Tweet> getAllTweets(String userId)
+	    {
+	        Query q = em.createQuery("select u from User u where u.userId =:userId");
+	        q.setParameter("userId", userId);
+	        List<User> users = q.getResultList();
+	        if (users == null || users.isEmpty())
+	        {
+	            return null;
+	        }
+	        else
+	        {
+	            return users.get(0).getTweets();
+	        }
+	    }	
+	    
+	    public List<User> getFollowers(String userId)
+	    {
+	        Query q = em.createQuery("select u from User u where u.userId =:userId");
+	        q.setParameter("userId", userId);
+	        List<User> users = q.getResultList();
+	        if (users == null || users.isEmpty())
+	        {
+	            return null;
+	        }
+	        return users.get(0).getFollowers(); 
+	    }	
+	    
+	    public List<Tweet> findTweetByBody(String tweetBody)
+	    {
+	        Query q = em.createQuery("select u.body from User u where u.body like :body");
+	        q.setParameter("body", tweetBody);
+	        List<Tweet> tweets = q.getResultList();
+	        return tweets;
+	    }	
+	    
+	    public List<Tweet> findTweetByDevice(String deviceName)
+	    {
+	        Query q = em.createQuery("select u.device from User u where u.device like :device");
+	        q.setParameter("device", deviceName);
+	        List<Tweet> tweets = q.getResultList();
+	        return tweets;
+	    }
+	}
+
+
+  
