@@ -110,3 +110,51 @@ In order to demonstrate Kundera's power, we'll make a twitter like application f
 
         //Constructors, getters and setters omitted
     }
+
+
+# Configuration
+persistence.xml is the only file where you are required to put all your settings. It should be put into META-INF folder under your classpath. In this example, we have put 3 persistence units named - twissandra, twibase and twingo for Cassandra, Hbase and MongoDB respectively. In our code example(to be explained next), you can use one of these persistence units and store/ retrieve your entities into your data-store interchangeably.
+
+	<persistence xmlns="http://java.sun.com/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		xsi:schemaLocation="http://java.sun.com/xml/ns/persistence
+		http://java.sun.com/xml/ns/persistence/persistence_1_0.xsd"
+		version="1.0">
+		<persistence-unit name="twissandra">
+			<provider>com.impetus.kundera.ejb.KunderaPersistence</provider>		
+			<properties>
+				<property name="server.config" value="/usr/local/cassandra/conf/cassandra.yaml"/>
+				<property name="kundera.nodes" value="localhost"/>
+				<property name="kundera.port" value="9165"/>
+				<property name="kundera.keyspace" value="Kundera-Examples"/>
+				<property name="kundera.dialect" value="cassandra"/>
+				<property name="kundera.client" value="Pelops"/>
+				<property name="kundera.cache.provider_class" value="com.impetus.kundera.cache.ehcache.EhCacheProvider"/>
+	            <property name="net.sf.ehcache.configurationResourceName" value="/ehcache-test.xml"/>  			
+			</properties>		
+		</persistence-unit>
+		<persistence-unit name="twibase">
+			<provider>com.impetus.kundera.ejb.KunderaPersistence</provider>		
+			<properties>
+				<property name="kundera.nodes" value="localhost"/>
+				<property name="kundera.port" value="9165"/>
+				<property name="kundera.keyspace" value="Kundera-Examples"/>
+				<property name="kundera.dialect" value="hbase"/>
+				<property name="kundera.client" value="Hbase"/>
+				<property name="kundera.cache.provider_class" value="com.impetus.kundera.cache.ehcache.EhCacheProvider"/>
+	            <property name="net.sf.ehcache.configurationResourceName" value="/ehcache-test.xml"/>		
+				
+			</properties>
+		</persistence-unit>
+	        <persistence-unit name="twingo">
+			<provider>com.impetus.kundera.ejb.KunderaPersistence</provider>		
+			<properties>
+				<property name="kundera.nodes" value="localhost"/>
+				<property name="kundera.port" value="27017"/>
+				<property name="kundera.keyspace" value="Kundera-Examples"/>
+				<property name="kundera.dialect" value="mongodb"/>
+				<property name="kundera.client" value="MongoDB"/>
+			</properties>
+		</persistence-unit>	
+	</persistence>
+
+ 
