@@ -43,7 +43,7 @@ In order to demonstrate Kundera's power, we'll make a twitter like application f
         @OneToMany(cascade = { CascadeType.ALL }, fetch = FetchType.EAGER)
         private Set<ExternalLink> externalLinks;
 
-        //Constructor, getters, setters go here    
+        //Constructors, getters and setters omitted
     }
 
 ## PersonalDetail
@@ -56,10 +56,57 @@ In order to demonstrate Kundera's power, we'll make a twitter like application f
         private String name;
         private String password;
         private String relationshipStatus;
-        //Constructors, getters and setters go here
+        //Constructors, getters and setters omitted
     }
 ## Tweet
-
+    import javax.persistence.Embeddable;
+    @Embeddable
+    public class Tweet
+    {
+        private String tweetId;
+        private String body;
+        private String device;
+        //Constructors, getters and setters omitted
+    }
 ## Preference
+    import javax.persistence.Column;
+    import javax.persistence.Entity;
+    import javax.persistence.Id;
+    import javax.persistence.Table;
+    @Entity
+    @Table(name = "preference", schema = "Kundera-Examples")
+    public class Preference
+    {
+        @Id
+        String preferenceId;
+
+        @Column(name = "website_theme")
+        String websiteTheme;
+
+        @Column(name = "privacy_level")
+        String privacyLevel; // 1, 2, 3
+
+        //Constructors, getters and setters omitted
+    }
 
 ## ExternalLink
+    import javax.persistence.Column;
+    import javax.persistence.Entity;
+    import javax.persistence.Id;
+    import javax.persistence.Table;
+
+    @Entity
+    @Table(name = "externalLinks", schema = "Kundera-Examples")
+    public class ExternalLink
+    {
+        @Id
+        private String extLinkId;
+
+        @Column(name = "link_type")
+        private String linkType;
+
+        @Column(name = "link_address")
+        private String linkAddress;
+
+        //Constructors, getters and setters omitted
+    }
