@@ -291,5 +291,57 @@ This service provides methods for reading and writing user details and their twe
 	    }
 	}
 
+# And finally...using Twitter Service
+	//Imports here
+	public class TwitterExample
+	{    
+	    public static void main(String[] args)
+	    {
+	        TwitterService service = new TwitterService("twissandra");
+	        
+	        //Add two users
+	        service.addUser("0001", "Amresh", "password1", "married");
+	        service.addUser("0002", "Saurabh", "password2", "single");
+	        
+	        //Save their preference
+	        service.savePreference("0001", new Preference("Motif", "2"));
+	        service.savePreference("0002", new Preference("High Contrast", "3"));
+	        
+	        //Add some external links 
+	        service.addExternalLink("0001", "Facebook", "http://facebook.com/coolnerd");
+	        service.addExternalLink("0001", "LinkedIn", "http://linkedin.com/in/devilmate");
+	        
+	        service.addExternalLink("0002", "GooglePlus", "http://plus.google.com/inviteme");
+	        service.addExternalLink("0002", "Yahoo", "http://yahoo.com/profiles/itsmeamry");   
+	        
+	        //Add two tweets for each
+	        service.addTweet("0001", "Here is my first tweet", "Web");
+	        service.addTweet("0001", "Here is my second tweet", "Mobile");
+	        
+	        service.addTweet("0002", "And here is first one from me", "Phone");
+	        service.addTweet("0002", "Another one from me", "text");
+	        
+	        //User 1 starts following user 2
+	        service.startFollowing("0001", "0002");
+	        
+	        //Print all tweets from user 1
+	        List<Tweet> tweetsUser1 = service.getAllTweets("0001");
+	        System.out.println(tweetsUser1);
+	        
+	        //Search tweets by body
+	        List<Tweet> user1Tweet = service.findTweetByBody("first tweet");
+	        List<Tweet> user2Tweet = service.findTweetByBody("first one from me");        
+	        System.out.println(user1Tweet);
+	        System.out.println(user2Tweet);
+	        
+	        //Search tweets by device
+	        List<Tweet> webTweets = service.findTweetByDevice("Web");
+	        List<Tweet> mobileTweets = service.findTweetByDevice("Mobile");
+	        System.out.println(webTweets);
+	        System.out.println(mobileTweets);
+	        
+	    }
+	}
+
 
   
