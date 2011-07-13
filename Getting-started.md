@@ -3,6 +3,15 @@ In order to demonstrate Kundera's power, we'll make a twitter like application f
 
 # Entities
 ## User
+    import javax.persistence.CascadeType;
+    import javax.persistence.Embedded;
+    import javax.persistence.Entity;
+    import javax.persistence.FetchType;
+    import javax.persistence.Id;
+    import javax.persistence.OneToMany;
+    import javax.persistence.OneToOne;
+    import javax.persistence.Table;
+
     @Entity
     @Table(name = "users", schema = "Kundera-Examples")
     public class User implements Serializable
@@ -38,7 +47,17 @@ In order to demonstrate Kundera's power, we'll make a twitter like application f
     }
 
 ## PersonalDetail
+    import javax.persistence.Embeddable;
 
+    @Embeddable
+    public class PersonalDetail
+    {
+        private String personalDetailId;
+        private String name;
+        private String password;
+        private String relationshipStatus;
+        //Constructors, getters and setters go here
+    }
 ## Tweet
 
 ## Preference
