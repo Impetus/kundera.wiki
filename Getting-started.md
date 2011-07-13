@@ -4,16 +4,13 @@ In order to demonstrate Kundera's power, we'll make a twitter like application f
 # Data Model
   Beauty of Kundera is that it persists same entity class differently as required by underline persistence store. So, while we'll use same entity for both column family and document based data-stores, our data model would be different for each. Shown below is data model that we use for Cassandra and MongoDB databases in this example.
 
+## Cassandra Data Model
+
 ![Cassandra Data Model](https://docs.google.com/uc?id=0B7bEs21Ugk11ZjliOTE5ZGMtZWJmNy00OTYzLWI4NjEtYmI4N2E2NjQ1YmIy&hl=en_US)
+## MongoDB Data Model
 
-*(Cassandra Data Model)*
+![MongoDB Data Model](https://docs.google.com/uc?id=0B7bEs21Ugk11MGE0NjRmZmYtNGI5ZS00ZjQ3LTkyZjYtZDZlYjE0YTBhYTdm&hl=en_US)
 
-
-
-
-
-
-*(MongoDB Data Model --- Coming Soon...)*
 # Entities
 ## User
     import javax.persistence.CascadeType;
