@@ -2,7 +2,7 @@ In order to demonstrate Kundera's power, we'll make a twitter like application f
 (Code for this example can be found at separate project: http://github.com/impetus-opensource/Kundera-Examples)
 
 # Data Model
-  Beauty of Kundera is that it persists same entity class differently as required by underline persistence store. So, while we'll use same entity for both column family and document based data-stores, our data model would be different for each. Shown below is data model that we use for Cassandra and MongoDB databases in this example.
+  Beauty of Kundera is that it persists same entity class differently as required by underline persistence store. So, while we'll use the same entity for both column family and document based data-stores, our data model would be a bit different for each. Shown below is data model that we use for Cassandra and MongoDB databases in this example.
 
 ## Cassandra Data Model
 
@@ -12,6 +12,17 @@ In order to demonstrate Kundera's power, we'll make a twitter like application f
 ![MongoDB Data Model](https://docs.google.com/uc?id=0B7bEs21Ugk11MGE0NjRmZmYtNGI5ZS00ZjQ3LTkyZjYtZDZlYjE0YTBhYTdm&hl=en_US)
 
 # Entities
+In this example, we'll use below entities:
+
+1. User - Top level entity for users of twitter like application
+2. Preference - User's website preference
+3. ExternalLink(s) - Web links added by user.
+
+Apart from these, we'll use these embedded objects (POJOs) within User entity. Embedded objects are persisted co-located with underlying entity by Kundera (just like relational databases wherein JPA specified that attributes of Embedded objects are persisted as column in the entity it is embedded)
+
+1. Personal Detail - User's personal details.
+2. Tweet(s) - List of messages tweeted by user.
+
 ## User
     import javax.persistence.CascadeType;
     import javax.persistence.Embedded;
