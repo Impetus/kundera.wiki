@@ -18,10 +18,13 @@ In this example, we'll use below entities:
 2. Preference - User's website preference
 3. ExternalLink(s) - Web links added by user.
 
-Apart from these, we'll use these embedded objects (POJOs) within User entity. Embedded objects are persisted co-located with underlying entity by Kundera (just like relational databases wherein JPA specified that attributes of Embedded objects are persisted as column in the entity it is embedded)
+Apart from these, we'll use these embedded objects (POJOs) within User entity. 
 
 1. Personal Detail - User's personal details.
 2. Tweet(s) - List of messages tweeted by user.
+
+Embedded objects are persisted co-located with underlying entity by Kundera (just like relational databases wherein JPA specifies that attributes of Embedded objects are persisted as column in the entity it is embedded)
+Entities added as relationships are persisted as separate column family/ document. Kundera maintains this relationship internally by adding additional column in parent entity for each relationship. 
 
 ## User
     import javax.persistence.CascadeType;
