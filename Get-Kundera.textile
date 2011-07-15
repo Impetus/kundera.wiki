@@ -18,7 +18,7 @@ You can either build Kundera from source code or directly download Kundera jar f
 
 **Download Jar**
 You can download latest Executable Kundera jar from here:
-"https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.1.jar":https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.1.jar
+"https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.1-jar-with-dependencies.jar":https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.1-jar-with-dependencies.jar
 
 **Using Kundera with any maven project**
 
