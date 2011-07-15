@@ -2,7 +2,7 @@ In order to demonstrate Kundera's power, we'll make a twitter like application f
 (Code for this example can be found at separate project: http://github.com/impetus-opensource/Kundera-Examples)
 
 # Data Model
-  Beauty of Kundera is that it persists same entity class differently as required by underline persistence store. So, while we'll use the same entity for both column family and document based data-stores, our data model would be a bit different for each. Shown below is data model that we use for Cassandra and MongoDB databases in this example.
+  Beauty of Kundera is that it persists same entity class differently as required by underline persistence store. So, in our example the same entity (with same set of annotations) will be used to persist in different data-models supported by column family (Cassandra) or document data-store(MongoDB). Shown below is data model that we use for Cassandra and MongoDB databases in this example.
 
 ## Cassandra Data Model
 
