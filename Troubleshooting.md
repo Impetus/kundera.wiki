@@ -113,3 +113,51 @@ Caused by: java.lang.ClassNotFoundException: org.xerial.snappy.SnappyException
         ... 12 more
 
 **Solution:** If you are using cassandra as standalone server, solandra requires snappy-1.0.1-rc4.jar for integration with cassandra. Put snappy-1.0.1-rc4.jar into <cassandra home>/lib folder and restart cassandra.
+
+**3. I get the following exception while starting Cassandra.**
+ERROR 12:35:26,804 Exception encountered during startup.
+java.lang.ExceptionInInitializerError
+        at lucandra.VIntType.getString(VIntType.java:35)
+        at org.apache.cassandra.db.Column.getString(Column.java:223)
+        at org.apache.cassandra.db.marshal.AbstractType.getColumnsString(AbstractType.j
+ava:135)
+        at org.apache.cassandra.db.ColumnFamily.toString(ColumnFamily.java:359)
+        at org.apache.commons.lang.ObjectUtils.toString(ObjectUtils.java:241)
+        at org.apache.commons.lang.StringUtils.join(StringUtils.java:3073)
+        at org.apache.commons.lang.StringUtils.join(StringUtils.java:3133)
+        at org.apache.cassandra.db.commitlog.CommitLog.recover(CommitLog.java:269)
+        at org.apache.cassandra.db.commitlog.CommitLog.recover(CommitLog.java:156)
+        at org.apache.cassandra.service.AbstractCassandraDaemon.setup(AbstractCassandra
+Daemon.java:175)
+        at org.apache.cassandra.service.AbstractCassandraDaemon.activate(AbstractCassan
+draDaemon.java:317)
+        at org.apache.cassandra.thrift.CassandraDaemon.main(CassandraDaemon.java:79)
+Caused by: java.lang.NullPointerException
+        at java.util.Properties$LineReader.readLine(Properties.java:418)
+        at java.util.Properties.load0(Properties.java:337)
+        at java.util.Properties.load(Properties.java:325)
+        at lucandra.CassandraUtils.<clinit>(CassandraUtils.java:78)
+        ... 12 more
+Exception encountered during startup.
+java.lang.ExceptionInInitializerError
+        at lucandra.VIntType.getString(VIntType.java:35)
+        at org.apache.cassandra.db.Column.getString(Column.java:223)
+        at org.apache.cassandra.db.marshal.AbstractType.getColumnsString(AbstractType.j
+ava:135)
+        at org.apache.cassandra.db.ColumnFamily.toString(ColumnFamily.java:359)
+        at org.apache.commons.lang.ObjectUtils.toString(ObjectUtils.java:241)
+        at org.apache.commons.lang.StringUtils.join(StringUtils.java:3073)
+        at org.apache.commons.lang.StringUtils.join(StringUtils.java:3133)
+        at org.apache.cassandra.db.commitlog.CommitLog.recover(CommitLog.java:269)
+        at org.apache.cassandra.db.commitlog.CommitLog.recover(CommitLog.java:156)
+        at org.apache.cassandra.service.AbstractCassandraDaemon.setup(AbstractCassandra
+Daemon.java:175)
+        at org.apache.cassandra.service.AbstractCassandraDaemon.activate(AbstractCassan
+draDaemon.java:317)
+        at org.apache.cassandra.thrift.CassandraDaemon.main(CassandraDaemon.java:79)
+Caused by: java.lang.NullPointerException
+        at java.util.Properties$LineReader.readLine(Properties.java:418)
+        at java.util.Properties.load0(Properties.java:337)
+        at java.util.Properties.load(Properties.java:325)
+        at lucandra.CassandraUtils.<clinit>(CassandraUtils.java:78)
+        ... 12 more
