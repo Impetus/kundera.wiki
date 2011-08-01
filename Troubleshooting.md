@@ -115,6 +115,7 @@ Caused by: java.lang.ClassNotFoundException: org.xerial.snappy.SnappyException
 **Solution:** If you are using cassandra as standalone server, solandra requires snappy-1.0.1-rc4.jar for integration with cassandra. Put snappy-1.0.1-rc4.jar into <cassandra home>/lib folder and restart cassandra.
 
 **3. I get the following exception while starting Cassandra.**
+
 ERROR 12:35:26,804 Exception encountered during startup.
 java.lang.ExceptionInInitializerError
         at lucandra.VIntType.getString(VIntType.java:35)
@@ -161,3 +162,5 @@ Caused by: java.lang.NullPointerException
         at java.util.Properties.load(Properties.java:325)
         at lucandra.CassandraUtils.<clinit>(CassandraUtils.java:78)
         ... 12 more
+
+**Solution:**
