@@ -221,4 +221,6 @@ Caused by: java.lang.ClassNotFoundException: org.apache.lucene.search.FieldCache
         ... 13 more
 
 **Solution:** Solandra internally uses lucene core library and complains while starting cassandra if it can't find one. Copy lucene-core-3.2.0.jar distributed as dependency with Kundera into <Cassandra Home>/lib to overcome the issue
+
+
 [[Home]]
