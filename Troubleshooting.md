@@ -59,3 +59,56 @@ tor.java:681)
 
 Solution: Kundera uses Solandra for indexing entity fields. If you are using standalone Cassandra server, solandra requires that you put solandra Jar into Cassandra lib folder. So, you have to put solandra-UNKNOWN.jar file (found in Kundera dependency) into <cassandra home>/lib folder.
 
+1. I get the following exception while starting Cassandra.
+ERROR 12:33:57,365 Exception encountered during startup.
+java.lang.NoClassDefFoundError: org/xerial/snappy/SnappyException
+        at lucandra.VIntType.getString(VIntType.java:35)
+        at org.apache.cassandra.db.Column.getString(Column.java:223)
+        at org.apache.cassandra.db.marshal.AbstractType.getColumnsString(AbstractType.j
+ava:135)
+        at org.apache.cassandra.db.ColumnFamily.toString(ColumnFamily.java:359)
+        at org.apache.commons.lang.ObjectUtils.toString(ObjectUtils.java:241)
+        at org.apache.commons.lang.StringUtils.join(StringUtils.java:3073)
+        at org.apache.commons.lang.StringUtils.join(StringUtils.java:3133)
+        at org.apache.cassandra.db.commitlog.CommitLog.recover(CommitLog.java:269)
+        at org.apache.cassandra.db.commitlog.CommitLog.recover(CommitLog.java:156)
+        at org.apache.cassandra.service.AbstractCassandraDaemon.setup(AbstractCassandra
+Daemon.java:175)
+        at org.apache.cassandra.service.AbstractCassandraDaemon.activate(AbstractCassan
+draDaemon.java:317)
+        at org.apache.cassandra.thrift.CassandraDaemon.main(CassandraDaemon.java:79)
+Caused by: java.lang.ClassNotFoundException: org.xerial.snappy.SnappyException
+        at java.net.URLClassLoader$1.run(URLClassLoader.java:202)
+        at java.security.AccessController.doPrivileged(Native Method)
+        at java.net.URLClassLoader.findClass(URLClassLoader.java:190)
+        at java.lang.ClassLoader.loadClass(ClassLoader.java:307)
+        at sun.misc.Launcher$AppClassLoader.loadClass(Launcher.java:301)
+        at java.lang.ClassLoader.loadClass(ClassLoader.java:248)
+        ... 12 more
+Exception encountered during startup.
+java.lang.NoClassDefFoundError: org/xerial/snappy/SnappyException
+        at lucandra.VIntType.getString(VIntType.java:35)
+        at org.apache.cassandra.db.Column.getString(Column.java:223)
+        at org.apache.cassandra.db.marshal.AbstractType.getColumnsString(AbstractType.j
+ava:135)
+        at org.apache.cassandra.db.ColumnFamily.toString(ColumnFamily.java:359)
+        at org.apache.commons.lang.ObjectUtils.toString(ObjectUtils.java:241)
+        at org.apache.commons.lang.StringUtils.join(StringUtils.java:3073)
+        at org.apache.commons.lang.StringUtils.join(StringUtils.java:3133)
+        at org.apache.cassandra.db.commitlog.CommitLog.recover(CommitLog.java:269)
+        at org.apache.cassandra.db.commitlog.CommitLog.recover(CommitLog.java:156)
+        at org.apache.cassandra.service.AbstractCassandraDaemon.setup(AbstractCassandra
+Daemon.java:175)
+        at org.apache.cassandra.service.AbstractCassandraDaemon.activate(AbstractCassan
+draDaemon.java:317)
+        at org.apache.cassandra.thrift.CassandraDaemon.main(CassandraDaemon.java:79)
+Caused by: java.lang.ClassNotFoundException: org.xerial.snappy.SnappyException
+        at java.net.URLClassLoader$1.run(URLClassLoader.java:202)
+        at java.security.AccessController.doPrivileged(Native Method)
+        at java.net.URLClassLoader.findClass(URLClassLoader.java:190)
+        at java.lang.ClassLoader.loadClass(ClassLoader.java:307)
+        at sun.misc.Launcher$AppClassLoader.loadClass(Launcher.java:301)
+        at java.lang.ClassLoader.loadClass(ClassLoader.java:248)
+        ... 12 more
+
+Solution: If you are using cassandra as standalone server, solandra requires snappy-1.0.1-rc4.jar for integration with cassandra. Put snappy-1.0.1-rc4.jar into <cassandra home>/lib folder and restart cassandra.
