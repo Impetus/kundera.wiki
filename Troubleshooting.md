@@ -263,7 +263,7 @@ Caused by: InvalidRequestException(why:no keyspace has been specified)
 	at org.scale7.cassandra.pelops.Operand.tryOperation(Operand.java:82)
 	... 27 more
 
-**Solution:** If you are using Cassandra as standalone server, you need to create you keyspaces and column families before persisting/ accessing data. 
+**Solution:** If you are using Cassandra as standalone server, you need to create your keyspaces and column families before persisting/ accessing data. 
 
 
 [[Home]]
