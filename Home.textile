@@ -2,7 +2,7 @@ Welcome to the Kundera wiki!
 
 [[Kundera Releases]]
 
-[[Get Kundera]]
+[[Download Kundera]]
 
 [[Basic Concepts]]
 
