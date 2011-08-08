@@ -1,5 +1,17 @@
-The latest release is 2.0.2. If you're just starting out, download the jar from https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.2-jar-with-dependencies.jar.
+***Latest stable release:***
+
+[Kundera 2.0.3](https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.3-jar-with-dependencies.jar)
+
+If you're just starting out, download the [latest stable release jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.3-jar-with-dependencies.jar), and add to your project.
 
 If you want to build from source (for 2.0.1 and 2.0.2), pull the branch 2.0.1 from https://github.com/impetus-opensource/Kundera
 
 Development Branch is 2.0.3
+
+
+***Older Releases:***
+
+[Kundera 2.0.2](https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.2-jar-with-dependencies.jar)
+
+[Kundera 2.0.1](https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.1-jar-with-dependencies.jar)
+
