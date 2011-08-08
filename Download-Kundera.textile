@@ -11,14 +11,14 @@ You can either build Kundera from source code or directly download Kundera jar f
       git remote add origin git@github.com:<your github user ID>/Kundera.git
       git clone git@github.com:impetus-opensource/Kundera.git
       cd Kundera
-      git checkout Kundera-2.0.1
+      git checkout Kundera-2.0.3
       mvn clean install/mvn clean install -Dmaven.test.skip=true(**In case mongo server is not running on your machine on
       specified port in your persistence.xml**)
       mvn eclipse:clean eclipse:eclipse (**generate eclipse project**)
 
 **Download Jar**
 You can download latest Executable Kundera jar from here:
-"https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.2-jar-with-dependencies.jar":https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.2-jar-with-dependencies.jar
+"https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.3-jar-with-dependencies.jar":https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.3-jar-with-dependencies.jar
 
 **Using Kundera with any maven project**
 
@@ -46,7 +46,7 @@ You can download latest Executable Kundera jar from here:
 <dependency>
    <groupId>com.impetus</groupId>
    <artifactId>kundera</artifactId>
-   <version>2.0.1</version>
+   <version>2.0.3</version>
 </dependency></code></pre>
 
 
