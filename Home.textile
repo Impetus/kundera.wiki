@@ -2,6 +2,8 @@ Welcome to the Kundera wiki!
 
 [[Kundera Releases]]
 
+[[Setup Kundera with standalone Cassandra:]]
+
 [[Download Kundera]]
 
 [[Basic Concepts]]
