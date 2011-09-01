@@ -1,4 +1,4 @@
-# **Build steps**
+#**Build steps**
 kundera uses maven as build tool, so build process is not at all difficult.
 
 You can either build Kundera from source code or directly download Kundera jar from github.
