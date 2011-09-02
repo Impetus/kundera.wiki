@@ -14,3 +14,4 @@ Development Branch is 2.0.3, Check out the examples site! https://github.com/imp
 
 [Kundera 2.0.1](https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.1-jar-with-dependencies.jar)
 
+### You can join discussion group at kundera-discuss@googlegroups.com
