@@ -50,8 +50,9 @@ Entities added as relationships are persisted as separate column family/ documen
         @Embedded
         private PersonalDetail personalDetail;
 
-        // Embedded collection, will persist co-located
-        @Embedded
+        // Element collection, will persist co-located
+        @ElementCollection
+        @CollectionTable(name = "tweeted")
         private List<Tweet> tweets;
 
         // One to many, will be persisted separately
