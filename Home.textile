@@ -4,13 +4,13 @@ Welcome to the Kundera wiki!
 
 [[Getting Started in 5 minutes]]
 
-[[Kundera Releases]]
+[[Basic Concepts]]
 
-[[Setup Kundera with standalone Cassandra:]]
+[[Kundera Releases]]
 
 [[Download Kundera]]
 
-[[Basic Concepts]]
+[[Setup Kundera with standalone Cassandra:]]
 
 [[Sample Codes and Examples]]
 
