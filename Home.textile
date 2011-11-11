@@ -1,5 +1,7 @@
 Welcome to the Kundera wiki!
 
+[[Quick Start]]
+
 [[Kundera Releases]]
 
 [[Setup Kundera with standalone Cassandra:]]
