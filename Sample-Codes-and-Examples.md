@@ -6,7 +6,12 @@ Visit: https://github.com/impetus-opensource/Kundera-Examples
 2. Picture sharing application using Kundera ([Pickr](https://github.com/impetus-opensource/Kundera-Examples/wiki/Pickr))
 
 
-### Amresh's MongoDB Blog
+### Amresh's Blogs
 [Working with MongoDB using Kundera](http://xamry.wordpress.com/2011/05/02/working-with-mongodb-using-kundera/)
+
+### Vivek's Blogs
+[Cassandra Play :Kundera ORM](http://mevivs.wordpress.com/2011/07/12/cassandra-play-kundera-orm/)
+
+
 
 [[Home]]
