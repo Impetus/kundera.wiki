@@ -7,6 +7,6 @@ Visit: https://github.com/impetus-opensource/Kundera-Examples
 
 
 ## Amresh's MongoDB Blog
-
+[Working with MongoDB using Kundera](http://xamry.wordpress.com/2011/05/02/working-with-mongodb-using-kundera/)
 
 [[Home]]
