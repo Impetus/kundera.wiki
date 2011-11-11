@@ -10,7 +10,7 @@ Welcome to the Kundera wiki!
 
 [[Basic Concepts]]
 
-[[Sample Code and Examples]]
+[[Sample Codes and Examples]]
 
 [[Troubleshooting]]
 
