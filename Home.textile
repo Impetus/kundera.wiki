@@ -1,5 +1,7 @@
 Welcome to the Kundera wiki!
 
+[[Introduction]]
+
 [[Getting Started in 5 minutes]]
 
 [[Kundera Releases]]
