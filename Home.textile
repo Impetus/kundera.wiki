@@ -1,6 +1,6 @@
 Welcome to the Kundera wiki!
 
-[[Quick Start]]
+[[Getting Started in 5 minutes]]
 
 [[Kundera Releases]]
 
