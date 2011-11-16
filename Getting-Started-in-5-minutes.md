@@ -6,8 +6,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
 ## Download and include Kundera Jar
    You can either download Kundera jar [from here](https://github.com/impetus-opensource/Kundera/wiki/Kundera-releases) or from maven repository by including below code snippet into you pom.xml. 
 
-**Using Kundera with any maven project**
-Step1:All you need to do is to point to kundera maven repository as given below **(under repositories section in your pom.xml)**:
+*** Repository section***
 <pre><code><repository>
    <id>kundera-missing</id>
    <name>Kundera Public Missing Resources Repository</name>
@@ -25,8 +24,7 @@ Step1:All you need to do is to point to kundera maven repository as given below 
    <url>http://mvn.riptano.com/content/repositories/public</url>
 </repository></code></pre>
 
- Step 2:
- Add dependency for Kundera (as given below) **under dependencies section**
+*** Dependency section***
 <pre><code>
 <dependency>
    <groupId>com.impetus</groupId>
