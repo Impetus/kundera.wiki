@@ -150,7 +150,7 @@ Type 'quit;' or 'exit;' to quit.
 </code>
 </pre>
 
-* Run this program. If it throws any error, check our "troubleshooting":https://github.com/impetus-opensource/Kundera/wiki/Troubleshooting section. If you are stuck somewhere, you can raise your issue on kundera-discuss@googlegroups.com.
+* Run this program. If it throws any error, check our "troubleshooting":https://github.com/impetus-opensource/Kundera/wiki/Troubleshooting section. If you are stuck somewhere, you can raise your issue on kundera-discuss@googlegroups.com or "here":https://github.com/impetus-opensource/Kundera/issues
 
 <pre>
 <code>
