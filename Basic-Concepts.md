@@ -4,7 +4,7 @@
 * Entity classes must be annotated with  @Entity
 * Entity classes must be annotated with @Table with name and schema attributes to specify table name and schema name respectively. (Table and schema may have different meaning in different datastores)
 * Entity classes must have a default no-argument constructor.
-* Each entity must have a field annotation with @Id. This will be persisted as row key.
+* Each entity must have a field annotated with @Id. This will be persisted as row key.
 * @Id field must of String type. 
 * There must be 1 and only 1 @Id per entity.
 * All fields annotated with @Embedded and @ElementCollection are stored within the table. e.g. Super column(s) in cassandra and nested document(s) in MongoDB.
