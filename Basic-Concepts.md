@@ -26,6 +26,12 @@ Kundera does not add any new annotation to the JPA set of annotations. Rather, i
     6. javax.persistence.ElementCollection
     7. javax.persistence.CollectionTable
     8. javax.persistence.Embeddable
+    9. javax.persistence.OneToOne
+    10. javax.persistence.OneToMany
+    11. javax.persistence.ManyToOne
+    12. javax.persistence.ManyToMany
+ 
+           ...and so on.
 
 ![Annotation Table](https://docs.google.com/uc?id=0B7bEs21Ugk11NmEyMTg0NmMtMWE0MS00MzQxLWJkNWMtOThjZTI3MTRjODQ4&hl=en_US)
 
