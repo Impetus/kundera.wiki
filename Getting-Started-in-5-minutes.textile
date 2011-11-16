@@ -135,7 +135,7 @@ public class User
 
 h2. Moment of Truth!
 
-Create Keyspace and Column family in cassandra
+* Create Keyspace and Column family in cassandra
 
 <pre>
 <code>
@@ -149,6 +149,8 @@ Type 'quit;' or 'exit;' to quit.
 [default@KunderaExamples]create column family users;
 </code>
 </pre>
+
+* Run this program. If it throws any error, check our "troubleshooting":https://github.com/impetus-opensource/Kundera/wiki/Troubleshooting section. If you are stuck somewhere, you can raise your issue on kundera-discuss@googlegroups.com.
 
 <pre>
 <code>
@@ -176,7 +178,7 @@ public class KunderaExample
 </code>
 </pre>
 
-Run this program. If it throws any error, check our "troubleshooting":https://github.com/impetus-opensource/Kundera/wiki/Troubleshooting section. 
+
 Validate the persisted data from cassandra-cli.
 
 <pre>
