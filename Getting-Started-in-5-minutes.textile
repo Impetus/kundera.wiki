@@ -8,6 +8,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
 
 * Repository Section:
 
+<pre>
 <code>
 <repository>
    <id>kundera-missing</id>
@@ -23,12 +24,13 @@ We are going to give an example on persisting an object into Cassandra. But you 
 <repository>
    <id>riptano</id>
    <name>riptano</name>
-   <url>http://mvn.riptano.com/content/repositories/public</url>
+   <url></url>
 </repository>
 </code>
-
+</pre>
 * Dependency Section:
 
+<pre>
 <code>
 <dependency>
    <groupId>com.impetus</groupId>
@@ -36,7 +38,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
    <version>2.0.3</version>
 </dependency>
 </code>
-
+</pre>
 ## Write Entity class
 
 ## Write persistence.xml file
