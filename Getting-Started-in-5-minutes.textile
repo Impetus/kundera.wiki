@@ -8,6 +8,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
 
 * Repository Section:
 
+<code>
 <repository>
    <id>kundera-missing</id>
    <name>Kundera Public Missing Resources Repository</name>
@@ -24,15 +25,17 @@ We are going to give an example on persisting an object into Cassandra. But you 
    <name>riptano</name>
    <url>http://mvn.riptano.com/content/repositories/public</url>
 </repository>
+</code>
 
 * Dependency Section:
 
-==<dependency>
+<code>
+<dependency>
    <groupId>com.impetus</groupId>
    <artifactId>kundera</artifactId>
    <version>2.0.3</version>
-</dependency>==
-
+</dependency>
+</code>
 
 ## Write Entity class
 
