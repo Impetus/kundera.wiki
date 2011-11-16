@@ -17,18 +17,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
      <enabled>true</enabled>
    </snapshots>
 </repository>
-<repository>
-   <id>riptano</id>
-   <name>riptano</name>
-   <url>http://mvn.riptano.com/content/repositories/public</url>
-</repository>
 
-
-<dependency>
-   <groupId>com.impetus</groupId>
-   <artifactId>kundera</artifactId>
-   <version>2.0.3</version>
-</dependency>
 
 ## Write Entity class
 
