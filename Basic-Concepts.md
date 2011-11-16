@@ -1,18 +1,28 @@
 # ***Basic Concepts***
 
 ## Rules
-* Entity classes must have a default no-argument constructor.
 * Entity classes must be annotated with  @Entity
-* Each entity must have a field annotation with @Id
+* Entity classes must be annotated with @Table with name and schema attributes to specify table name and schema name respectively. (Table and schema may have different meaning in different datastores)
+* Entity classes must have a default no-argument constructor.
+* Each entity must have a field annotation with @Id. This will be persisted as row key.
 * @Id field must of String type. 
 * There must be 1 and only 1 @Id per entity.
+* All fields annotated with @Embedded and @ElementCollection are stored within the table. e.g. Super column(s) in cassandra and nested document(s) in MongoDB.
+* Fields annotated with @Embedded and @ElementCollection must be a class annotated with @Embeddable with their class definition. (The JPA way!)
+* Relationship entities annotated with @OneToOne, @OneToMany etc must be another entity class. (All above rules apply to them). They are stored as separate tables and foreign keys are maintained by kundera. (we'll get to that later)
+
 
 ## Annotations
 Kundera does not add any new annotation to the JPA set of annotations. Rather, it gives new meaning to existing ones so that:
 
 * The time to get started with Kundera is very less and you can journey ahead with Kundera, the usual JPA-way.
 * There is a uniformity in annotation set across all data-stores
+* List of annotations used by Kundera:
+  1. javax.persistence.Entity
+  2. javax.persistence.Table
 
 ![Annotation Table](https://docs.google.com/uc?id=0B7bEs21Ugk11NmEyMTg0NmMtMWE0MS00MzQxLWJkNWMtOThjZTI3MTRjODQ4&hl=en_US)
+
+
 
 [[Home]]
