@@ -135,6 +135,21 @@ public class User
 
 h2. Moment of Truth!
 
+Create Keyspace and Column family in cassandra
+
+<pre>
+<code>
+amresh@impetus-ubuntu:/usr/local/apache-cassandra-0.8.2/bin$ ./cassandra-cli --host localhost --port 9160
+Connected to: "Test Cluster" on localhost/9160
+Welcome to the Cassandra CLI.
+Type 'help;' or '?' for help.
+Type 'quit;' or 'exit;' to quit.
+[default@unknown]create keyspace KunderaExamples;
+[default@unknown]use KunderaExamples;
+[default@KunderaExamples]create column family users;
+</code>
+</pre>
+
 <pre>
 <code>
 import javax.persistence.EntityManager;
@@ -161,8 +176,16 @@ public class KunderaExample
 </code>
 </pre>
 
+Run this program. If it throws any error, check our "troubleshooting":https://github.com/impetus-opensource/Kundera/wiki/Troubleshooting section. 
+Validate the persisted data from cassandra-cli.
 
-
+<pre>
+<code>
+[default@unknown] use KunderaExamples;
+Authenticated to keyspace: KunderaExamples
+[default@KunderaExamples] list users;
+</code>
+</pre>
 
 
 [[Home]]
