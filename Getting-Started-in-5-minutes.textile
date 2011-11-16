@@ -179,7 +179,7 @@ public class KunderaExample
 </pre>
 
 
-Validate the persisted data from cassandra-cli.
+* Validate the persisted data from cassandra-cli.
 
 <pre>
 <code>
