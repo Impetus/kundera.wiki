@@ -43,9 +43,32 @@ h2. Download and include Kundera Jar
 </code>
 </pre>
 
+h2. Write persistence.xml file
+
+<pre>
+<code>
+<persistence xmlns="http://java.sun.com/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://java.sun.com/xml/ns/persistence
+	http://java.sun.com/xml/ns/persistence/persistence_2_0.xsd"
+	version="2.0">
+	<persistence-unit name="twissandra">
+		<provider>com.impetus.kundera.KunderaPersistence</provider>		
+		<properties>			
+			<property name="kundera.nodes" value="localhost"/>
+			<property name="kundera.port" value="9160"/>
+			<property name="kundera.keyspace" value="KunderaExamples"/>
+			<property name="kundera.dialect" value="cassandra"/>
+			<property name="kundera.client" value="Pelops"/>
+			<property name="kundera.cache.provider.class" value="com.impetus.kundera.cache.ehcache.EhCacheProvider"/>
+            <property name="kundera.cache.config.resource" value="/ehcache-test.xml"/>   				
+		</properties>		
+	</persistence-unit>
+</code>
+</pre>
+
 h2. Write Entity class
 
-h2. Write persistence.xml file
+
 
 
 h2. Moment of Truth!
