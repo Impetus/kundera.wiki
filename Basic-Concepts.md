@@ -17,9 +17,15 @@ Kundera does not add any new annotation to the JPA set of annotations. Rather, i
 
 * The time to get started with Kundera is very less and you can journey ahead with Kundera, the usual JPA-way.
 * There is a uniformity in annotation set across all data-stores
-* List of annotations used by Kundera:
-  1. javax.persistence.Entity
-  2. javax.persistence.Table
+* Some major annotations used by Kundera:
+    1. javax.persistence.Entity
+    2. javax.persistence.Table
+    3. javax.persistence.Id
+    4. javax.persistence.Column
+    5. javax.persistence.Embedded
+    6. javax.persistence.ElementCollection
+    7. javax.persistence.CollectionTable
+    8. javax.persistence.Embeddable
 
 ![Annotation Table](https://docs.google.com/uc?id=0B7bEs21Ugk11NmEyMTg0NmMtMWE0MS00MzQxLWJkNWMtOThjZTI3MTRjODQ4&hl=en_US)
 
