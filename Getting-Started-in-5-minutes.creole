@@ -27,11 +27,11 @@ We are going to give an example on persisting an object into Cassandra. But you 
 
 * Dependency Section:
 
-<dependency>
-   <groupId>com.impetus</groupId>
-   <artifactId>kundera</artifactId>
-   <version>2.0.3</version>
-</dependency>
+{{{<dependency>}}}
+{{{   <groupId>com.impetus</groupId>}}}
+{{{   <artifactId>kundera</artifactId>}}}
+{{{   <version>2.0.3</version>}}}
+{{{</dependency>}}}
 
 
 ## Write Entity class
