@@ -7,24 +7,27 @@ We are going to give an example on persisting an object into Cassandra. But you 
    You can either download Kundera jar [from here](https://github.com/impetus-opensource/Kundera/wiki/Kundera-releases) or from maven repository by including below code snippet into you pom.xml. 
 
 * Repository Section:
-<pre><code>
+<pre>
+<code>
 <repository>
-   <id>kundera-missing</id>
-   <name>Kundera Public Missing Resources Repository</name>
-   <url>http://kundera.googlecode.com/svn/maven2/maven-missing-resources</url>
-   <releases>
-     <enabled>true</enabled>
-   </releases>
-   <snapshots>
-     <enabled>true</enabled>
-   </snapshots>
+	<id>kundera-missing</id>
+	<name>Kundera Public Missing Resources Repository</name>
+	<url>http://kundera.googlecode.com/svn/maven2/maven-missing-resources
+	</url>
+	<releases>
+		<enabled>true</enabled>
+	</releases>
+	<snapshots>
+		<enabled>true</enabled>
+	</snapshots>
 </repository>
 <repository>
-   <id>riptano</id>
-   <name>riptano</name>
-   <url>http://mvn.riptano.com/content/repositories/public</url>
+	<id>riptano</id>
+	<name>riptano</name>
+	<url>http://mvn.riptano.com/content/repositories/public</url>
 </repository>
-</code></pre>
+</code>
+</pre>
 
 * Dependency Section:
 <pre><code>
