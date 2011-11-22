@@ -14,7 +14,7 @@ You can either build Kundera from source code or directly download Kundera jar f
       (OR using https: git clone https://github.com/impetus-opensource/Kundera)
       cd Kundera
       git checkout Kundera-2.0.3
-      mvn clean install/mvn clean install -Dmaven.test.skip=true(**In case mongo server is not running on your machine on
+      mvn clean install/mvn clean install -Dmaven.test.skip=true (**In case mongo server is not running on your machine on
       specified port in your persistence.xml**)
       mvn eclipse:clean eclipse:eclipse (**generate eclipse project**)
 
@@ -51,38 +51,11 @@ You can download latest Executable Kundera jar from here:
    <version>2.0.3</version>
 </dependency></code></pre>
 
-**Cassandra specific configuration**
-Kundera uses Solandra for indexing entities into Cassandra data-store. If you are using Kundera for persisiting data into existing standalone Cassandra server, you'll need to make some configuration changes into Cassandra in order for solandra to work correctly. We have made a simple utility to accomplish this. Follow these simple steps:
-
-1. Set CASSANDRA_HOME environment variable to Cassandra install location
-2. Download this Jar file to your machine 
-https://github.com/downloads/impetus-opensource/Kundera/kunderaConfigurator.jar
-3. Change to the directory where this jar file is saved and run the below command:
-java -jar kunderaConfigurator.jar
-
-You'll see an output similar to the one shown below:
-<pre><code>
-Downloaded Successfully.
-File name:"solandra-UNKNOWN.jar"
-No ofbytes :140339
-Downloaded Successfully.
-File name:"libthrift-r917130.jar"
-No ofbytes :146949
-Downloaded Successfully.
-File name:"snakeyaml-1.6.jar"
-No ofbytes :232121
-Downloaded Successfully.
-File name:"solandra.properties"
-No ofbytes :1403
-</code>
-</pre>
-
 **Some important FAQ about the build:**
 
 * The unit tests use embedded cassandra server instance at port 9165
-* In case to run test cases in embedded mode, you need to point your own cassandra.yaml in test/resources folder and it is not required to specfiy given below property in persistence provider.
-* The unit tests can be run on Externally running Cassandra server. What you need to do is modify persistence.xml to provide a property like 
-**<property name="server.config" value="$SERVER_PATH$/cassandra.yaml"/>**. Rest will be taken care by Kundera.
+* In order to run test cases in embedded mode, you need to point your own cassandra.yaml in test/resources folder.
+* The unit tests can be run on Externally running Cassandra server.
 
 
 [[Home]]
