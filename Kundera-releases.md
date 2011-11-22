@@ -6,7 +6,7 @@ If you're just starting out, download the [latest stable release jar](https://gi
 
 If you want to build from source (for 2.0.1 and 2.0.2), pull the branch 2.0.1 from https://github.com/impetus-opensource/Kundera
 
-Development Branch is 2.0.3, Check out the examples site! https://github.com/impetus-opensource/Kundera-Examples
+Development Branch is 2.0.4, Check out the examples site! https://github.com/impetus-opensource/Kundera-Examples
 
 ***Older Releases:***
 
