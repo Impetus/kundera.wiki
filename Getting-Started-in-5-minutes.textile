@@ -1,4 +1,4 @@
-We are going to give an example on persisting an object into Cassandra. But you are free to choose your own favourite data-store. [HBase and MongoDB are the only other two options in Kundera as of now :(  ]
+We are going to give an example on persisting an object into Cassandra. But you are free to choose your own favourite data-store. (HBase and MongoDB are other two options in Kundera as of now.)
 
 h2. Set up Cassandra server
 
