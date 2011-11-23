@@ -10,7 +10,8 @@
 
 **A:** JPA is very easy to use and most of the people coming from Java EE world are already familiar with it. Another benefit is - code that developers are required to write is the same irrespective of underlying datastore. So switching between datastores is as easy as changing settings in a configuration file. Moreover, Learning JPA-QL is easy which makes it simple to perform operations over NoSQL databases.
 
-**Q:** I am amazed at the ease of use Kundera provides. But I clueless whether it will give good performance in my enterprise application. Your throughts?
+**Q:** I am amazed at the ease of use Kundera provides. But I clueless whether it will give good performance in my enterprise application. Your thoughts?
+
 **A:** Kundera performance numbers are pretty close to what Pelops, Hector and other similar libraries provide. We tested Kundera with a million record and it worked well. You can test Kundera yourself (and we would love if you share your performance numbers with us). We are in the process of publishing performance numbers.
 
 
