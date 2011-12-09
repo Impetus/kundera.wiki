@@ -13,14 +13,13 @@ You can either build Kundera from source code or directly download Kundera jar f
       git clone git@github.com:impetus-opensource/Kundera.git
       (OR using https: git clone https://github.com/impetus-opensource/Kundera)
       cd Kundera
-      git checkout Kundera-2.0.3
-      mvn clean install/mvn clean install -Dmaven.test.skip=true (**In case mongo server is not running on your machine on
-      specified port in your persistence.xml**)
+      git checkout Kundera-2.0.4
+      mvn clean install/mvn clean install -Dmaven.test.skip=true (For skipping test cases because they will fail if server is not running)
       mvn eclipse:clean eclipse:eclipse (**generate eclipse project**)
 
 **Download Jar**
 You can download latest Executable Kundera jar from here:
-"https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.3-jar-with-dependencies.jar":https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.3-jar-with-dependencies.jar
+"https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.4-jar-with-dependencies.jar":https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.4-jar-with-dependencies.jar
 
 **Using Kundera with any maven project**
 
@@ -51,11 +50,6 @@ You can download latest Executable Kundera jar from here:
    <version>2.0.3</version>
 </dependency></code></pre>
 
-**Some important FAQ about the build:**
-
-* The unit tests use embedded cassandra server instance at port 9165
-* In order to run test cases in embedded mode, you need to point your own cassandra.yaml in test/resources folder.
-* The unit tests can be run on Externally running Cassandra server.
 
 
 [[Home]]
