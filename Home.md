@@ -10,8 +10,6 @@ Welcome to the Kundera wiki!
 
 [[Download Kundera]]
 
-[[Setup Kundera with standalone Cassandra:]]
-
 [[Sample Codes and Examples]]
 
 [[Troubleshooting]]
