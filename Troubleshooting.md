@@ -1,4 +1,4 @@
-**1. I get the following exception while starting Cassandra.**
+**1. I get the following exception while starting Cassandra.** (Applicable for version prior to 2.0.4)
 
 ERROR 12:29:45,253 Exception encountered during startup.
 java.lang.RuntimeException: Could not inflate CFMetaData for {"keyspace": "L", "name":
@@ -59,7 +59,7 @@ tor.java:681)
 
 **Solution:** Kundera uses Solandra for indexing entity fields. If you are using standalone Cassandra server, solandra requires that you put solandra Jar into Cassandra lib folder. So, you have to put solandra-UNKNOWN.jar file (found in Kundera dependency) into <cassandra home>/lib folder.
 
-**2. I get the following exception while starting Cassandra.**
+**2. I get the following exception while starting Cassandra.** (Applicable for version prior to 2.0.4)
 
 ERROR 12:33:57,365 Exception encountered during startup.
 java.lang.NoClassDefFoundError: org/xerial/snappy/SnappyException
@@ -114,7 +114,7 @@ Caused by: java.lang.ClassNotFoundException: org.xerial.snappy.SnappyException
 
 **Solution:** If you are using cassandra as standalone server, solandra requires snappy-1.0.1-rc4.jar for integration with cassandra. Put snappy-1.0.1-rc4.jar into <cassandra home>/lib folder and restart cassandra.
 
-**3. I get the following exception while starting Cassandra.**
+**3. I get the following exception while starting Cassandra.** (Applicable for version prior to 2.0.4)
 
 ERROR 12:35:26,804 Exception encountered during startup.
 java.lang.ExceptionInInitializerError
@@ -165,7 +165,7 @@ Caused by: java.lang.NullPointerException
 
 **Solution:** This happens when solandra is not able to read solandra.properties file. To overcome this problem, copy solandra.properties shipped with Kundera source to <cassandra home>/conf and restart Cassandra.
 
-**4. I get the following exception while starting Cassandra.**
+**4. I get the following exception while starting Cassandra.** (Applicable for version prior to 2.0.4)
 
 ERROR 15:30:45,401 Exception encountered during startup.
 java.lang.NoClassDefFoundError: org/apache/lucene/search/FieldCache
