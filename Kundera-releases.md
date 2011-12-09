@@ -2,7 +2,7 @@
 
 [Kundera 2.0.4](https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.4-jar-with-dependencies.jar)
 
-If you're just starting out, download the [latest stable release jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.3-jar-with-dependencies.jar), and add to your project.
+If you're just starting out, download the [latest stable release jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.4-jar-with-dependencies.jar), and add to your project.
 
 If you want to build from source, pull the branch from https://github.com/impetus-opensource/Kundera
 
