@@ -31,6 +31,7 @@ Kundera does not add any new annotation to the JPA set of annotations. Rather, i
     10. javax.persistence.OneToMany
     11. javax.persistence.ManyToOne
     12. javax.persistence.ManyToMany
+    13. javax.persistence.JoinColumn
  
            ...and so on.
 
