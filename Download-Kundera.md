@@ -1,9 +1,6 @@
-**Build steps**
-kundera uses maven as build tool, so build process is not at all difficult.
+Kundera uses maven as build tool, so build process is not at all difficult. You can either build Kundera from source code or directly download Kundera jar from github.
 
-You can either build Kundera from source code or directly download Kundera jar from github.
-
-* Build From Source
+h2. Build From Source
     **1. Setup Git**
        git config --global user.name "Your user name"
        git config --global user.email "You email ID registered with Github"
@@ -17,13 +14,13 @@ You can either build Kundera from source code or directly download Kundera jar f
       mvn clean install/mvn clean install -Dmaven.test.skip=true (For skipping test cases because they will fail if server is not running)
       mvn eclipse:clean eclipse:eclipse (**generate eclipse project**)
 
-**Download Jar:**
+h2. Download Jar
 
 You can download latest Executable Kundera jar from here:
 
 "https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.4-jar-with-dependencies.jar":https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.4-jar-with-dependencies.jar
 
-**Using Kundera with any maven project:**
+h2. Using Kundera with any maven project
 
 Step1:All you need to do is to point to kundera maven repository as given below **(under repositories section in your pom.xml)**:
 
