@@ -1,18 +1,32 @@
-We are going to give an example on persisting an object into Cassandra. But you are free to choose your own favourite data-store. (HBase and MongoDB are other two options in Kundera as of now.)
+Kundera uses maven as build tool, so build process is not at all difficult. You can either build Kundera from source code or directly download Kundera jar from github.
 
-h2. Set up Cassandra server
+h2. Build From Source
+    1. Setup Git**
+       git config --global user.name "Your user name"
+       git config --global user.email "You email ID registered with Github"
+    2. Checkout and build**
+      git init
+      git remote add origin git@github.com:<your github user ID>/Kundera.git
+      git clone git@github.com:impetus-opensource/Kundera.git
+      (OR using https: git clone https://github.com/impetus-opensource/Kundera)
+      cd Kundera
+      git checkout Kundera-2.0.4
+      mvn clean install/mvn clean install -Dmaven.test.skip=true (For skipping test cases because they will fail if server is not running)
+      mvn eclipse:clean eclipse:eclipse (generate eclipse project)
 
-   We're not going to delve into this as we assume you already have Cassandra server up and running on your machine. If not, there is a "pretty good link":http://wiki.apache.org/cassandra/GettingStarted to help you out. (This example assumes your cassandra server version is 0.8.x)
+h2. Download Jar
 
-h2. Download and include Kundera Jar
+You can download latest Executable Kundera jar from here:
 
-   You can either download Kundera jar "from here":https://github.com/impetus-opensource/Kundera/wiki/Kundera-releases or from maven repository by including below code snippet into you pom.xml. 
+"https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.4-jar-with-dependencies.jar":https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.4-jar-with-dependencies.jar
 
-*Repository Section:*
+h2. Using Kundera with any maven project
+
+Step1:All you need to do is to point to kundera maven repository as given below (under repositories section in your pom.xml):
 
 <pre>
 <code>
-<repository>
+ <repository>
    <id>kundera-missing</id>
    <name>Kundera Public Missing Resources Repository</name>
    <url>http://kundera.googlecode.com/svn/maven2/maven-missing-resources</url>
@@ -31,163 +45,17 @@ h2. Download and include Kundera Jar
 </code>
 </pre>
 
-*Dependency Section:*
-
-<pre>
-<code>
-<dependency>
+ Step 2:
+ Add dependency for Kundera (as given below) under dependencies section
+ <pre>
+ <code>
+ <dependency>
    <groupId>com.impetus</groupId>
    <artifactId>kundera</artifactId>
    <version>2.0.3</version>
-</dependency>
-</code>
-</pre>
-
-h2. Write persistence.xml file
-
-<pre>
-<code>
-<persistence xmlns="http://java.sun.com/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-	xsi:schemaLocation="http://java.sun.com/xml/ns/persistence
-	http://java.sun.com/xml/ns/persistence/persistence_2_0.xsd"
-	version="2.0">
-	<persistence-unit name="cassandra_pu">
-		<provider>com.impetus.kundera.KunderaPersistence</provider>		
-		<properties>			
-			<property name="kundera.nodes" value="localhost"/>
-			<property name="kundera.port" value="9160"/>
-			<property name="kundera.keyspace" value="KunderaExamples"/>
-			<property name="kundera.dialect" value="cassandra"/>
-			<property name="kundera.client" value="Pelops"/>
-			<property name="kundera.cache.provider.class" value="com.impetus.kundera.cache.ehcache.EhCacheProvider"/>
-            <property name="kundera.cache.config.resource" value="/ehcache-test.xml"/>   				
-		</properties>		
-	</persistence-unit>
-</code>
-</pre>
-
-h2. Write Entity class
-
-<pre>
-<code>
-import javax.persistence.Column;
-import javax.persistence.Entity;
-import javax.persistence.Id;
-import javax.persistence.Table;
-
-@Entity
-@Table(name = "users", schema = "KunderaExamples")
-public class User 
-{
-    @Id
-    private String userId;
-    
-    @Column(name="first_name")
-    private String firstName;
-    
-    @Column(name="last_name")
-    private String lastName;
-    
-    @Column(name="city")
-    private String city;    
-
-    public User()
-    {
-    }
-
-    public String getUserId()
-    {
-        return userId;
-    }
-    public void setUserId(String userId)
-    {
-        this.userId = userId;
-    }
-    public String getFirstName()
-    {
-        return firstName;
-    }
-    public void setFirstName(String firstName)
-    {
-        this.firstName = firstName;
-    }
-    public String getLastName()
-    {
-        return lastName;
-    }
-    public void setLastName(String lastName)
-    {
-        this.lastName = lastName;
-    }
-    public String getCity()
-    {
-        return city;
-    }
-    public void setCity(String city)
-    {
-        this.city = city;
-    } 
-}
-</pre>
-</code>
-
-
-
-h2. Moment of Truth!
-
-* Create Keyspace and Column family in cassandra
-
-<pre>
-<code>
-amresh@impetus-ubuntu:/usr/local/apache-cassandra-0.8.2/bin$ ./cassandra-cli --host localhost --port 9160
-Connected to: "Test Cluster" on localhost/9160
-Welcome to the Cassandra CLI.
-Type 'help;' or '?' for help.
-Type 'quit;' or 'exit;' to quit.
-[default@unknown]create keyspace KunderaExamples;
-[default@unknown]use KunderaExamples;
-[default@KunderaExamples]create column family users;
-</code>
-</pre>
-
-* Run this program. If it throws any error, check our "troubleshooting":https://github.com/impetus-opensource/Kundera/wiki/Troubleshooting section. If you are stuck somewhere, you can raise your issue on kundera-discuss@googlegroups.com or "here":https://github.com/impetus-opensource/Kundera/issues
-
-<pre>
-<code>
-import javax.persistence.EntityManager;
-import javax.persistence.EntityManagerFactory;
-import javax.persistence.Persistence;
-
-public class KunderaExample
-{
-    public static void main(String[] args)
-    {
-        User user = new User();
-        user.setUserId("0001");
-        user.setFirstName("John");
-        user.setLastName("Smith");
-        user.setCity("London");
-        
-        EntityManagerFactory emf = Persistence.createEntityManagerFactory("cassandra_pu");
-        EntityManager em = emf.createEntityManager();
-        
-        em.persist(user);
-        em.close();        
-    }
-}
-</code>
-</pre>
-
-
-* Validate the persisted data from cassandra-cli.
-
-<pre>
-<code>
-[default@unknown] use KunderaExamples;
-Authenticated to keyspace: KunderaExamples
-[default@KunderaExamples] list users;
-</code>
-</pre>
+ </dependency>
+ </code>
+ </pre>
 
 
 [[Home]]
