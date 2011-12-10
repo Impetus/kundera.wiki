@@ -38,6 +38,11 @@ All you need to do is to point to kundera maven repository as given below (under
 Add dependency for Kundera (as given below) under dependencies section
 ```
  <dependency>
+   <groupId>com.impetus.core</groupId>
+   <artifactId>kundera-core</artifactId>
+   <version>2.0.4</version>
+ </dependency>
+ <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-cassandra</artifactId>
    <version>2.0.4</version>
