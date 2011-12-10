@@ -26,6 +26,11 @@ We are going to give an example on persisting an object into Cassandra. But you 
 
 ```
 <dependency>
+   <groupId>com.impetus.core</groupId>
+   <artifactId>kundera-core</artifactId>
+   <version>2.0.4</version>
+ </dependency>
+<dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-cassandra</artifactId>
    <version>2.0.4</version>
