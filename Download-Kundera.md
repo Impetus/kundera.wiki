@@ -35,7 +35,7 @@ All you need to do is to point to kundera maven repository as given below (under
 
 ### Dependency Section
 
-Add dependency for Kundera (as given below) under dependencies section
+Add dependency for Kundera (as given below) under dependencies section. (Include dependency related to datastore you are using. kundera-core is required in all cases.)
 ```
  <dependency>
    <groupId>com.impetus.core</groupId>
