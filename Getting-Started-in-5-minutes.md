@@ -39,6 +39,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
 
 ## Write persistence.xml file
 
+Make sure to put it undera META-INF folder in your classpath.
 ```
 <persistence xmlns="http://java.sun.com/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xsi:schemaLocation="http://java.sun.com/xml/ns/persistence
@@ -134,7 +135,11 @@ Type 'help;' or '?' for help.
 Type 'quit;' or 'exit;' to quit.
 [default@unknown]create keyspace KunderaExamples;
 [default@unknown]use KunderaExamples;
-[default@KunderaExamples]create column family users;
+[default@KunderaExamples]create column family users with comparator=UTF8Type and default_validation_class=UTF8Type and key_validation_class=UTF8Type;
+
+81852270-2374-11e1-0000-242d50cf1fdd
+Waiting for schema agreement...
+... schemas agree across the cluster
 ```
 
 ### Run below program.
@@ -173,10 +178,12 @@ Authenticated to keyspace: KunderaExamples
 [default@KunderaExamples] list users;
 Using default limit of 100
 -------------------
-RowKey: 30303031
-=> (column=63697479, value=4c6f6e646f6e, timestamp=1323547563041)
-=> (column=66697273745f6e616d65, value=4a6f686e, timestamp=1323547563041)
-=> (column=6c6173745f6e616d65, value=536d697468, timestamp=1323547563041)
+RowKey: 0001
+=> (column=city, value=London, timestamp=1323551942371)
+=> (column=first_name, value=John, timestamp=1323551942371)
+=> (column=last_name, value=Smith, timestamp=1323551942371)
+
+1 Row Returned.
 ```
 
 
