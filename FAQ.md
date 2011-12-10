@@ -16,4 +16,18 @@
 **A:** Kundera performance numbers are pretty close to what Pelops, Hector and other similar libraries provide. We tested Kundera with a million records and it worked well. You can test Kundera yourself (and we would love if you share your performance numbers with us). We are in the process of publishing our performance results.
 
 
+**Q:** What do you mean by "Cross-datastore persistence"?
+
+**A:** Glad you asked. We love to talk about it. Cross-datastore persistence is a unique and powerful feature added to Kundera. It enables you to perform CRUD operations on related entities to be persisted into different datastores, with a single method call.
+Take for instance a case of Photographer who has many albums which in turn have many photos.
+
+```
+              (1-M)                  (1-M)
+Photographer --------->    Album   --------->   Photo
+(MySQL)                 (Cassandra)            (HBase)
+
+```
+
+With Kundera, all you need to do is create entity classes and define relationships. With entity class, you specify which datastore it is going to be persisted into. And that's it. You call one persist method of EntityManager and it persists all related entities into their corresponding datastores. Find, remove and JPA queries work in a similar way.
+
 [[Home]]
