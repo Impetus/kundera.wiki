@@ -187,6 +187,12 @@ Validate the persisted data from cassandra-cli.
 [default@unknown] use KunderaExamples;
 Authenticated to keyspace: KunderaExamples
 [default@KunderaExamples] list users;
+Using default limit of 100
+-------------------
+RowKey: 30303031
+=> (column=63697479, value=4c6f6e646f6e, timestamp=1323547563041)
+=> (column=66697273745f6e616d65, value=4a6f686e, timestamp=1323547563041)
+=> (column=6c6173745f6e616d65, value=536d697468, timestamp=1323547563041)
 </code>
 </pre>
 
