@@ -119,7 +119,7 @@ public class User
 
 ## Moment of Truth!
 
-Create Keyspace and Column family in cassandra
+### Create Keyspace and Column family in cassandra
 
 ```
 amresh@impetus-ubuntu:/usr/local/apache-cassandra-0.8.2/bin$ ./cassandra-cli --host localhost --port 9160
@@ -132,7 +132,9 @@ Type 'quit;' or 'exit;' to quit.
 [default@KunderaExamples]create column family users;
 ```
 
-Run this program. If it throws any error, check our [Troubleshooting](https://github.com/impetus-opensource/Kundera/wiki/Troubleshooting) section. If you are stuck somewhere, you can raise your issue on kundera-discuss@googlegroups.com or [here](https://github.com/impetus-opensource/Kundera/issues).
+### Run below program.
+
+If it throws any error, check our [Troubleshooting](https://github.com/impetus-opensource/Kundera/wiki/Troubleshooting) section. If you are stuck somewhere, you can raise your issue on kundera-discuss@googlegroups.com or [here](https://github.com/impetus-opensource/Kundera/issues).
 
 ```
 import javax.persistence.EntityManager;
@@ -158,7 +160,7 @@ public class KunderaExample
 }
 ```
 
-Validate the persisted data from cassandra-cli.
+### Validate the persisted data from cassandra-cli
 
 ```
 [default@unknown] use KunderaExamples;
