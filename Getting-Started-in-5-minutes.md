@@ -36,9 +36,9 @@ h2. Download and include Kundera Jar
 <pre>
 <code>
 <dependency>
-   <groupId>com.impetus</groupId>
-   <artifactId>kundera</artifactId>
-   <version>2.0.3</version>
+   <groupId>com.impetus.client</groupId>
+   <artifactId>kundera-cassandra</artifactId>
+   <version>2.0.4</version>
 </dependency>
 </code>
 </pre>
@@ -76,7 +76,7 @@ import javax.persistence.Id;
 import javax.persistence.Table;
 
 @Entity
-@Table(name = "users", schema = "KunderaExamples")
+@Table(name = "users", schema = "KunderaExamples@cassandra_pu")
 public class User 
 {
     @Id
