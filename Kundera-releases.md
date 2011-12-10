@@ -2,7 +2,7 @@
 
 ### Kundera 2.0.4:
 
-Kundera is divided into 4 modules. Each module corresponds to a datastore and has its own jar. Depending upon your requirement, you can download and use them:
+Kundera is divided into 4 modules. Each module corresponds to a datastore and has its own jar. Depending upon your requirement, you can download and include them into your java project:
 
 [kundera-cassandra-2.0.4](https://github.com/downloads/impetus-opensource/Kundera/kundera-cassandra-2.0.4-jar-with-dependencies.jar)
 
