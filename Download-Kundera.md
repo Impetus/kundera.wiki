@@ -1,31 +1,20 @@
 Kundera uses maven as build tool, so build process is not at all difficult. You can download Kundera packaged jar, use it in your maven project or build from source.
 
-h2. Build From Source
-    1. Setup Git**
-       git config --global user.name "Your user name"
-       git config --global user.email "You email ID registered with Github"
-    2. Checkout and build**
-      git init
-      git remote add origin git@github.com:<your github user ID>/Kundera.git
-      git clone git@github.com:impetus-opensource/Kundera.git
-      (OR using https: git clone https://github.com/impetus-opensource/Kundera)
-      cd Kundera
-      git checkout Kundera-2.0.4
-      mvn clean install/mvn clean install -Dmaven.test.skip=true (For skipping test cases because they will fail if server is not running)
-      mvn eclipse:clean eclipse:eclipse (generate eclipse project)
+## Download Jars
+Depending upon underlying data-store(s) you are using in your application, you can download Kundera dependency jars from here:
 
-h2. Download Jar
+1. [kundera-cassandra-2.0.4-jar-with-dependencies.jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-cassandra-2.0.4-jar-with-dependencies.jar)
+2. [kundera-hbase-2.0.4-jar-with-dependencies.jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-hbase-2.0.4-jar-with-dependencies.jar)
+3. [kundera-mongo-2.0.4-jar-with-dependencies.jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-mongo-2.0.4-jar-with-dependencies.jar)
+4. [kundera-rdbms-2.0.4-jar-with-dependencies.jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-rdbms-2.0.4-jar-with-dependencies.jar)
 
-You can download latest Executable Kundera jar from here:
+## Using Kundera with any maven project
 
-"https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.4-jar-with-dependencies.jar":https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.4-jar-with-dependencies.jar
+### Repository Section
 
-h2. Using Kundera with any maven project
+All you need to do is to point to kundera maven repository as given below (under repositories section in your pom.xml):
 
-Step1:All you need to do is to point to kundera maven repository as given below (under repositories section in your pom.xml):
-
-<pre>
-<code>
+```
  <repository>
    <id>kundera-missing</id>
    <name>Kundera Public Missing Resources Repository</name>
@@ -42,20 +31,54 @@ Step1:All you need to do is to point to kundera maven repository as given below 
    <name>riptano</name>
    <url>http://mvn.riptano.com/content/repositories/public</url>
 </repository>
-</code>
-</pre>
+```
 
- Step 2:
- Add dependency for Kundera (as given below) under dependencies section
- <pre>
- <code>
+### Dependency Section
+
+Add dependency for Kundera (as given below) under dependencies section
+```
  <dependency>
-   <groupId>com.impetus</groupId>
-   <artifactId>kundera</artifactId>
-   <version>2.0.3</version>
+   <groupId>com.impetus.client</groupId>
+   <artifactId>kundera-cassandra</artifactId>
+   <version>2.0.4</version>
  </dependency>
- </code>
- </pre>
+ <dependency>
+   <groupId>com.impetus.client</groupId>
+   <artifactId>kundera-hbase</artifactId>
+   <version>2.0.4</version>
+ </dependency>
+ <dependency>
+   <groupId>com.impetus.client</groupId>
+   <artifactId>kundera-mongo</artifactId>
+   <version>2.0.4</version>
+ </dependency>
+ <dependency>
+   <groupId>com.impetus.client</groupId>
+   <artifactId>kundera-rdbms</artifactId>
+   <version>2.0.4</version>
+ </dependency>
+```
+
+## Build From Source
+
+### Setup Git
+
+```
+git config --global user.name "Your user name"
+git config --global user.email "You email ID registered with Github"
+```
+### Checkout and build
+
+```
+git init
+git remote add origin git@github.com:<your github user ID>/Kundera.git
+git clone git@github.com:impetus-opensource/Kundera.git
+(OR using https: git clone https://github.com/impetus-opensource/Kundera)
+cd Kundera
+git checkout Kundera-2.0.4
+mvn clean install/mvn clean install -Dmaven.test.skip=true (For skipping test cases because they will fail if server is not running)
+mvn eclipse:clean eclipse:eclipse (generate eclipse project)
+```
 
 
 [[Home]]
