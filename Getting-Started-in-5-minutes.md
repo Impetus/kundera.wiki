@@ -1,14 +1,14 @@
 We are going to give an example on persisting an object into Cassandra. But you are free to choose your own favourite data-store. (HBase and MongoDB are other two options in Kundera as of now.)
 
-### Set up Cassandra server
+## Set up Cassandra server
 
    We're not going to delve into this as we assume you already have Cassandra server up and running on your machine. If not, there is a [pretty good link](http://wiki.apache.org/cassandra/GettingStarted) to help you out. (This example assumes your cassandra server version is 0.8.x)
 
-### Download and include Kundera Jar
+## Download and include Kundera Jar
 
    You can either download Kundera jar [from here](https://github.com/impetus-opensource/Kundera/wiki/Kundera-releases) or from maven repository by including below code snippet into you pom.xml. 
 
-*Repository Section:*
+### Repository Section:
 
 <pre>
 <code>
@@ -31,7 +31,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
 </code>
 </pre>
 
-*Dependency Section:*
+### Dependency Section:
 
 <pre>
 <code>
@@ -43,7 +43,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
 </code>
 </pre>
 
-h2. Write persistence.xml file
+## Write persistence.xml file
 
 <pre>
 <code>
@@ -66,7 +66,7 @@ h2. Write persistence.xml file
 </code>
 </pre>
 
-h2. Write Entity class
+## Write Entity class
 
 <pre>
 <code>
@@ -133,9 +133,9 @@ public class User
 
 
 
-h2. Moment of Truth!
+## Moment of Truth!
 
-* Create Keyspace and Column family in cassandra
+Create Keyspace and Column family in cassandra
 
 <pre>
 <code>
@@ -150,7 +150,7 @@ Type 'quit;' or 'exit;' to quit.
 </code>
 </pre>
 
-* Run this program. If it throws any error, check our "troubleshooting":https://github.com/impetus-opensource/Kundera/wiki/Troubleshooting section. If you are stuck somewhere, you can raise your issue on kundera-discuss@googlegroups.com or "here":https://github.com/impetus-opensource/Kundera/issues
+Run this program. If it throws any error, check our "troubleshooting":https://github.com/impetus-opensource/Kundera/wiki/Troubleshooting section. If you are stuck somewhere, you can raise your issue on kundera-discuss@googlegroups.com or "here":https://github.com/impetus-opensource/Kundera/issues
 
 <pre>
 <code>
@@ -179,7 +179,7 @@ public class KunderaExample
 </pre>
 
 
-* Validate the persisted data from cassandra-cli.
+Validate the persisted data from cassandra-cli.
 
 <pre>
 <code>
