@@ -63,6 +63,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
             <property name="kundera.cache.config.resource" value="/ehcache-test.xml"/>   				
 		</properties>		
 	</persistence-unit>
+</persistence>
 </code>
 </pre>
 
