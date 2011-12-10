@@ -4,9 +4,13 @@ Kundera 2.0.4:
 Kundera is divided into 4 modules. Each module corresponds to a datastore and has its own jar. Depending upon your requirement, you can download and use them:
 
 [kundera-cassandra-2.0.4](https://github.com/downloads/impetus-opensource/Kundera/kundera-cassandra-2.0.4-jar-with-dependencies.jar)
+
 [kundera-hbase-2.0.4](https://github.com/downloads/impetus-opensource/Kundera/kundera-hbase-2.0.4-jar-with-dependencies.jar)
+
 [kundera-mongo-2.0.4](https://github.com/downloads/impetus-opensource/Kundera/kundera-mongo-2.0.4-jar-with-dependencies.jar)
+
 [kundera-rdbms-2.0.4](https://github.com/downloads/impetus-opensource/Kundera/kundera-rdbms-2.0.4-jar-with-dependencies.jar)
+
 
 If you want to build from source, pull the branch from https://github.com/impetus-opensource/Kundera
 
