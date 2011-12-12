@@ -8,35 +8,50 @@ We are going to give an example on persisting an object into Cassandra. But you 
 
    You can either download Kundera dependency jar [from here](https://github.com/downloads/impetus-opensource/Kundera/kundera-cassandra-2.0.4-jar-with-dependencies.jar) and include it into your project. Or  you can also download it from maven repository by including below code snippet into you pom.xml for your maven project. 
 
-### Repository Section:
 ```
-<repositories>
-<repository>
-   <id>kundera-missing</id>
-   <name>Kundera Public Missing Resources Repository</name>
-   <url>http://kundera.googlecode.com/svn/maven2/maven-missing-resources</url>
-   <releases>
-     <enabled>true</enabled>
-   </releases>
-   <snapshots>
-     <enabled>true</enabled>
-   </snapshots>
-</repository>
-</repositories>
-```
-### Dependency Section:
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	<groupId>com.impetus.poc</groupId>
+	<artifactId>KunderaPOC</artifactId>
+	<packaging>jar</packaging>
+	<version>1.0-SNAPSHOT</version>
+	<name>KunderaPOC</name>
+	<url>http://maven.apache.org</url>
+	<repositories>
+		<repository>
+			<id>kundera-missing</id>
+			<name>Kundera Public Missing Resources Repository</name>
+			<url>http://kundera.googlecode.com/svn/maven2/maven-missing-resources</url>
+			<releases>
+				<enabled>true</enabled>
+			</releases>
+			<snapshots>
+				<enabled>true</enabled>
+			</snapshots>
+		</repository>
+	</repositories>
 
-```
-<dependency>
-   <groupId>com.impetus.core</groupId>
-   <artifactId>kundera-core</artifactId>
-   <version>2.0.4</version>
- </dependency>
-<dependency>
-   <groupId>com.impetus.client</groupId>
-   <artifactId>kundera-cassandra</artifactId>
-   <version>2.0.4</version>
-</dependency>
+	<dependencies>
+		<dependency>
+			<groupId>com.impetus.client</groupId>
+			<artifactId>kundera-cassandra</artifactId>
+			<version>2.0.4</version>
+		</dependency>
+	</dependencies>
+
+	<build>
+		<plugins>
+			<plugin>
+				<artifactId>maven-compiler-plugin</artifactId>
+				<configuration>
+					<source>1.6</source>
+					<target>1.6</target>
+				</configuration>
+			</plugin>
+		</plugins>
+	</build>
+</project>
 ```
 
 ## Write persistence.xml file
