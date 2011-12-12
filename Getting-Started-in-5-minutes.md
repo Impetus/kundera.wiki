@@ -165,7 +165,8 @@ public class KunderaExample
         EntityManager em = emf.createEntityManager();
         
         em.persist(user);
-        em.close();        
+        em.close();    
+        emf.close();    
     }
 }
 ```
