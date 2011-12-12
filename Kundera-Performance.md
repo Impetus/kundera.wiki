@@ -1,9 +1,8 @@
-Release :2.0.4
+### Release: 2.0.4
 
 Recent release of Kundera 2.0.4 has gone through lots of performance improvement and major refactoring. We had an attempt on comparing Kundera's performance with other cassandra clients(e.g. Pelops and Hector).
 
-Enviornment: Amazon AWS ubuntu large instance (ami-09965860).
-
+**Enviornment:** Amazon AWS ubuntu large instance (ami-09965860).
 
 <pre><code>BulkLoad
 ---------
@@ -42,16 +41,14 @@ Number Of Thread(1000 rec/thread)  	Pelops Time(in ms)              Hector Time(
 
 </code></pre>
 
-<pre><code>
-Source Code: Source code for producing these results is available "here":https://github.com/downloads/impetus-opensource/Kundera/Perf_I81211_c.jar .
 
-Steps to run:
+**Source Code:** Source code for producing these results is available "here":https://github.com/downloads/impetus-opensource/Kundera/Perf_I81211_c.jar .
+
+**Steps to run:**
 1) Download jar.
-
 2) java -jar <PATH to jar> {Number of records} {client type} {process mode} { number of threads} -Xmx1024m -XX:MaxPermSize=128m (e.g. java -jar /home/impadmin/workspace/Perf_I81211_c.jar 1  pelops b -Xmx1024m -XX:MaxPermSize=128m
 
  {client type} => 1) Pelops 2) kundera 3) Hector
  {process mode} => 1)c(Cnoncurrent) 2) b(Bulk) 3)cb(Concurrent+Bulk)
 
 
-</code></pre>
