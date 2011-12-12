@@ -12,6 +12,8 @@ Welcome to the Kundera wiki!
 
 [[Sample Codes and Examples]]
 
+[[Kundera Performance]]
+
 [[Troubleshooting]]
 
 [[FAQ]]
