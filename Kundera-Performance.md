@@ -151,11 +151,10 @@ Recent release of Kundera 2.0.4 has gone through lots of performance improvement
 
 **Steps to run:**
 
-```
 1. Download jar.
 2. java -jar <PATH to jar> {Number of records} {client type} {process mode} { number of threads} -Xmx1024m -XX:MaxPermSize=128m (e.g. java -jar /home/impadmin/workspace/Perf_I81211_c.jar 1  pelops b -Xmx1024m -XX:MaxPermSize=128m
 
  {client type} => 1) Pelops 2) kundera 3) Hector
  {process mode} => 1)c(Cnoncurrent) 2) b(Bulk) 3)cb(Concurrent+Bulk)
-```
+
 
