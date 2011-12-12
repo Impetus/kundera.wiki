@@ -10,6 +10,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
 
 ### Repository Section:
 ```
+<repositories>
 <repository>
    <id>kundera-missing</id>
    <name>Kundera Public Missing Resources Repository</name>
@@ -21,6 +22,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
      <enabled>true</enabled>
    </snapshots>
 </repository>
+</repositories>
 ```
 ### Dependency Section:
 
