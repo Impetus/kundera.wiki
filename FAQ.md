@@ -18,7 +18,7 @@
 
 **Q:** What do you mean by "Cross-datastore persistence"?
 
-**A:** Glad you asked. We love to talk about it. Cross-datastore persistence is a unique and powerful feature added to Kundera. It enables you to perform CRUD operations on related entities to be persisted into different datastores, with a single method call.
+**A:** Cross-datastore persistence is a unique and powerful feature added to Kundera. It enables you to perform CRUD operations on related entities to be persisted into different datastores, with a single method call.
 Take for instance a case of Photographer who has many albums which in turn have many photos.
 
 ```
