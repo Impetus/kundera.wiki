@@ -1,36 +1,125 @@
-### Release: 2.0.4
+## Release: 2.0.4
 
 Recent release of Kundera 2.0.4 has gone through lots of performance improvement and major refactoring. We had an attempt on comparing Kundera's performance with other cassandra clients(e.g. Pelops and Hector).
 
 **Enviornment:** Amazon AWS ubuntu large instance (ami-09965860).
 
-<pre><code>BulkLoad
----------
-Number Of Records(Single Thread) 	Pelops Time(in ms)              Hector Time(in ms) 	Kundera Time(in ms)
+### Bulk Load:
+<table border="1">
+<tr>
+<td align="center">Number Of Records(Single Thread)</td>
+<td align="center">Pelops Time (in ms)</td>
+<td align="center">Hector Time (in ms)</td>
+<td align="center">Kundera (in ms)</td>
+</tr>
 
-1						25				40		 93
-1000						677				957		 1719				
-4000                                            2131				2429		 3901
-40000						13009				13075            22158
-100000						28884				30097		 44876
-1000000						256986				262067           375137
-</code></pre>
+<tr>
+<td align="right">1</td>
+<td align="right">25</td>
+<td align="right">40</td>
+<td align="right">93</td>
+</tr>
 
-<pre><code>ConcurrentLoad
----------------
+<tr>
+<td align="right">1000</td>
+<td align="right">677</td>
+<td align="right">957</td>
+<td align="right">1719</td>
+</tr>
 
-Number Of Threads(1 record)  	Pelops Time(in ms)              Hector Time(in ms) 	Kundera Time(in ms)
+<tr>
+<td align="right">4000</td>
+<td align="right">2131</td>
+<td align="right">2429</td>
+<td align="right">3901</td>
+</tr>
 
-10					53				56		   118	
-100					232				281		   552
-1000					1560				1823		   2762 
-10000					9120				9776		   14104	
-40000					28869				32331		   39549	
-50000					36454				37172		   50099
-100000					68586				74304		   95410	
+<tr>
+<td align="right">40000</td>
+<td align="right">13009</td>
+<td align="right">13075</td>
+<td align="right">22158</td>
+</tr>
 
-</code></pre>
-<pre><code>
+<tr>
+<td align="right">100000</td>
+<td align="right">28884</td>
+<td align="right">30097</td>
+<td align="right">44876</td>
+</tr>
+
+<tr>
+<td align="right">1000000</td>
+<td align="right">256986</td>
+<td align="right">262067</td>
+<td align="right">375137</td>
+</tr>
+</table>
+
+
+### Concurrent Load:
+<table border="1">
+<tr>
+<td align="center">Number Of Threads (1 record)</td>
+<td align="center">Pelops Time (in ms)</td>
+<td align="center">Hector Time (in ms)</td>
+<td align="center">Kundera (in ms)</td>
+</tr>
+
+<tr>
+<td align="right">10</td>
+<td align="right">53</td>
+<td align="right">56</td>
+<td align="right">118</td>
+</tr>
+
+<tr>
+<td align="right">100</td>
+<td align="right">232</td>
+<td align="right">281</td>
+<td align="right">552</td>
+</tr>
+
+<tr>
+<td align="right">1000</td>
+<td align="right">1560</td>
+<td align="right">1823</td>
+<td align="right">2762</td>
+</tr>
+
+<tr>
+<td align="right">10000</td>
+<td align="right">9120</td>
+<td align="right">9776</td>
+<td align="right">14104</td>
+</tr>
+
+<tr>
+<td align="right">40000</td>
+<td align="right">28869</td>
+<td align="right">32331</td>
+<td align="right">39549</td>
+</tr>
+
+<tr>
+<td align="right">50000</td>
+<td align="right">36454</td>
+<td align="right">37172</td>
+<td align="right">50099</td>
+</tr>
+
+<tr>
+<td align="right">100000</td>
+<td align="right">68586</td>
+<td align="right">74304</td>
+<td align="right">95410</td>
+</tr>
+</table>
+
+
+	
+
+
 ConcurrentLoad + bulk Load
 ---------------
 
