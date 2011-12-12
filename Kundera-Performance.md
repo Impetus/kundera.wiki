@@ -116,20 +116,36 @@ Recent release of Kundera 2.0.4 has gone through lots of performance improvement
 </tr>
 </table>
 
+### Concurrent Load + Bulk Load:
+<table border="1">
+<tr>
+<td align="center">Number Of Threads (1000 rec/ thread)</td>
+<td align="center">Pelops Time (in ms)</td>
+<td align="center">Hector Time (in ms)</td>
+<td align="center">Kundera (in ms)</td>
+</tr>
 
-	
+<tr>
+<td align="right">10</td>
+<td align="right">4343</td>
+<td align="right">4738</td>
+<td align="right">9546</td>
+</tr>
 
+<tr>
+<td align="right">100</td>
+<td align="right">26010</td>
+<td align="right">24619</td>
+<td align="right">35196</td>
+</tr>
 
-ConcurrentLoad + bulk Load
----------------
-
-Number Of Thread(1000 rec/thread)  	Pelops Time(in ms)              Hector Time(in ms) 	Kundera Time(in ms)
-10						4343				4738		   9546	
-100						26010				24619              35196
-1000						227232			        219247             308975
-
-</code></pre>
-
+<tr>
+<td align="right">1000</td>
+<td align="right">227232</td>
+<td align="right">219247</td>
+<td align="right">308975</td>
+</tr>
+</table>
 
 **Source Code:** Source code for producing these results is available "here":https://github.com/downloads/impetus-opensource/Kundera/Perf_I81211_c.jar .
 
