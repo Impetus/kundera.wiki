@@ -1,5 +1,3 @@
-## Apple To Apple comparision:
-
 ### Release: 2.0.4
 
 Below mentioned performance numbers generated without indexing support over Kundera (As Pelops & Hector does not provide it explicitly).
