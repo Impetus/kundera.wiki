@@ -160,3 +160,5 @@ Below mentioned performance numbers generated without indexing support over Kund
  {process mode} => 1)c(Cnoncurrent) 2) b(Bulk) 3)cb(Concurrent+Bulk)
 
 
+## Disclaimer:
+Above mentioned results are on the specified environment and use case and might have different outcome in other cases
