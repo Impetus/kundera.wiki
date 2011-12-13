@@ -1,6 +1,6 @@
-## Given below results are for Kundera 2.0.4 release with index support.
+### Release: 2.0.4
 
-Recent release of Kundera 2.0.4 has gone through lots of performance improvement and major refactoring. We had an attempt on comparing Kundera's performance(****with index support) with other cassandra clients(e.g. Pelops and Hector).
+Below mentioned performance numbers generated with indexing support over Kundera (which comes with extra cost).
 
 **Enviornment:** Amazon AWS ubuntu large instance (ami-09965860).
 
