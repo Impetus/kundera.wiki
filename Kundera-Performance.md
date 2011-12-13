@@ -1,5 +1,3 @@
-## Release: 2.0.4
-
 First round of Kundera (2.0.4) Performance testing was done for Cassandra only. Results for MongoDB and HBase would follow soon.
 
 ### Kundera - Cassandra Performance
