@@ -4,7 +4,7 @@ Visit: https://github.com/impetus-opensource/Kundera-Examples
 
 1. Twitter like application using Kundera ([Twitter](https://github.com/impetus-opensource/Kundera-Examples/wiki/Twitter))
 2. Picture sharing application using Kundera ([Pickr](https://github.com/impetus-opensource/Kundera-Examples/wiki/Pickr))
-3. Cross-datastore persistence using Kundera ([Cross-datastore Persistence](http://github.com/impetus-opensource/Kundera-Examples/wiki/User-Address))
+3. Cross-datastore persistence using Kundera ([Cross-datastore Persistence](https://github.com/impetus-opensource/Kundera-Examples/wiki/Cross-datastore-persistence-using-Kundera))
 
 
 ### Amresh's Blogs
