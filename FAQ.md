@@ -13,7 +13,7 @@
 
 **Q:** I am amazed at the ease of use Kundera provides. But I am clueless whether it will give good performance in my enterprise application. Your thoughts?
 
-**A:** Kundera performance numbers are pretty close to what Pelops, Hector and other similar libraries provide. We tested Kundera with a million records and it worked well. You can test Kundera yourself (and we would love if you share your performance numbers with us). We are in the process of publishing our performance results.
+**A:** [Kundera performance numbers](http://github.com/impetus-opensource/Kundera/wiki/Kundera-Performance) are pretty close to what Pelops, Hector and other similar libraries provide. We tested Kundera with a million records and it worked well. You can test Kundera yourself (and we would love if you share your performance numbers with us).
 
 
 **Q:** What do you mean by "Cross-datastore persistence"?
@@ -29,5 +29,12 @@ Photographer --------->    Album   --------->   Photo
 ```
 
 With Kundera, all you need to do is create entity classes and define relationships. With entity class, you specify which datastore it is going to be persisted into. And that's it. You call one persist method of EntityManager and it persists all related entities into their corresponding datastores. Find, remove and JPA queries work in a similar way.
+
+
+**Q:** Why does Kundera uses and provides two different ways of secondary indexing?
+
+**A:** Kundera depends on secondary indexing in order to give you strong JPA query support. It supports two options (Lucene text based indexing and data store inbuilt secondary indexing) via a property in persistence.xml. 
+
+Querying, if used with underlying data store inbuilt secondary indexing, would be faster as compared to Lucene. However, not all query features may be available with this option. Lucene based querying would give you more flexibility and query options.
 
 [[Home]]
