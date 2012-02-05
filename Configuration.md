@@ -1,1 +1,32 @@
-Coming soon...
+This page provides information on different configurations you would require to make in order to use Kundera.
+
+## Persistence.xml
+
+Kundera (or any JPA provider for that matter) requires you to define persistence units in this file. It must be put under META-INF folder in your classpath. Here are things to keep in mind:
+
+1. You must set Persistence Provider to: com.impetus.kundera.KunderaPersistence
+2. Below are the properties that you need to define under **properties** tag.
+
+**kundera.nodes:** Node(s) on which your NoSQL database server is running
+
+**kundera.port:** NoSQL database port
+
+**kundera.keyspace:** Database schema
+
+**kundera.dialect:** Used by Kundera to determine persistence provider implementation. Possible values are cassandra, hbase and mongodb.
+
+**kundera.client:** Possible values are Pelops(for cassandra), Hbase , MongoDB and rdbms. 
+
+**kundera.cache.provider.class:** Should be set to com.impetus.kundera.cache.ehcache.EhCacheProvider or your own cache provider class if you chose to make your own.
+
+**kundera.cache.config.resource:** File containing cache configuration.
+
+**kundera.pool.size.max.active** (Optional)**:** Cap on the number of object instances managed by the pool per node.
+
+**kundera.pool.size.max.idle** (Optional)**:** Cap on the number of "idle" instances in the pool.
+
+**kundera.pool.size.min.idle** (Optional)**:** Minimum number of idle objects to maintain in each of the nodes.
+
+**kundera.pool.size.max.total** (Optional)**:** Cap on the total number of instances from all nodes combined.
+
+**index_home_dir** (Optional)**:** Directory path where you intend to store Lucene indexes (if you chose to use lucene indexes instead of inbuilt secondary indexes provided by underlying datastore). You must specify this value for HBase.
