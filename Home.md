@@ -6,6 +6,8 @@ Welcome to the Kundera wiki!
 
 [[Getting Started in 5 minutes]]
 
+[[Configuration]]
+
 [[Kundera Releases]]
 
 [[Download Kundera]]
