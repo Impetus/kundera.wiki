@@ -6,7 +6,6 @@
 * Schema name should be in the format [Schema Name]@[Persistence Unit Name] if your entity is going to be stored in NoSQL datastores. However, for entities going to be stored in relational database you just specify schema name. 
 * Entity classes must have a default no-argument constructor.
 * Each entity must have a field annotated with @Id. This will be persisted as row key.
-* @Id field must of String type. 
 * There must be 1 and only 1 @Id per entity.
 * All fields annotated with @Embedded and @ElementCollection are stored within the table. e.g. Super column(s) in cassandra and nested document(s) in MongoDB.
 * Fields annotated with @Embedded and @ElementCollection must be a class annotated with @Embeddable with their class definition. (The JPA way!)
