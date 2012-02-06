@@ -21,12 +21,12 @@ Kundera (or any JPA provider for that matter) requires you to define persistence
 
 **kundera.cache.config.resource:** File containing cache configuration.
 
-**kundera.pool.size.max.active** (Optional)**:** Cap on the number of object instances managed by the pool per node.
+**kundera.pool.size.max.active** _(Optional)_**:** Cap on the number of object instances managed by the pool per node.
 
-**kundera.pool.size.max.idle** (Optional)**:** Cap on the number of "idle" instances in the pool.
+**kundera.pool.size.max.idle** _(Optional)_**:** Cap on the number of "idle" instances in the pool.
 
-**kundera.pool.size.min.idle** (Optional)**:** Minimum number of idle objects to maintain in each of the nodes.
+**kundera.pool.size.min.idle** _(Optional)_**:** Minimum number of idle objects to maintain in each of the nodes.
 
-**kundera.pool.size.max.total** (Optional)**:** Cap on the total number of instances from all nodes combined.
+**kundera.pool.size.max.total** _(Optional)_**:** Cap on the total number of instances from all nodes combined.
 
-**index_home_dir** (Optional)**:** Directory path where you intend to store Lucene indexes (if you chose to use lucene indexes instead of inbuilt secondary indexes provided by underlying datastore). You must specify this value for HBase.
+**index_home_dir** _(Optional)_**:** Directory path where you intend to store Lucene indexes (if you chose to use lucene indexes instead of inbuilt secondary indexes provided by underlying datastore). You must specify this value for HBase.
