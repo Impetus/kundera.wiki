@@ -1,4 +1,4 @@
-At the heart of the Kundera lies kundera-core (or Kundera Kernel) which contains implementations for JPA interfaces. It's also responsible for common core functionality provided by Kundera. Some of them are:
+At the heart of the Kundera lies kundera-core (or Kundera Kernel) which contains implementations for JPA interfaces. It's also responsible for common core functionalities provided by Kundera. Some of them are:
 
 * Classpath reading and metadata management.
 * Parsing configuration file (persistence.xml) and populating metadata.
