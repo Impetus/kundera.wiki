@@ -12,6 +12,8 @@ Welcome to the Kundera wiki!
 
 [[Download Kundera]]
 
+[[Kundera Architecture]]
+
 [[Sample Codes and Examples]]
 
 [[Kundera Performance]]
