@@ -14,6 +14,6 @@ Visit: https://github.com/impetus-opensource/Kundera-Examples
 ### Vivek's Blogs
 [Cassandra Play :Kundera ORM](http://mevivs.wordpress.com/2011/07/12/cassandra-play-kundera-orm/)
 
-
+[How to: CRUD and JPA association handling using Kundera](http://mevivs.wordpress.com/2012/02/13/how-to-crud-and-jpa-association-handling-using-kundera/)
 
 [[Home]]
