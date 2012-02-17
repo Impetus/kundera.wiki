@@ -7,7 +7,7 @@ Visit: https://github.com/impetus-opensource/Kundera-Examples
 3. Spring Example ([Kundera+Spring](https://github.com/impetus-opensource/Kundera-Examples/wiki/Using-Kundera-with-Spring))
 4. Twitter like application using Kundera ([Twitter](https://github.com/impetus-opensource/Kundera-Examples/wiki/Twitter))
 5. Cross-datastore persistence using Kundera ([Cross-datastore Persistence](https://github.com/impetus-opensource/Kundera-Examples/wiki/Cross-datastore-persistence-using-Kundera))
-6. Picture sharing application using Kundera ([Pickr](https://github.com/impetus-opensource/Kundera-Examples/wiki/Pickr))
+6. Transitive Persistence using Kundera ([Pickr](https://github.com/impetus-opensource/Kundera-Examples/wiki/Pickr))
 
 
 
