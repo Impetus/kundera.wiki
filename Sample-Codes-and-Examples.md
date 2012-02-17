@@ -2,9 +2,13 @@
 We have a separate project "Kundera-Examples" that contains example code. 
 Visit: https://github.com/impetus-opensource/Kundera-Examples
 
-1. Twitter like application using Kundera ([Twitter](https://github.com/impetus-opensource/Kundera-Examples/wiki/Twitter))
-2. Picture sharing application using Kundera ([Pickr](https://github.com/impetus-opensource/Kundera-Examples/wiki/Pickr))
-3. Cross-datastore persistence using Kundera ([Cross-datastore Persistence](https://github.com/impetus-opensource/Kundera-Examples/wiki/Cross-datastore-persistence-using-Kundera))
+1. Example illustrating all data types supported by Kundera ([Data Types](https://github.com/impetus-opensource/Kundera-Examples/wiki/Data-Types))
+2. JPA Query Examples ([JPA Queries](https://github.com/impetus-opensource/Kundera-Examples/wiki/Queries))
+3. Spring Example ([Kundera+Spring](https://github.com/impetus-opensource/Kundera-Examples/wiki/Using-Kundera-with-Spring))
+4. Twitter like application using Kundera ([Twitter](https://github.com/impetus-opensource/Kundera-Examples/wiki/Twitter))
+5. Cross-datastore persistence using Kundera ([Cross-datastore Persistence](https://github.com/impetus-opensource/Kundera-Examples/wiki/Cross-datastore-persistence-using-Kundera))
+6. Picture sharing application using Kundera ([Pickr](https://github.com/impetus-opensource/Kundera-Examples/wiki/Pickr))
+
 
 
 ### Amresh's Blogs
