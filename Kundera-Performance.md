@@ -7,4 +7,4 @@ Kundera – Cassandra provides lucene based indexing and therefore has an additi
 
 ## 2.0.5 
  * [kundera cassandra performance(2.0.5)](https://github.com/impetus-opensource/Kundera/wiki/Kundera-Cassandra-performance-2.0.5)
-* [Kundera-Mongo-performance](https://github.com/impetus-opensource/Kundera/wiki/Kundera-Mongo-performance)
+ * [Kundera-Mongo-performance](https://github.com/impetus-opensource/Kundera/wiki/Kundera-Mongo-performance)
