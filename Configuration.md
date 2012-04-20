@@ -25,6 +25,12 @@ Kundera (or any JPA provider for that matter) requires you to define persistence
 
 **kundera.cache.config.resource:** File containing cache configuration.
 
+**kundera_ddl_auto_prepare** _(Optional)_**:** This is used by Kundera to automatically generate schema and tables for all entities within a given persistence unit. Possible options are:
+* create: Drops(if exists) schema and then creates schema/ tables based on entity definitions.
+* create-drop: Drops(if exists) schema, creates schema/ tables based on entity definitions and finally drops schema after operation ends.
+* update: Updates schema/ tables based on entity definition.
+* validate: Validates schema/ tables based on entity definition. Throws SchemaGenerationException if validation fails.
+
 **kundera.pool.size.max.active** _(Optional)_**:** Cap on the number of object instances managed by the pool per node.
 
 **kundera.pool.size.max.idle** _(Optional)_**:** Cap on the number of "idle" instances in the pool.
