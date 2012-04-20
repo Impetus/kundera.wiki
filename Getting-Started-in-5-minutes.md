@@ -20,16 +20,16 @@ We are going to give an example on persisting an object into Cassandra. But you 
 	<url>http://maven.apache.org</url>
 	<repositories>
 		<repository>
-			<id>kundera-missing</id>
-			<name>Kundera Public Missing Resources Repository</name>
-			<url>https://oss.sonatype.org/content/repositories/releases</url>
-			<releases>
-				<enabled>true</enabled>
-			</releases>
-			<snapshots>
-				<enabled>true</enabled>
-			</snapshots>
-		</repository>
+		    <id>sonatype-nexus</id>
+		    <name>Kundera Public Repository</name>
+		    <url>https://oss.sonatype.org/content/repositories/releases</url>
+		    <releases>
+			<enabled>true</enabled>
+		    </releases>
+		    <snapshots>
+			<enabled>false</enabled>
+		    </snapshots>
+	      </repository>
 	</repositories>
 
 	<dependencies>
