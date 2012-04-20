@@ -29,14 +29,8 @@ Development Branch is 2.0.6, Check out the examples site! https://github.com/imp
 
 [kundera-rdbms-2.0.4](https://github.com/downloads/impetus-opensource/Kundera/kundera-rdbms-2.0.4-jar-with-dependencies.jar)
 
-### Kundera 2.0.3
-https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.3-jar-with-dependencies.jar
+### [Archived Releases](https://github.com/impetus-opensource/Kundera/wiki/Archived-Releases)
 
-### Kundera 2.0.2
-https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.2-jar-with-dependencies.jar
-
-### Kundera 2.0.1
-https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.1-jar-with-dependencies.jar
 
 ### You can join discussion group at kundera-discuss@googlegroups.com
 
