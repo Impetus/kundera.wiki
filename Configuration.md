@@ -23,7 +23,7 @@ Kundera (or any JPA provider for that matter) requires you to define persistence
 
 **kundera.cache.provider.class:** This is L2 cache implementation class. It should be set to com.impetus.kundera.cache.ehcache.EhCacheProvider or your own cache provider class if you chose to make your own.
 
-**kundera.cache.config.resource:** File containing cache configuration.
+**kundera.cache.config.resource:** File containing L2 cache configuration.
 
 **kundera_ddl_auto_prepare** _(Optional)_**:** This is used by Kundera to automatically generate schema and tables for all entities within a given persistence unit. Possible options are:
 * create: Drops(if exists) schema and then creates schema/ tables based on entity definitions.
