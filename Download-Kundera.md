@@ -16,17 +16,17 @@ All you need to do is to point to kundera maven repository as given below (under
 
 ```
  <repository>
-   <id>kundera-missing</id>
-   <name>Kundera Public Missing Resources Repository</name>
-   <url>https://oss.sonatype.org/content/repositories/releases</url>
-   <releases>
-     <enabled>true</enabled>
-   </releases>
-   <snapshots>
-     <enabled>true</enabled>
-   </snapshots>
-</repository>
-<repository>
+    <id>sonatype-nexus</id>
+    <name>Kundera Public Repository</name>
+    <url>https://oss.sonatype.org/content/repositories/releases</url>
+    <releases>
+	<enabled>true</enabled>
+    </releases>
+    <snapshots>
+	<enabled>false</enabled>
+    </snapshots>
+ </repository>
+ <repository>
    <id>riptano</id>
    <name>riptano</name>
    <url>http://mvn.riptano.com/content/repositories/public</url>
