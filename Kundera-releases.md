@@ -13,7 +13,7 @@ Kundera is divided into 4 modules. Each module corresponds to a datastore and ha
 [kundera-rdbms-2.0.6](https://github.com/downloads/impetus-opensource/Kundera/kundera-rdbms-2.0.6-jar-with-dependencies.jar)
 
 
-If you want to build from source, pull the branch "Kundera-2.0.5" from https://github.com/impetus-opensource/Kundera
+If you want to build from source, pull the branch "Kundera-2.0.6" from https://github.com/impetus-opensource/Kundera
 
 Development Branch would be 2.0.7, Check out the examples site! https://github.com/impetus-opensource/Kundera-Examples
 
