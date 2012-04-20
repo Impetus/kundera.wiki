@@ -18,7 +18,7 @@ All you need to do is to point to kundera maven repository as given below (under
  <repository>
    <id>kundera-missing</id>
    <name>Kundera Public Missing Resources Repository</name>
-   <url>http://kundera.googlecode.com/svn/maven2/maven-missing-resources</url>
+   <url>https://oss.sonatype.org/content/repositories/releases</url>
    <releases>
      <enabled>true</enabled>
    </releases>
