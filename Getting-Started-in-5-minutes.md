@@ -36,7 +36,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
 		<dependency>
 			<groupId>com.impetus.client</groupId>
 			<artifactId>kundera-cassandra</artifactId>
-			<version>2.0.5</version>
+			<version>2.0.6</version>
 		</dependency>
 	</dependencies>
 
@@ -69,7 +69,7 @@ Make sure to put it undera META-INF folder in your classpath.
 			<property name="kundera.port" value="9160"/>
 			<property name="kundera.keyspace" value="KunderaExamples"/>
 			<property name="kundera.dialect" value="cassandra"/>
-			<property name="kundera.client" value="Pelops"/>
+			<property name="kundera.client.lookup.class" value="com.impetus.client.cassandra.pelops.PelopsClientFactory" />
 			<property name="kundera.cache.provider.class" value="com.impetus.kundera.cache.ehcache.EhCacheProvider"/>
             <property name="kundera.cache.config.resource" value="/ehcache-test.xml"/>   				
 		</properties>		
