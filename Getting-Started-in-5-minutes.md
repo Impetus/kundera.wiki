@@ -22,7 +22,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
 		<repository>
 			<id>kundera-missing</id>
 			<name>Kundera Public Missing Resources Repository</name>
-			<url>http://kundera.googlecode.com/svn/maven2/maven-missing-resources</url>
+			<url>https://oss.sonatype.org/content/repositories/releases</url>
 			<releases>
 				<enabled>true</enabled>
 			</releases>
