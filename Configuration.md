@@ -15,9 +15,13 @@ Kundera (or any JPA provider for that matter) requires you to define persistence
 
 **kundera.dialect:** Used by Kundera to determine persistence provider implementation. Possible values are cassandra, hbase and mongodb.
 
-**kundera.client:** Possible values are Pelops(for cassandra), Hbase , MongoDB and rdbms. 
+**kundera.client.lookup.class:** This is used by Kundera to find low level data-store specific dialect class that it uses to perform operations on underlying datastore. Possible values are:
+* For Cassandra: com.impetus.client.cassandra.pelops.PelopsClientFactory
+* For HBase: com.impetus.client.hbase.HBaseClientFactory
+* For MongoDB: com.impetus.client.mongodb.MongoDBClientFactory
+* For RDBMS: com.impetus.client.rdbms.RDBMSClientFactory
 
-**kundera.cache.provider.class:** Should be set to com.impetus.kundera.cache.ehcache.EhCacheProvider or your own cache provider class if you chose to make your own.
+**kundera.cache.provider.class:** This is L2 cache implementation class. It should be set to com.impetus.kundera.cache.ehcache.EhCacheProvider or your own cache provider class if you chose to make your own.
 
 **kundera.cache.config.resource:** File containing cache configuration.
 
