@@ -30,6 +30,18 @@ We are going to give an example on persisting an object into Cassandra. But you 
 			<enabled>false</enabled>
 		    </snapshots>
 	      </repository>
+  	      <repository>
+		<id>kundera-missing</id>
+		<name>Kundera Public Missing Resources Repository</name>
+		<url>http://kundera.googlecode.com/svn/maven2/maven-missing-resources</url>
+		<releases>
+			<enabled>true</enabled>
+		</releases>
+		<snapshots>
+			<enabled>true</enabled>
+		</snapshots>
+	</repository>
+
 	</repositories>
 
 	<dependencies>
