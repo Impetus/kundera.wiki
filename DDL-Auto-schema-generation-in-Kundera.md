@@ -108,6 +108,43 @@ public class Personnel
     }
 ```
 
+### Validate Schema
 
+After running above program using kundera_ddl_auto_prepare property in persistence.xml, check this column family using cassandra-cli
+
+```
+[default@KunderaExamples] describe KunderaExamples;
+Keyspace: KunderaExamples:
+  Replication Strategy: org.apache.cassandra.locator.SimpleStrategy
+  Durable Writes: true
+    Options: [replication_factor:1]
+  Column Families:
+    ColumnFamily: PERSONNEL
+      Key Validation Class: org.apache.cassandra.db.marshal.UTF8Type
+      Default column value validator: org.apache.cassandra.db.marshal.BytesType
+      Columns sorted by: org.apache.cassandra.db.marshal.BytesType
+      Row cache size / save period in seconds / keys to save : 0.0/0/all
+      Row Cache Provider: org.apache.cassandra.cache.ConcurrentLinkedHashCacheProvider
+      Key cache size / save period in seconds: 200000.0/14400
+      GC grace seconds: 864000
+      Compaction min/max thresholds: 4/32
+      Read repair chance: 1.0
+      Replicate on write: true
+      Built indexes: [PERSONNEL.PERSONNEL_414745_idx, PERSONNEL.PERSONNEL_504552534f4e5f4e414d45_idx]
+      Column Metadata:
+        Column Name: AGE (414745)
+          Validation Class: org.apache.cassandra.db.marshal.IntegerType
+          Index Name: PERSONNEL_414745_idx
+          Index Type: KEYS
+        Column Name: HEIGHT (484549474854)
+          Validation Class: org.apache.cassandra.db.marshal.IntegerType
+        Column Name: PERSON_NAME (504552534f4e5f4e414d45)
+          Validation Class: org.apache.cassandra.db.marshal.UTF8Type
+          Index Name: PERSONNEL_504552534f4e5f4e414d45_idx
+          Index Type: KEYS
+      Compaction Strategy: org.apache.cassandra.db.compaction.SizeTieredCompactionStrategy
+```
+
+Since we specified only two columns(AGE and PERSON_NAME) in columns attribute of @Index annotation, indexes are created on only these two columns.
 
 [[Home]]
