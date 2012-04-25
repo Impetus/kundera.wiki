@@ -43,28 +43,7 @@ _@Index(index = true, columns = {name of columns})_
 ### persistence.xml
 
 ```
-<?xml version="1.0" encoding="UTF-8" ?>
-<persistence xmlns="http://java.sun.com/xml/ns/persistence"
-	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-	xsi:schemaLocation="http://java.sun.com/xml/ns/persistence 
-        https://raw.github.com/impetus-opensource/Kundera/Kundera-2.0.4/kundera-core/src/test/resources/META-INF/persistence_2_0.xsd"
-	version="2.0">
-<persistence-unit name="cassandra">
-		<provider>com.impetus.kundera.KunderaPersistence</provider>
-		<properties>
-			<property name="kundera.nodes" value="localhost" />
-			<property name="kundera.port" value="9160" />
-			<property name="kundera.keyspace" value="KunderaExamples" />
-			<property name="kundera.dialect" value="pelops" />
-			<property name="kundera.client.lookup.class"
-				value="com.impetus.client.cassandra.pelops.PelopsClientFactory" />
-			<property name="kundera.cache.provider.class"
-				value="com.impetus.kundera.cache.ehcache.EhCacheProvider" />
-			<property name="kundera.cache.config.resource" value="/ehcache-test.xml" />
-			<property name="kundera_ddl_auto_prepare" value="create" />‪
-</properties>
-	</persistence-unit>
-</persistence>
+
 ```
 
 ### Entity Class
