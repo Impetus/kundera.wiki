@@ -61,8 +61,8 @@ _@Index(index = true, columns = {name of columns})_
 			<property name="kundera.cache.provider.class"
 				value="com.impetus.kundera.cache.ehcache.EhCacheProvider" />
 			<property name="kundera.cache.config.resource" value="/ehcache-test.xml" />
-			<property name="kundera_ddl_auto_prepare" value="create" />‪​
-		</properties>
+			<property name="kundera_ddl_auto_prepare" value="create" />‪
+</properties>
 	</persistence-unit>
 </persistence>
 ```
