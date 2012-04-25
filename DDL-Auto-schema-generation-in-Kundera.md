@@ -1,14 +1,13 @@
 ## Introduction
-In Kundera, we have taken inspiration from Hibernate to develop auto schema generation.
-Like hibernate, Kundera also has four option for auto schema generation. They are: create, create-drop, update and validate.
+In Kundera, we took inspiration from Hibernate and built "DDL auto schema generation" feature.
+Like hibernate, Kundera also has four option for auto-schema generation. They are: create, create-drop, update and validate.
 
-## Scope
-Best use of kundera auto schema is in test cases, because before running test cases, we would usually want schema to be created automatically before test cases are run. You can use this property in development also.
+Best use of kundera auto-schema generation is in test cases, because before running test cases, we would usually want schema to be created automatically before test cases are run. However, you can also use this feature in development mode. This frees you from worrying about creating your tables (column families for cassandra) manually. 
 
-## Options
-You need not worry about how to generate column family and tables in cassandra and hbase like noSql data stores, just use kundera and put a property named "kundera_ddl_auto_prepare" under <property></property> tag inside your persistence unit. 
+Those from the MongoDB world already know how great it feels. Schema and tables are created/ updated automatically when you insert/ update records.
 
-Possible options are:
+## Configuration
+All you have to do is to put a property named "kundera_ddl_auto_prepare" under <property></property> tag inside your persistence unit. Possible options are listed below:
 
 **1. create:** It will first drop table if exist, then  create table.
 ```
@@ -33,8 +32,11 @@ Possible options are:
 <property name="kundera_ddl_auto_prepare" value="validate" />
 ```
 
-**Note:** If you want to generate secondary indexes on entity columns, you have to specify this using annotation 
-@Index at entity class with attribute (index = true ,columns = {name of columns})
+**Note:** In case you want to generate secondary indexes on entity columns, you have to specify this using annotation @Index at entity class like this:
+
+```
+@Index(index = true, columns = {name of columns})
+```
 
 ## How to use
 
@@ -44,7 +46,8 @@ Possible options are:
 <?xml version="1.0" encoding="UTF-8" ?>
 <persistence xmlns="http://java.sun.com/xml/ns/persistence"
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-	xsi:schemaLocation="http://java.sun.com/xml/ns/persistence https://raw.github.com/impetus-opensource/Kundera/Kundera-2.0.4/kundera-core/src/test/resources/META-INF/persistence_2_0.xsd"
+	xsi:schemaLocation="http://java.sun.com/xml/ns/persistence 
+        https://raw.github.com/impetus-opensource/Kundera/Kundera-2.0.4/kundera-core/src/test/resources/META-INF/persistence_2_0.xsd"
 	version="2.0">
 <persistence-unit name="cassandra">
 		<provider>com.impetus.kundera.KunderaPersistence</provider>
@@ -58,7 +61,7 @@ Possible options are:
 			<property name="kundera.cache.provider.class"
 				value="com.impetus.kundera.cache.ehcache.EhCacheProvider" />
 			<property name="kundera.cache.config.resource" value="/ehcache-test.xml" />
-			<property name="kundera_ddl_auto_prepare" value="create" />‪​
+			**<property name="kundera_ddl_auto_prepare" value="create" />‪​**
 		</properties>
 	</persistence-unit>
 </persistence>
@@ -69,7 +72,7 @@ Possible options are:
 ```
 @Entity
 @Table(name = "PERSONNEL", schema = "KunderaExamples@cassandra")
-@Index(index = true, columns = { "PERSON_NAME", "AGE" })
+**@Index(index = true, columns = { "PERSON_NAME", "AGE" })**
 public class Personnel
 {
     @Id
@@ -95,24 +98,35 @@ public class Personnel
     public static void main(String[] args)
     {
         EntityManagerFactory emf = Persistence.createEntityManagerFactory("cassandra");
-
         EntityManager em = emf.createEntityManager();
+
         Personnel person = new Personnel();
         person.setAge(23);
         person.setPersonName("Kuldeep Mishra");
         person.setPersonId("12345");
         person.setHeight(176);
+
         em.persist(person);
         em.close();
         emf.close();
     }
 ```
 
-### Validate Schema
+### Check your schema
 
 After running above program using kundera_ddl_auto_prepare property in persistence.xml, check this column family using cassandra-cli
 
 ```
+kuldeep@ubuntu:/usr/local/apache-cassandra-1.0.6/bin$./cassandra-cli -h localhost -p 9160
+Connected to: "Test Cluster" on localhost/9160
+Welcome to Cassandra CLI version 1.0.6
+
+Type 'help;' or '?' for help.
+Type 'quit;' or 'exit;' to quit.
+
+[default@unknown] use KunderaExamples;
+Authenticated to keyspace: KunderaExamples
+
 [default@KunderaExamples] describe KunderaExamples;
 Keyspace: KunderaExamples:
   Replication Strategy: org.apache.cassandra.locator.SimpleStrategy
