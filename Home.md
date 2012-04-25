@@ -16,6 +16,8 @@ Welcome to the Kundera wiki!
 
 [[Sample Codes and Examples]]
 
+[[DDL Auto schema generation in Kundera]]
+
 [[Kundera Performance]]
 
 [[Troubleshooting]]
