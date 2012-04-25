@@ -34,9 +34,9 @@ All you have to do is to put a property named "kundera_ddl_auto_prepare" under <
 
 **Note:** In case you want to generate secondary indexes on entity columns, you have to specify this using annotation @Index at entity class like this:
 
-```
-@Index(index = true, columns = {name of columns})
-```
+
+_@Index(index = true, columns = {name of columns})_
+
 
 ## How to use
 
@@ -61,7 +61,7 @@ All you have to do is to put a property named "kundera_ddl_auto_prepare" under <
 			<property name="kundera.cache.provider.class"
 				value="com.impetus.kundera.cache.ehcache.EhCacheProvider" />
 			<property name="kundera.cache.config.resource" value="/ehcache-test.xml" />
-			**<property name="kundera_ddl_auto_prepare" value="create" />‪​**
+			<property name="kundera_ddl_auto_prepare" value="create" />‪​
 		</properties>
 	</persistence-unit>
 </persistence>
@@ -72,7 +72,7 @@ All you have to do is to put a property named "kundera_ddl_auto_prepare" under <
 ```
 @Entity
 @Table(name = "PERSONNEL", schema = "KunderaExamples@cassandra")
-**@Index(index = true, columns = { "PERSON_NAME", "AGE" })**
+@Index(index = true, columns = { "PERSON_NAME", "AGE" })
 public class Personnel
 {
     @Id
