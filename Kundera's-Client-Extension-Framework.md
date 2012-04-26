@@ -17,16 +17,14 @@ If you are a developer interested in writing a high level java client for your d
 
 ## Interfaces in Client Extension Framework
 
-com.impetus.kundera.loader.GenericClientFactory (abstract class)
-com.impetus.kundera.client.Client
-com.impetus.kundera.client.ClientBase  (abstract class)
-
-com.impetus.kundera.persistence.EntityReader
-com.impetus.kundera.persistence.AbstractEntityReader  (abstract class)
-com.impetus.kundera.query.QueryImpl  (abstract class)
-
-com.impetus.kundera.configure.schema.api.SchemaManager
-com.impetus.kundera.configure.schema.api.AbstractSchemaManager (abstract class)
+* com.impetus.kundera.loader.GenericClientFactory (abstract class)
+* com.impetus.kundera.client.Client
+* com.impetus.kundera.client.ClientBase  (abstract class)
+* com.impetus.kundera.persistence.EntityReader
+* com.impetus.kundera.persistence.AbstractEntityReader  (abstract class)
+* com.impetus.kundera.query.QueryImpl  (abstract class)
+* com.impetus.kundera.configure.schema.api.SchemaManager
+* com.impetus.kundera.configure.schema.api.AbstractSchemaManager (abstract class)
 
 
  
