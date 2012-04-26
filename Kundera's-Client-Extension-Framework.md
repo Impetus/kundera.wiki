@@ -38,7 +38,7 @@ public class MyDatabaseClientFactory extends GenericClientFactory {
 ```
 
 
-### Write your Query implementation class
+### Write your Query implementor
 
 You need to write your query implementation class if you want to (and it is advised that you do) support JPA queries in your implementation. Query implemntors are used by Kundera to run JPA queries by invoking appropriate methods in Entity Readers (described in next section). Your query implentory class needs to extend _com.impetus.kundera.query.QueryImpl_ and implement _javax.persistence.Query_ like this:
 
@@ -49,7 +49,7 @@ public class MyDatabaseQuery extends QueryImpl implements Query {
 ```
 
 ### Write your Entity Reader
-Apart from writing Query Implementor, you are also required to write entity readers. Entity Readers are used by Kundera to translate your queries into correct client method calls. If you need to support JPA queries in your implementation, you need to write an entity reader class that extends _com.impetus.kundera.persistence.AbstractEntityReader_ and implements _com.impetus.kundera.persistence.EntityReader_ like this:
+Apart from writing Query Implementor, you are also required to write entity reader. Entity Readers are used by Kundera to translate your queries into correct client method calls. If you need to support JPA queries in your implementation, you need to write an entity reader class that extends _com.impetus.kundera.persistence.AbstractEntityReader_ and implements _com.impetus.kundera.persistence.EntityReader_ like this:
 
 ```
 public class MyDatabaseEntityReader extends AbstractEntityReader implements EntityReader {
@@ -68,4 +68,12 @@ public class CassandraSchemaManager extends AbstractSchemaManager implements Sch
 }
 ```
 
+
+## Conclusion
+
+   A high level client API for databases make working with them easier and faster. Without Kundera, Writing your own high level client would have been like re-inventing the wheel, since you would have to take care of entity life cycle management, caching, class loading, query parsing, indexing, transactions to name a few among many considerations.
+
+Kundera Kernel (or rather Kundera-core) is designed in such a way that it promotes writing high level client implementations and plugging them into it. (In fact that's how kundera-hbase and kundera-mongo modules were built). 
+
+Lastly, if this idea looks catchy and exciting and you want to write your own high level client plug-in, start right away, and do let us know at kundera-discuss@googlegroups.com. There are plenty of developers here to help you out...All the best!
  
