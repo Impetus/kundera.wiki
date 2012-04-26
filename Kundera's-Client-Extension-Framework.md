@@ -1,3 +1,11 @@
+## Introduction
+
 NoSQL databases have gone a long way since their inception. There are [plenty of them](http://nosql-database.org/) out there and more are still evolving or getting launched. 
 
-Kundera is built keeping in mind requirement for scaling it horizontally, i.e. adding support for other NoSQL data-stores with each. At the heart of [its architecture](https://github.com/impetus-opensource/Kundera/wiki/Kundera-Architecture), is Kundera-core that acts as a bridge between JPA API and low level driver interfaces available with NoSQL databases. All of datastore specific modules are built on top of it in order to provide support for specific database.
+Kundera is designed and built keeping in mind requirement for scaling it horizontally, i.e. adding support for other NoSQL data-stores with ease. At the heart of [its architecture](https://github.com/impetus-opensource/Kundera/wiki/Kundera-Architecture) is Kundera-core that acts as a bridge between JPA API and data-store specific modules that use low level driver interfaces available with NoSQL databases. All of datastore specific modules are built on top of kundera-core in order to provide support for their intended data-store.
+
+This document describes kundera-core's Client Extension Framework that enables developers to implement interfaces within it, and write implementation in order to build datastore-specific modules, say kundera-xxxx.
+
+So if you are a NoSQL data-store developer interested in writing high level java client, or just curious about how it works, you're at the right place. Keep reading!
+
+## Pre-requisite
