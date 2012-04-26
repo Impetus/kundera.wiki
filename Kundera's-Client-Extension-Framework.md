@@ -15,16 +15,26 @@ If you are a developer interested in writing a high level java client for your d
 2. You should be familiar with java API/ driver provided with that data-store.
 3. You should have read and understood Kundera's Client Extension Framework. (More details - below).
 
-## Interfaces in Client Extension Framework
+## Using Client Extension Framework
 
-* com.impetus.kundera.loader.GenericClientFactory (abstract class)
-* com.impetus.kundera.client.Client
-* com.impetus.kundera.client.ClientBase  (abstract class)
-* com.impetus.kundera.persistence.EntityReader
-* com.impetus.kundera.persistence.AbstractEntityReader  (abstract class)
-* com.impetus.kundera.query.QueryImpl  (abstract class)
-* com.impetus.kundera.configure.schema.api.SchemaManager
-* com.impetus.kundera.configure.schema.api.AbstractSchemaManager (abstract class)
+### Write your Client
+    
+    In Kundera terminology, Client interface is your gateway to CRUD operations on database (except queries). You need to write your client class that should extend com.impetus.kundera.client.ClientBase and implement com.impetus.kundera.client.Client interface like this:
+
+public class MyDatabaseClient extends ClientBase implements Client
+    
+
+### Write your Client Factory
+    
+    Kundera uses Client Factories to build and initialize clients. You need to extend com.impetus.kundera.loader.GenericClientFactory like this:
+
+public class MyDatabaseClientFactory extends GenericClientFactory
+
+### com.impetus.kundera.persistence.EntityReader
+### com.impetus.kundera.persistence.AbstractEntityReader  (abstract class)
+### com.impetus.kundera.query.QueryImpl  (abstract class)
+### com.impetus.kundera.configure.schema.api.SchemaManager
+### com.impetus.kundera.configure.schema.api.AbstractSchemaManager (abstract class)
 
 
  
