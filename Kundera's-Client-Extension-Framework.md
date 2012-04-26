@@ -146,7 +146,18 @@ If you want to support automatic schema generation in your implementation throug
 
 ```
 public class CassandraSchemaManager extends AbstractSchemaManager implements SchemaManager {
+   
+    /**
+     * Exports schema according to configured schema operation e.g.
+     * {create,create-drop,update,validate}
+     */
+    void exportSchema() {}
 
+    /**
+     * Method required to drop auto create schema,in case of schema operation as
+     * {create-drop},
+     */
+    void dropSchema() {}
 }
 ```
 
