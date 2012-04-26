@@ -24,19 +24,20 @@ In Kundera terminology, Client interface is your gateway to CRUD operations on d
 ```
 public class MyDatabaseClient extends ClientBase implements Client {
    /**
-    A Node object would be available in this method that holds data variable referring to your entity object.
-    This method is responsible for writing node data to underlying database.
+    * A Node object would be available in this method that holds data variable referring to your entity 
+    *  object. This method is responsible for writing node data to underlying database.
    */
    public void persist(com.impetus.kundera.graph.Node node) {}
    
    /**
-    This is called by Kundera when find method is invoked on Entity Manager. This method is responsible for 
-    fetching data from underlying database for given entity class and primary key.
+    * This is called by Kundera when find method is invoked on Entity Manager. This method is responsible 
+    * for fetching data from underlying database for given entity class and primary key.
    */
    public Object find(Class entityClass, Object key) {}
    
    /**
-    This is called by Kundera when a remove method is invoked on entity manager. This is responsible for removing entity object from underlying database.
+    * This is called by Kundera when a remove method is invoked on entity manager. 
+    * This is responsible for removing entity object from underlying database.
    */
    public void delete(Object entity, Object pKey) {}
 }
@@ -48,7 +49,40 @@ Kundera uses Client Factories to build and initialize clients. You need to exten
 
 ```
 public class MyDatabaseClientFactory extends GenericClientFactory {
+    /** Entity reader instance */
+    private EntityReader reader;
 
+    /** Schema manager instance */
+    private SchemaManager schemaManager;
+    
+    /**
+     * This is called by Kundera when you create entity manager factory. 
+     * Your responsibility is to initialize entity reader, schema manager and any other instance variable
+     * this class might hold. 
+    */
+    public void initialize() {}
+    
+    /**
+     * This method is called after initialize by Kundera and your responsibility would be to create 
+     * a pool (or connection) provided by your Java driver and return it.
+    */
+    protected Object createPoolOrConnection() {}
+
+    /**
+    * Kundera calls this method to get instance of client. You should initialize client and return it here.
+    */
+    protected Client instantiateClient(String persistenceUnit)
+
+    /**
+     * It would return true or false depending upon how you want your client to be.
+    */
+    public boolean isThreadSafe() {}
+
+    /**
+     * Finally, when entity manager factory is closed, Kundera calls this method to free up resources
+     * (e.g. closing connection pool)
+    */
+    public void destroy()
 }
 ```
 
