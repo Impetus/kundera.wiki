@@ -13,7 +13,6 @@ If you are a developer interested in writing a high level java client for your d
 
 1. You should be familiar with how data is stored in underlying database and other features like indexing etc.
 2. You should be familiar with java API/ driver provided with that data-store.
-3. You should have read and understood Kundera's Client Extension Framework. (More details - below).
 
 ## Using Client Extension Framework
 
@@ -45,7 +44,7 @@ public class MyDatabaseClient extends ClientBase implements Client {
 
 ### Write your Client Factory
     
-Kundera uses Client Factories to build and initialize clients. You need to extend _com.impetus.kundera.loader.GenericClientFactory_ like this:
+Kundera uses Client Factories to build and initialize clients. These factories are specified by user under "kundera.client.lookup.class" property in persistence.xml. You need to extend _com.impetus.kundera.loader.GenericClientFactory_ like this:
 
 ```
 public class MyDatabaseClientFactory extends GenericClientFactory {
