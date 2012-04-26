@@ -11,7 +11,7 @@ So if you are a NoSQL data-store developer interested in writing high level java
 ## Pre-requisite
 If you are a developer interested in writing a high level java client for your data-store of your choice:
 
-1. You should be familiar with who data is stored in data-store and other features like indexing etc.
+1. You should be familiar with how data is stored in underlying database and other features like indexing etc.
 2. You should be familiar with java API/ driver provided with that data-store.
 3. You should have read and understood Kundera's Client Extension Framework. (More details - below).
 
