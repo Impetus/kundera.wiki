@@ -23,7 +23,22 @@ In Kundera terminology, Client interface is your gateway to CRUD operations on d
 
 ```
 public class MyDatabaseClient extends ClientBase implements Client {
-
+   /**
+    A Node object would be available in this method that holds data variable referring to your entity object.
+    This method is responsible for writing node data to underlying database.
+   */
+   public void persist(com.impetus.kundera.graph.Node node) {}
+   
+   /**
+    This is called by Kundera when find method is invoked on Entity Manager. This method is responsible for 
+    fetching data from underlying database for given entity class and primary key.
+   */
+   public Object find(Class entityClass, Object key) {}
+   
+   /**
+    This is called by Kundera when a remove method is invoked on entity manager. This is responsible for removing entity object from underlying database.
+   */
+   public void delete(Object entity, Object pKey) {}
 }
 ```
 
