@@ -71,9 +71,9 @@ public class CassandraSchemaManager extends AbstractSchemaManager implements Sch
 
 ## Conclusion
 
-   A high level client API for databases make working with them easier and faster. Without Kundera, Writing your own high level client would have been like re-inventing the wheel, since you would have to take care of entity life cycle management, caching, class loading, query parsing, indexing, transactions to name a few among many other considerations.
+   A high level client API for databases make working with them easier and faster. Without Kundera, Writing your own high level client would have been like re-inventing the wheel, since you would have to take care of entity life cycle management, caching, class loading, query parsing, indexing, transactions to name a few among many other considerations. Good news is that these difficult(and time-consuming) services have already been written in Kundera Kernel (or rather Kundera-core) and would be available to modules built on top of it.
 
-Kundera Kernel (or rather Kundera-core) is designed in such a way that it promotes writing high level client implementations and plugging them into it. (In fact that's how kundera-hbase and kundera-mongo modules were built). 
+Kundera Kernel is designed in such a way that it promotes writing high level client implementations and plugging them into it. (In fact that's how kundera-hbase and kundera-mongo modules were built). 
 
 Lastly, if this idea looks catchy and exciting and you want to write your own high level client plug-in, start right away, and do let us know at kundera-discuss@googlegroups.com. There are plenty of developers here to help you out...All the best!
  
