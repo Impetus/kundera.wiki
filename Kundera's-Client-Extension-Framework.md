@@ -94,6 +94,29 @@ You need to write your query implementation class if you want to (and it is advi
 ```
 public class MyDatabaseQuery extends QueryImpl implements Query {
 
+    /** Instance of Entity Reader */
+    private EntityReader reader;
+    
+    /**
+    * This method would be called by Kundera to populate entities while it doesn't hold any relationships.
+    */
+    protected List<Object> populateEntities(EntityMetadata m, Client client) {}
+
+    /**
+    * This method would be called by Kundera to populate entities while it holds relationships.
+    */
+    protected List<Object> recursivelyPopulateEntities(EntityMetadata m, Client client) {}
+
+    /**
+    * Initialize and return your entity reader here.
+    */
+    protected EntityReader getReader() {}
+
+    /**
+    * This method is called by Kundera when executeUpdate method is invoked on query instance that
+    * represents update/ delete query. Your responsibility would be to call appropriate methods of client.
+    */
+    protected int onExecuteUpdate() {}
 }
 ```
 
@@ -102,6 +125,16 @@ Apart from writing Query Implementor, you are also required to write entity read
 
 ```
 public class MyDatabaseEntityReader extends AbstractEntityReader implements EntityReader {
+    
+    /**
+    * This is used by Query implementor to find entities by their ID.
+    */
+    public EnhanceEntity findById(Object primaryKey, EntityMetadata m, List<String> relationNames, Client client) {}
+
+     /**
+    * This is used by Query implementor to populate relationship entities into their parent entity.
+    */
+    public List<EnhanceEntity> populateRelation(EntityMetadata m, List<String> relationNames, boolean isParent, Client client) {}
 
 }
 ```
