@@ -15,6 +15,18 @@ If you are a developer interested in writing a high level java client for your d
 2. You should be familiar with java API/ driver provided with that data-store.
 3. You should have read and understood Kundera's Client Extension Framework. (More details - below).
 
-## Interfaces in Client Extension Framework:
+## Interfaces in Client Extension Framework
+
+com.impetus.kundera.loader.GenericClientFactory (abstract class)
+com.impetus.kundera.client.Client
+com.impetus.kundera.client.ClientBase  (abstract class)
+
+com.impetus.kundera.persistence.EntityReader
+com.impetus.kundera.persistence.AbstractEntityReader  (abstract class)
+com.impetus.kundera.query.QueryImpl  (abstract class)
+
+com.impetus.kundera.configure.schema.api.SchemaManager
+com.impetus.kundera.configure.schema.api.AbstractSchemaManager (abstract class)
+
 
  
