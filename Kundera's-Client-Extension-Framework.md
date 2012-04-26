@@ -1,0 +1,3 @@
+NoSQL databases have gone a long way since their inception. There are [plenty of them](http://nosql-database.org/) out there and more are still evolving or getting launched. 
+
+Kundera is built keeping in mind requirement for scaling it horizontally, i.e. adding support for other NoSQL data-stores with each. At the heart of [its architecture](https://github.com/impetus-opensource/Kundera/wiki/Kundera-Architecture), is Kundera-core that acts as a bridge between JPA API and low level driver interfaces available with NoSQL databases. All of datastore specific modules are built on top of it in order to provide support for specific database.
