@@ -18,6 +18,8 @@ Welcome to the Kundera wiki!
 
 [[DDL Auto schema generation in Kundera]]
 
+[[Kundera's Client Extension Framework]]
+
 [[Kundera Performance]]
 
 [[Troubleshooting]]
