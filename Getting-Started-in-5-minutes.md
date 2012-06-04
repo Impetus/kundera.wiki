@@ -2,7 +2,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
 
 ## Set up Cassandra server
 
-   We're not going to delve into this as we assume you already have Cassandra server up and running on your machine. If not, there is a [pretty good link](http://wiki.apache.org/cassandra/GettingStarted) to help you out. (This example assumes your cassandra server version is 0.8.x)
+   We're not going to delve into this as we assume you already have Cassandra server up and running on your machine. If not, there is a [pretty good link](http://wiki.apache.org/cassandra/GettingStarted) to help you out. (This example assumes your cassandra server version is 1.x)
 
 ## Download and include Kundera Jar
 
