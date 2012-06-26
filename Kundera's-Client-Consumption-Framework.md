@@ -1,6 +1,6 @@
 # Introduction
 
-Purpose of Kundera's Client Consumption Framework is to enable user applications that use Kundera provide new ways for other clients to interact with it. A common use case is a reporting solution on NoSQL datastore that is not part of core-application but is hosted elsewhere. This framework provides a layer that other client applications can interact to, and leverage Kundera's power and simplicity, not to forget business logic that's already been written as part for core application.
+Purpose of Kundera's Client Consumption Framework is to enable Kundera powered applications to provide new ways for other clients to interact with it. A common use case is a reporting solution on NoSQL datastore that is not part of core-application but is hosted elsewhere. This framework provides a layer that other client applications can interact to. Those client applications can leverage Kundera's power and simplicity, not to forget business logic that's already been written as part of core application.
 
 # Supported Interfaces
 
