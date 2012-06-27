@@ -103,12 +103,27 @@ http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/ses
 **HTTP Method:** GET
 
 **Headers to be set:** 
+```
 Name: x-at
 Value: <Application token>
-
+```
 **Output:** Response status of OK, with Session token as String value.
 
 ### Begin Transaction
+After creating a session, you can group a set of CRUD operations a part of transaction. You begin a transaction using this interface.
+
+**URL:**
+```
+http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/tx
+```
+**HTTP Method:** GET
+
+**Headers to be set:** 
+```
+Name: x-st
+Value: <Session token>
+```
+**Output:** Response status of OK.
 
 ### Write Entity
 
@@ -124,10 +139,67 @@ Value: <Application token>
 
 ### Commit Transaction
 
+You can commit a transaction using this interface.
+
+**URL:**
+```
+http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/tx
+```
+**HTTP Method:** POST
+
+**Headers to be set:** 
+```
+Name: x-st
+Value: <Session token>
+```
+
 ### Rollback Transaction
+
+You can rollback a transaction using this interface.
+
+**URL:**
+```
+http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/tx
+```
+**HTTP Method:** DELETE
+
+**Headers to be set:** 
+```
+Name: x-st
+Value: <Session token>
+```
 
 ### Close session
 
-### Close Application
+After you are done with a session, you can close it and discard session token variable.
 
+**URL:**
+```
+http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/session
+```
+**HTTP Method:** DELETE
+
+**Headers to be set:** 
+```
+Name: x-st
+Value: <Session token>
+```
+**Output:** Response status of OK, with Session token as String value.
+
+### Close Application
+Typically while shutting down your REST client application, you would want to get rid of (or close gracifully) your connection to Kundera. This would invalid Application Token.
+
+**URL:**
+```
+http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/application
+```
+**HTTP Method:** DELETE
+
+**Headers to be set:** 
+```
+Name: x-at
+Value: <Application token>
+```
+
+**Output:** Response status of OK.
 
