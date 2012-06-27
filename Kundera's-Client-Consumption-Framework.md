@@ -142,16 +142,190 @@ Value: <Session token>
 **Output:** Response status of OK.
 
 ### Write Entity
+This interface is for inserting a record into database once you've got a session token.
+
+**URL:**
+```
+http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/<Class Name>
+```
+**HTTP Method:** POST
+
+**POST Body:** 
+Put your entity object in XML/ JSON format (as the case may be) into POST body.
+
+Example:
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<book>
+	<isbn>1111111111111</isbn>
+	<author>Vijay</author>
+	<publication>Willey</publication>
+</book>
+```
+
+**Corresponding JPA operation:**
+```
+entityManager.persist(entityObject);
+```
+**Headers to be set:** 
+```
+Name: x-st
+Value: <Session token>
+```
+**Output:** Response status of OK.
 
 ### Find Entity by primary key
+This interface is for retrieving a record from database.
+
+**URL:**
+```
+http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/<Class Name>/<primary key>
+```
+**HTTP Method:** GET
+
+**Corresponding JPA operation:**
+```
+entityManager.find(entityClass, primaryKey);
+
+```
+**Headers to be set:** 
+```
+Name: x-st
+Value: <Session token>
+```
+**Output:** Response status of OK with output entity string XML/ JSON format as the case may be.
 
 ### Update Entity
+This interface is for updating a record into database.
+
+**URL:**
+```
+http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/<Class Name>
+```
+**HTTP Method:** PUT
+
+**PUT Body:** 
+Put your modified entity object in XML/ JSON format (as the case may be) into PUT body.
+
+Example:
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<book>
+	<isbn>1111111111111</isbn>
+	<author>Saurabh</author>
+	<publication>McGraw</publication>
+</book>
+```
+
+**Corresponding JPA operation:**
+```
+entityManager.merge(entityObject);
+```
+
+**Headers to be set:** 
+```
+Name: x-st
+Value: <Session token>
+```
+**Output:** Response status of OK.
 
 ### Delete Entity
+This interface is for deleting a record from database.
+
+**URL:**
+```
+http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/<Class Name>/<primary key>
+```
+**HTTP Method:** DELETE
+
+**Corresponding JPA operation:**
+```
+entityManager.remove(entityObject);
+
+```
+**Headers to be set:** 
+```
+Name: x-st
+Value: <Session token>
+```
+**Output:** Response status of OK with output entity string XML/ JSON format as the case may be.
 
 ### Select all records
+This interface is for retrieving all records for a given entity from database.
+
+**URL:**
+```
+http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/query/<Class Name>/all
+```
+**HTTP Method:** GET
+
+**Corresponding JPA operation:**
+```
+Query query = entityManager.createQuery("select p from Person p");
+return query.getResultList();
+```
+**Headers to be set:** 
+```
+Name: x-st
+Value: <Session token>
+```
+**Output:** Response status of OK with output entities in XML/ JSON format as the case may be.
+Example:
+
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<books>
+   <book>
+	<isbn>1111111111111</isbn>
+	<author>Saurabh</author>
+	<publication>McGraw</publication>
+   </book>
+   <book>
+	<isbn>2222222222222</isbn>
+	<author>Amresh</author>
+	<publication>Willey</publication>
+   </book>
+</books>
+```
 
 ### Run JPA Query
+This interface is for running a JPA query and retrieving all matching records from database.
+
+**URL:**
+```
+http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/query/<JPA Query>
+```
+**HTTP Method:** GET
+
+**Corresponding JPA operation:**
+```
+Query query = entityManager.createQuery(jpaQueryString);
+return query.getResultList();
+```
+
+**Headers to be set:** 
+```
+Name: x-st
+Value: <Session token>
+```
+**Output:** Response status of OK with output entities in XML/ JSON format as the case may be.
+
+Example:
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<books>
+   <book>
+	<isbn>1111111111111</isbn>
+	<author>Saurabh</author>
+	<publication>McGraw</publication>
+   </book>
+   <book>
+	<isbn>2222222222222</isbn>
+	<author>Amresh</author>
+	<publication>Willey</publication>
+   </book>
+</books>
+```
 
 ### Commit Transaction
 
