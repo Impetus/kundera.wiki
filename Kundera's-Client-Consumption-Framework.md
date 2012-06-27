@@ -61,6 +61,12 @@ While starting your REST client application, you would need to get Application t
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/application/<persistence units>
 ```
+
+**Corresponding JPA operation:**
+```
+Persistence.createEntityManagerFactory(persistenceUnits);
+```
+ 
 **HTTP Method:** GET
 
 **Headers to be set:** None
@@ -73,6 +79,12 @@ http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/app
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/metadata/schemaList/<persistence units>
 ```
+
+**Corresponding JPA operation:**
+```
+entityManagerFactory.getMetaModel();
+```
+
 **HTTP Method:** GET
 
 **Headers to be set:** None
@@ -169,6 +181,38 @@ Name: x-st
 Value: <Session token>
 ```
 
+### Flush session
+You may choose to flush session as and when you need it.
+
+**URL:**
+```
+http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/session
+```
+**HTTP Method:** PUT
+
+**Headers to be set:** 
+```
+Name: x-st
+Value: <Session token>
+```
+**Output:** Response status of OK.
+
+### Clear session
+You may choose to clear session as and when you need it.
+
+**URL:**
+```
+http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/session/clear
+```
+**HTTP Method:** DELETE
+
+**Headers to be set:** 
+```
+Name: x-st
+Value: <Session token>
+```
+**Output:** Response status of OK.
+
 ### Close session
 
 After you are done with a session, you can close it and discard session token variable.
@@ -184,7 +228,7 @@ http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/ses
 Name: x-st
 Value: <Session token>
 ```
-**Output:** Response status of OK, with Session token as String value.
+**Output:** Response status of OK.
 
 ### Close Application
 Typically while shutting down your REST client application, you would want to get rid of (or close gracifully) your connection to Kundera. This would invalid Application Token.
