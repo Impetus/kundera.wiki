@@ -61,14 +61,12 @@ While starting your REST client application, you would need to get Application t
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/application/<persistence units>
 ```
+**HTTP Method:** GET
 
 **Corresponding JPA operation:**
 ```
 Persistence.createEntityManagerFactory(persistenceUnits);
 ```
- 
-**HTTP Method:** GET
-
 **Headers to be set:** None
 
 **Output:** Response status of OK, with Application token as String value.
@@ -79,14 +77,12 @@ Persistence.createEntityManagerFactory(persistenceUnits);
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/metadata/schemaList/<persistence units>
 ```
+**HTTP Method:** GET
 
 **Corresponding JPA operation:**
 ```
 entityManagerFactory.getMetaModel();
 ```
-
-**HTTP Method:** GET
-
 **Headers to be set:** None
 
 **Output:** Response status of OK, with schema info as per below format:
@@ -112,14 +108,12 @@ For performing a (group of) CRUD operation, you would need to get session token.
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/session
 ```
+**HTTP Method:** GET
 
 **Corresponding JPA operation:**
 ```
 entityManagerFactory.createEntityManager();
 ```
-
-**HTTP Method:** GET
-
 **Headers to be set:** 
 ```
 Name: x-at
@@ -134,14 +128,12 @@ After creating a session, you can group a set of CRUD operations a part of trans
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/tx
 ```
+**HTTP Method:** GET
 
 **Corresponding JPA operation:**
 ```
 entityManager.getTransaction().begin();
 ```
-
-**HTTP Method:** GET
-
 **Headers to be set:** 
 ```
 Name: x-st
@@ -169,14 +161,12 @@ You can commit a transaction using this interface.
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/tx
 ```
+**HTTP Method:** POST
 
 **Corresponding JPA operation:**
 ```
 entityManager.getTransaction().commit();
 ```
-
-**HTTP Method:** POST
-
 **Headers to be set:** 
 ```
 Name: x-st
@@ -191,14 +181,12 @@ You can rollback a transaction using this interface.
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/tx
 ```
+**HTTP Method:** DELETE
 
 **Corresponding JPA operation:**
 ```
 entityManager.getTransaction().rollback();
 ```
-
-**HTTP Method:** DELETE
-
 **Headers to be set:** 
 ```
 Name: x-st
@@ -212,14 +200,12 @@ You may choose to flush session as and when you need it.
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/session
 ```
+**HTTP Method:** PUT
 
 **Corresponding JPA operation:**
 ```
 entityManager.flush();
 ```
-
-**HTTP Method:** PUT
-
 **Headers to be set:** 
 ```
 Name: x-st
@@ -234,13 +220,12 @@ You may choose to clear session as and when you need it.
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/session/clear
 ```
+**HTTP Method:** DELETE
 
 **Corresponding JPA operation:**
 ```
 entityManager.clear();
 ```
-
-**HTTP Method:** DELETE
 
 **Headers to be set:** 
 ```
@@ -257,13 +242,12 @@ After you are done with a session, you can close it and discard session token va
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/session
 ```
+**HTTP Method:** DELETE
 
 **Corresponding JPA operation:**
 ```
 entityManager.close();
 ```
-
-**HTTP Method:** DELETE
 
 **Headers to be set:** 
 ```
@@ -279,14 +263,12 @@ Typically while shutting down your REST client application, you would want to ge
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/application
 ```
+**HTTP Method:** DELETE
 
 **Corresponding JPA operation:**
 ```
 entityManagerFactory.close();
 ```
-
-**HTTP Method:** DELETE
-
 **Headers to be set:** 
 ```
 Name: x-at
