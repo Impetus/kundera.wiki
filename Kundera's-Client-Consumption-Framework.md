@@ -93,8 +93,10 @@ entityManagerFactory.getMetaModel();
 	<schemaList>
 		<schemaName>KunderaExamples</schemaName>
 		<tables>
+                    <table>
 			<entityClassName>Book</entityClassName>
 			<tableName>BOOK</tableName>
+                    </table>
 		</tables>
 	</schemaList>
 </schemaMetadata>
