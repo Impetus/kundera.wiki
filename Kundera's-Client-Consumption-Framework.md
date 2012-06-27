@@ -112,6 +112,12 @@ For performing a (group of) CRUD operation, you would need to get session token.
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/session
 ```
+
+**Corresponding JPA operation:**
+```
+entityManagerFactory.createEntityManager();
+```
+
 **HTTP Method:** GET
 
 **Headers to be set:** 
@@ -128,6 +134,12 @@ After creating a session, you can group a set of CRUD operations a part of trans
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/tx
 ```
+
+**Corresponding JPA operation:**
+```
+entityManager.getTransaction().begin();
+```
+
 **HTTP Method:** GET
 
 **Headers to be set:** 
@@ -157,6 +169,12 @@ You can commit a transaction using this interface.
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/tx
 ```
+
+**Corresponding JPA operation:**
+```
+entityManager.getTransaction().commit();
+```
+
 **HTTP Method:** POST
 
 **Headers to be set:** 
@@ -173,6 +191,12 @@ You can rollback a transaction using this interface.
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/tx
 ```
+
+**Corresponding JPA operation:**
+```
+entityManager.getTransaction().rollback();
+```
+
 **HTTP Method:** DELETE
 
 **Headers to be set:** 
@@ -188,6 +212,12 @@ You may choose to flush session as and when you need it.
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/session
 ```
+
+**Corresponding JPA operation:**
+```
+entityManager.flush();
+```
+
 **HTTP Method:** PUT
 
 **Headers to be set:** 
@@ -204,6 +234,12 @@ You may choose to clear session as and when you need it.
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/session/clear
 ```
+
+**Corresponding JPA operation:**
+```
+entityManager.clear();
+```
+
 **HTTP Method:** DELETE
 
 **Headers to be set:** 
@@ -221,6 +257,12 @@ After you are done with a session, you can close it and discard session token va
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/session
 ```
+
+**Corresponding JPA operation:**
+```
+entityManager.close();
+```
+
 **HTTP Method:** DELETE
 
 **Headers to be set:** 
@@ -237,6 +279,12 @@ Typically while shutting down your REST client application, you would want to ge
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/application
 ```
+
+**Corresponding JPA operation:**
+```
+entityManagerFactory.close();
+```
+
 **HTTP Method:** DELETE
 
 **Headers to be set:** 
