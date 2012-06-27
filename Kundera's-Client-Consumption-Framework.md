@@ -80,10 +80,33 @@ http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/met
 **Output:** Response status of OK, with schema info as per below format:
 
 ```
-
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<schemaMetadata>
+	<schemaList>
+		<schemaName>KunderaExamples</schemaName>
+		<tables>
+			<entityClassName>Book</entityClassName>
+			<tableName>BOOK</tableName>
+		</tables>
+	</schemaList>
+</schemaMetadata>
 ```
 
 ### Get Session Token
+
+For performing a (group of) CRUD operation, you would need to get session token. It will exist as long as you don't close session. Your client application would typically store it into a local variable and discard it after closing session.
+
+**URL:**
+```
+http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/session
+```
+**HTTP Method:** GET
+
+**Headers to be set:** 
+Name: x-at
+Value: <Application token>
+
+**Output:** Response status of OK, with Session token as String value.
 
 ### Begin Transaction
 
