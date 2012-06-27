@@ -97,6 +97,10 @@ entityManagerFactory.getMetaModel();
 			<entityClassName>Book</entityClassName>
 			<tableName>BOOK</tableName>
                     </table>
+                    <table>
+			<entityClassName>Song</entityClassName>
+			<tableName>SONG</tableName>
+                    </table>
 		</tables>
 	</schemaList>
 </schemaMetadata>
