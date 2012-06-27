@@ -41,7 +41,7 @@ Kundera uses Jersey implementation of JAX-RS for implementing REST resources. Yo
 </web-app>
 ```
 
-## REST URLs supported
+## REST Operations supported
 
 Operations supported in Kundera are explained below:
 
