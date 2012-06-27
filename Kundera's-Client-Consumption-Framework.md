@@ -10,4 +10,101 @@ Before we explain further, see image below to understand how it works:
 
 ![Kundera's Client Consumption Framework](https://docs.google.com/uc?id=0Bw5c4oycbYfdQ3ZTU0hGRFBPN28)
 
+# How to use
+
+## Configuration
+Kundera uses Jersey implementation of JAX-RS for implementing REST resources. You would need to put an entry of JAX-RS Servlet into web.xml file in your web application that uses Kundera.
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns="http://java.sun.com/xml/ns/javaee" xmlns:web="http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd"
+	xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd"
+	id="WebApp_ID" version="2.5">	
+	<servlet>		
+		<servlet-name>JAX-RS Servlet</servlet-name>		
+		<servlet-class>com.sun.jersey.spi.container.servlet.ServletContainer</servlet-class>
+		<init-param>
+			<param-name>com.sun.jersey.config.property.packages</param-name>
+			<param-value>com.impetus.kundera.rest.resources</param-value>
+		</init-param>
+		<init-param>
+			<param-name>com.sun.jersey.config.feature.Redirect</param-name>
+			<param-value>true</param-value>
+		</init-param>
+		<load-on-startup>1</load-on-startup>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>JAX-RS Servlet</servlet-name>
+		<url-pattern>/rest/*</url-pattern>
+	</servlet-mapping>
+</web-app>
+```
+
+## REST URLs supported
+
+Operations supported in Kundera are explained below:
+
+We'll use these acronyms:
+```
+<host> : Host URL where Kundera powered web application is hosted.
+<port> : Port on while web application listens.
+<web-context-url> : Web context URL.
+<JAX-RS Servlet URL Path> : URL path of JAX-RS servlet. In the above web.xml file, its value is /rest.
+```
+
+### Get Application Token
+
+While starting your REST client application, you would need to get Application token. Your client application would typically store it into session or a variable that is available throughout application uptime.
+
+**URL:**
+```
+http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/application/<persistence units>
+```
+**HTTP Method:** GET
+
+**Headers to be set:** None
+
+**Output:** Response status of OK, with Application token as String value.
+
+### Get Schema Metadata
+
+**URL:**
+```
+http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/metadata/schemaList/<persistence units>
+```
+**HTTP Method:** GET
+
+**Headers to be set:** None
+
+**Output:** Response status of OK, with schema info as per below format:
+
+```
+
+```
+
+### Get Session Token
+
+### Begin Transaction
+
+### Write Entity
+
+### Find Entity by primary key
+
+### Update Entity
+
+### Delete Entity
+
+### Select all records
+
+### Run JPA Query
+
+### Commit Transaction
+
+### Rollback Transaction
+
+### Close session
+
+### Close Application
+
 
