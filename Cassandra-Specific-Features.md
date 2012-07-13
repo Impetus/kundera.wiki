@@ -33,4 +33,36 @@ placement_strategy=org.apache.cassandra.locator.NetworkTopologyStrategy
 
 ## Counter Column Family
 
+[Counter column families](http://wiki.apache.org/cassandra/Counters), available starting with Cassandra 0.8.0, are supported in Kundera. They are specified in kundera-cassandra.properties file as comma separated list:
+
+```
+cf_defs=<Counter column family Name>|<Default Validation Class>|<Comparator Type>
+```
+
+An example entry is:
+
+```
+cf_defs=MyCounterColumnFamily1|CounterColumnType|UTF8Type,MyCounterColumnFamily2|CounterColumnType|UTF8Type
+```
+
+Please note that <Counter column family Name> should be same as the table name specified at entity class definition, like this:
+
+```
+@Entity
+@Table(name = "MyCounterColumnFamily1", schema = "KunderaExamples@cassandra_pu")
+public class WebPageHitCounter
+{
+    @Id
+    private String id;
+
+    @Column
+    private int counter;
+
+    //getters and setters
+}
+```
+
+For example on how to use this feature, refer to test class [CountersTest](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/java/com/impetus/client/crud/countercolumns/CountersTest.java) and [SuperCountersTest](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/java/com/impetus/client/crud/countercolumns/SuperCountersTest.java).
+
+
 ## Inverted Indexing
