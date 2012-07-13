@@ -24,6 +24,8 @@ Data-store Specific Features
 * [Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Cassandra-Specific-Features)
 * [HBase](https://github.com/impetus-opensource/Kundera/wiki/HBase-Specific-Features)
 
+[[Transaction Management in Kundera]]
+
 [[Kundera Performance]]
 
 [[Troubleshooting]]
