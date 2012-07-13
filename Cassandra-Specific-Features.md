@@ -66,3 +66,21 @@ For example on how to use this feature, refer to test class [CountersTest](https
 
 
 ## Inverted Indexing
+
+As a default behavior, Kundera uses Cassandra's secondary indexing mechanism for querying on columns in a column family. A limitation of secondary indexing is that it doesn't support querying on columns within super columns. 
+
+To overcome this limitation, users have an option to use Lucene Indexing, which can be switched on by specifying "index_home_dir" property in persistence.xml. It enables users to run queries in column families as well as super column families.
+
+For those who don't want to use Lucene indexing because of performance or other reasons, inverted indexing is an alternative. You can turn it on via specifying below property in kundera-cassandra.properties:
+
+```
+inverted.indexing.enabled=true
+```
+
+It enables insertion of records in inverted index column family when user inserts records in the original column family.
+When you run JPA query for searching a column within a super column, Kundera searches in inverted index first, retrieves Row key, and then finds records from original column family.
+
+For an example: See [TwissandraTest](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/java/com/impetus/client/twitter/TwissandraTest.java).
+
+
+
