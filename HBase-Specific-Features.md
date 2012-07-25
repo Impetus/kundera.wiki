@@ -34,4 +34,33 @@ cf_defs=PERSON|GZ|123456|5|2,DEPARTMENT|LZO|654321|3|1
 An sample property file is available [here](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-hbase/src/test/resources/kundera-hbase.properties).
 
 
+## Filters and Filter Lists
+
+Kundera supports HBase [Client Request Filters](http://hbase.apache.org/book/client.filter.html) in order to perform even more granular queries. An example code snippet [from here](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-hbase/src/test/java/com/impetus/client/hbase/crud/PersonHBaseTest.java) is shown below. 
+
+```
+EntityManagerFactory emf = Persistence.createEntityManagerFactory("hbase_pu");
+EntityManager em = emf.createEntityManager();
+
+/* Returns you a map of persistence unit and Kundera Clients */ 
+Map<String, Client> clients = (Map<String, Client>) em.getDelegate();
+
+Client client = clients.get("hbase_pu");
+
+//Create filter, it will apply on all operation on this entity manager
+Filter f = new QualifierFilter();
+f = new SingleColumnValueFilter("PERSON_NAME".getBytes(), "PERSON_NAME".getBytes(), CompareOp.EQUAL,
+                "vivek".getBytes());
+((HBaseClient) client).setFilter(f);  // Set filter in client
+
+em.clear();    
+
+Query q = em.createQuery("Select p from Person p");
+List<Person> results = q.getResultList();   //Filter on PERSON_NAME automatically applied
+
+em.close();
+emf.close();
+```
+
+
 [[Home]]
