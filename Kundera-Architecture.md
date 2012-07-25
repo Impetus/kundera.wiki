@@ -8,6 +8,7 @@ At the heart of the Kundera lies kundera-core (or Kundera Kernel) which contains
 * Query parser.
 * Automatic schema generation.
 * Annotation processor.
+* Transaction Management.
 * Utilities among others.
 
 User applications interact with JPA interfaces that are implemented by Kundera persistence provider. 
