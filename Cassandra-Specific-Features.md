@@ -62,6 +62,9 @@ public class WebPageHitCounter
 }
 ```
 
+A sample property file is here:
+https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/resources/kundera-cassandra.properties
+
 For example on how to use this feature, refer to test class [CountersTest](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/java/com/impetus/client/crud/countercolumns/CountersTest.java) and [SuperCountersTest](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/java/com/impetus/client/crud/countercolumns/SuperCountersTest.java).
 
 
@@ -69,7 +72,7 @@ For example on how to use this feature, refer to test class [CountersTest](https
 
 As a default behavior, Kundera uses Cassandra's secondary indexing mechanism for querying on columns in a column family. A limitation of secondary indexing is that it doesn't support querying on columns within super columns. 
 
-To overcome this limitation, users have an option to use Lucene Indexing, which can be switched on by specifying "index_home_dir" property in persistence.xml. It enables users to run queries in column families as well as super column families.
+To overcome this limitation, users have an option to use Lucene Indexing, which can be switched on by specifying "index.home.dir" property in persistence.xml. It enables users to run queries in column families as well as super column families.
 
 For those who don't want to use Lucene indexing because of performance or other reasons, inverted indexing is an alternative. You can turn it on via specifying below property in kundera-cassandra.properties:
 
