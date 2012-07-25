@@ -18,7 +18,7 @@ zookeeper_port = 2181
 You can specify column-family specific configurations and they will be applied on corresponding column families. Just put below comma-separated entry in kundera-hbase.properties:
 
 ```
-cf_defs=<Entity class name>|<Compression algorithm>|<Time to live>|<Max Version>|<min Version>
+cf_defs=<Table Name>|<Compression algorithm>|<Time to live>|<Max Version>|<min Version>
 ```
 
 Possible values for Compression algorithm are: GZ, LZO, SNAPPY and NONE.
@@ -27,5 +27,8 @@ Possible values for Compression algorithm are: GZ, LZO, SNAPPY and NONE.
 An example is:
 
 ```
-cf_defs=Person|GZ|123456|5|2,Department|LZO|654321|3|1
+cf_defs=PERSON|GZ|123456|5|2,DEPARTMENT|LZO|654321|3|1
 ```
+
+
+[[Home]]
