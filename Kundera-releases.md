@@ -1,8 +1,17 @@
 ## Latest stable release:
 
-### Kundera 2.0.6:
+### Kundera 2.0.7:
 
-Kundera is divided into 4 modules. Each module corresponds to a datastore and has its own jar. Depending upon your requirement, you can download and include them into your java project:
+Kundera is divided into 6 modules. Depending upon your requirement, you can download and include them into your java project:
+
+
+If you want to build from source, pull the **tag** **"2.0.7"** from https://github.com/impetus-opensource/Kundera
+
+Development Branch would be trunk, Check out the examples site! https://github.com/impetus-opensource/Kundera-Examples
+
+## Older Releases:
+
+### Kundera 2.0.6:
 
 [kundera-cassandra-2.0.6](https://github.com/downloads/impetus-opensource/Kundera/kundera-cassandra-2.0.6-jar-with-dependencies.jar)
 
@@ -11,13 +20,6 @@ Kundera is divided into 4 modules. Each module corresponds to a datastore and ha
 [kundera-mongo-2.0.6](https://github.com/downloads/impetus-opensource/Kundera/kundera-mongo-2.0.6-jar-with-dependencies.jar)
 
 [kundera-rdbms-2.0.6](https://github.com/downloads/impetus-opensource/Kundera/kundera-rdbms-2.0.6-jar-with-dependencies.jar)
-
-
-If you want to build from source, pull the **tag** **"2.0.6"** from https://github.com/impetus-opensource/Kundera
-
-Development Branch would be 2.0.7, Check out the examples site! https://github.com/impetus-opensource/Kundera-Examples
-
-## Older Releases:
 
 ### Kundera 2.0.5:
 
