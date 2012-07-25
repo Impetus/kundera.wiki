@@ -168,4 +168,6 @@ public class CassandraSchemaManager extends AbstractSchemaManager implements Sch
 Kundera Kernel is designed in such a way that it promotes writing high level client implementations and plugging them into it. (In fact that's how kundera-hbase and kundera-mongo modules were built). 
 
 Lastly, if this idea looks catchy and exciting and you want to write your own high level client plug-in, start right away, and do let us know at kundera-discuss@googlegroups.com. There are plenty of developers here to help you out...All the best!
+
+[[Home]]
  
