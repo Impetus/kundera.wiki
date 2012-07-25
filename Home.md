@@ -20,6 +20,8 @@ Welcome to the Kundera wiki!
 
 [[Kundera's Client Extension Framework]]
 
+[[Kundera's Client Consumption Framework]]
+
 Data-store Specific Features
 * [Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Cassandra-Specific-Features)
 * [HBase](https://github.com/impetus-opensource/Kundera/wiki/HBase-Specific-Features)
