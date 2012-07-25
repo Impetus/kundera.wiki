@@ -25,7 +25,7 @@ Kundera (or any JPA provider for that matter) requires you to define persistence
 
 **kundera.cache.config.resource:** File containing L2 cache configuration.
 
-**kundera_ddl_auto_prepare** _(Optional)_**:** This is used by Kundera to automatically generate schema and tables for all entities within a given persistence unit. Possible options are:
+**kundera.ddl.auto.prepare** _(Optional)_**:** This is used by Kundera to automatically generate schema and tables for all entities within a given persistence unit. Possible options are:
 * create: Drops(if exists) schema and then creates schema/ tables based on entity definitions.
 * create-drop: Drops(if exists) schema, creates schema/ tables based on entity definitions and finally drops schema after operation ends.
 * update: Updates schema/ tables based on entity definition.
@@ -39,7 +39,7 @@ Kundera (or any JPA provider for that matter) requires you to define persistence
 
 **kundera.pool.size.max.total** _(Optional)_**:** Cap on the total number of instances from all nodes combined.
 
-**index_home_dir** _(Optional)_**:** Directory path where you intend to store Lucene indexes (if you chose to use lucene indexes instead of inbuilt secondary indexes provided by underlying datastore). You must specify this value for HBase.
+**index.home.dir** _(Optional)_**:** Directory path where you intend to store Lucene indexes (if you chose to use lucene indexes instead of inbuilt secondary indexes provided by underlying datastore). You must specify this value for HBase.
 
 
 [[Home]]
