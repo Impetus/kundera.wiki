@@ -8,7 +8,7 @@ Visit: https://github.com/impetus-opensource/Kundera-Examples
 4. Twitter like application using Kundera ([Twitter](https://github.com/impetus-opensource/Kundera-Examples/wiki/Twitter))
 5. Cross-datastore persistence using Kundera ([Cross-datastore Persistence](https://github.com/impetus-opensource/Kundera-Examples/wiki/Cross-datastore-persistence-using-Kundera))
 6. Transitive Persistence using Kundera ([Pickr](https://github.com/impetus-opensource/Kundera-Examples/wiki/Pickr))
-7. Web-based application using JTA transactions ([Twitample](https://github.com/xamry/twitample))
+7. Web-based application that uses JTA transactions on all operations using Kundera ([Twitample](https://github.com/xamry/twitample))
 
 
 
