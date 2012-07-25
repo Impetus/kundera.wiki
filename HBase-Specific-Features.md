@@ -1,1 +1,31 @@
-Coming soon...
+Kundera allows you to specify data-store specific hooks into a configuration file. You need to add below property into persistence.xml for your persistence unit. Here kundera-hbase.properties is the name of configuration file that must be in classpath of your application:
+
+```
+<property name="kundera_client_property" value="kundera-hbase.properties" />
+```
+
+You specify properties in this file as key-value pairs.
+
+## Zookeeper host and port
+
+```
+zookeeper_host = localhost
+zookeeper_port = 2181
+```
+
+## Column Family related configuration
+
+You can specify column-family specific configurations and they will be applied on corresponding column families. Just put below comma-separated entry in kundera-hbase.properties:
+
+```
+cf_defs=<Entity class name>|<Compression algorithm>|<Time to live>|<Max Version>|<min Version>
+```
+
+Possible values for Compression algorithm are: GZ, LZO, SNAPPY and NONE.
+
+
+An example is:
+
+```
+cf_defs=Person|GZ|123456|5|2,Department|GZ|654321|3|1
+```
