@@ -7,29 +7,29 @@ Best use of kundera auto-schema generation is in test cases, because before runn
 Those from the MongoDB world already know how great it feels. Schema and tables are created/ updated automatically when you insert/ update records.
 
 ## Configuration
-All you have to do is to put a property named "kundera_ddl_auto_prepare" under <property></property> tag inside your persistence unit. Possible options are listed below:
+All you have to do is to put a property named "kundera.ddl.auto.prepare" under <property></property> tag inside your persistence unit. Possible options are listed below:
 
 **1. create:** It will first drop table if exist, then  create table.
 ```
-<property name="kundera_ddl_auto_prepare" value="create" />
+<property name="kundera.ddl.auto.prepare" value="create" />
 ```
 
 **2. create-drop:** First it will drop table if exist, then  create table and at last if you close emf ,then it will drop the created table.
 
 ```
-<property name="kundera_ddl_auto_prepare" value="create-drop" />
+<property name="kundera.ddl.auto.prepare" value="create-drop" />
 ```
 
 **3. update:** It will update table if exist, else it would create table.
 
 ```
-<property name="kundera_ddl_auto_prepare" value="update" />
+<property name="kundera.ddl.auto.prepare" value="update" />
 ```
 
 **4. validate:** It validates your entity to existing table,  if not matched, throws error.
 
 ```
-<property name="kundera_ddl_auto_prepare" value="validate" />
+<property name="kundera.ddl.auto.prepare" value="validate" />
 ```
 
 **Note:** In case you want to generate secondary indexes on entity columns, you have to specify this using annotation @Index at entity class like this:
@@ -61,7 +61,7 @@ _@Index(index = true, columns = {name of columns})_
 			<property name="kundera.cache.provider.class"
 				value="com.impetus.kundera.cache.ehcache.EhCacheProvider" />
 			<property name="kundera.cache.config.resource" value="/ehcache-test.xml" />
-			<property name="kundera_ddl_auto_prepare" value="create" />
+			<property name="kundera.ddl.auto.prepare" value="create" />
 		</properties>
 	</persistence-unit>
 </persistence>
