@@ -86,4 +86,4 @@ When you run JPA query for searching a column within a super column, Kundera sea
 For an example: See [TwissandraTest](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/java/com/impetus/client/twitter/TwissandraTest.java).
 
 
-
+[[Home]]
