@@ -6,7 +6,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
 
 ## Download and include Kundera Jar
 
-   You can either download Kundera dependency jar [from here](https://github.com/impetus-opensource/Kundera/wiki/Download-Kundera) and include it into your project. Or  you can also download it from maven repository by including below code snippet into you pom.xml for your maven project. 
+   You can either download Kundera dependency jar [from here](https://github.com/impetus-opensource/Kundera/wiki/Download-Kundera) (only kundera-cassandra required for this example)and include it into your project. Or  you can also download it from maven repository by including below code snippet into you pom.xml for your maven project. 
 
 ```
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -48,7 +48,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
 		<dependency>
 			<groupId>com.impetus.client</groupId>
 			<artifactId>kundera-cassandra</artifactId>
-			<version>2.0.6</version>
+			<version>2.0.7</version>
 		</dependency>
 	</dependencies>
 
@@ -157,7 +157,7 @@ public class User
 ### Create Keyspace and Column family in cassandra
 
 ```
-amresh@impetus-ubuntu:/usr/local/apache-cassandra-0.8.2/bin$ ./cassandra-cli --host localhost --port 9160
+amresh@impetus-ubuntu:/usr/local/apache-cassandra-1.1.2/bin$ ./cassandra-cli --host localhost --port 9160
 Connected to: "Test Cluster" on localhost/9160
 Welcome to the Cassandra CLI.
 Type 'help;' or '?' for help.
