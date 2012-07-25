@@ -63,7 +63,7 @@ javax.transaction.UserTransaction interface provides following methods for defin
 
 KunderaJTAUserTransaction class in Kundera implements this interface. This makes it possible for container to call UserTransaction methods for transaction management.
 
-We have built a web application called twitample (available on Github [here](https://github.com/xamry/twitample)). It runs in tomcat and use JTA on all data-store operations. Feel free to run this and see code to get a feel of it.
+We have built a web application called twitample (available on Github [here](https://github.com/xamry/twitample)). It runs in tomcat and uses JTA on all data-store operations. Feel free to run this and see code to get a feel of it.
 
 
 
