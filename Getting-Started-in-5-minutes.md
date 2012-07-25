@@ -6,7 +6,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
 
 ## Download and include Kundera Jar
 
-   You can either download Kundera dependency jar [from here](https://github.com/downloads/impetus-opensource/Kundera/kundera-cassandra-2.0.5-jar-with-dependencies.jar) and include it into your project. Or  you can also download it from maven repository by including below code snippet into you pom.xml for your maven project. 
+   You can either download Kundera dependency jar [from here](https://github.com/downloads) and include it into your project. Or  you can also download it from maven repository by including below code snippet into you pom.xml for your maven project. 
 
 ```
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -68,7 +68,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
 
 ## Write persistence.xml file
 
-Make sure to put it undera META-INF folder in your classpath.
+Make sure to put it under a META-INF folder in your classpath.
 ```
 <persistence xmlns="http://java.sun.com/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xsi:schemaLocation="http://java.sun.com/xml/ns/persistence
