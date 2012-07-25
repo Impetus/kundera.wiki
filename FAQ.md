@@ -31,10 +31,14 @@ Photographer --------->    Album   --------->   Photo
 With Kundera, all you need to do is create entity classes and define relationships. With entity class, you specify which datastore it is going to be persisted into. And that's it. You call one persist method of EntityManager and it persists all related entities into their corresponding datastores. Find, remove and JPA queries work in a similar way.
 
 
-**Q:** Why does Kundera use and provides two different ways of secondary indexing?
+**Q:** Why does Kundera use and provide two different ways of secondary indexing?
 
 **A:** Kundera depends on secondary indexing in order to give you strong JPA query support. It supports two options (Lucene text based indexing and data store inbuilt secondary indexing) via a property in persistence.xml. 
 
 Querying, if used with underlying data store inbuilt secondary indexing, would be faster as compared to Lucene. However, not all query features may be available with this option. Lucene based querying would give you more flexibility and query options.
+
+**Q:** OK...OK...I understand simplicity, ease of use and all that stuff, but what about flexibility and power that I am accustomed to while using that plain vanilla low level library like thrift?
+
+**A:** We understand JPA was built for relational databases and may not always allow you ways to perform functions (many times with certain tweaks) that are NoSQL specific. That's the reason we introduced data-store specific configuration in Kundera-2.0.7. For more on this, refer to Data-store Specific Features section on [[Home]].
 
 [[Home]]
