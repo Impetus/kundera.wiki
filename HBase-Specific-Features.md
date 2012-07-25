@@ -31,7 +31,7 @@ cf_defs=PERSON|GZ|123456|5|2,DEPARTMENT|LZO|654321|3|1
 ```
 
 
-An sample property file is available here:
-https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-hbase/src/test/resources/kundera-hbase.properties
+An sample property file is available [here](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-hbase/src/test/resources/kundera-hbase.properties).
+
 
 [[Home]]
