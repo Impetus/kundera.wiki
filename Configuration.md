@@ -41,9 +41,10 @@ Kundera (or any JPA provider for that matter) requires you to define persistence
 
 **index.home.dir** _(Optional)_**:** Directory path where you intend to store Lucene indexes (if you chose to use lucene indexes instead of inbuilt secondary indexes provided by underlying datastore). You must specify this value for HBase.
 
-**kundera.client.property** _(Optional)_**:** Name of database-specific configuration file that must be in classpath.
+**kundera.client.property** _(Optional)_**:** Name of database-specific configuration file that must be in classpath. For more, see data-store specific configuration section on [[Home]].
 
 **kundera.username** _(Optional)_**:** User name to authenticate to for Cassandra and MongoDB.
+
 **kundera.password** _(Optional)_**:** Password for login authentication for Cassandra and MongoDB.
 
 
