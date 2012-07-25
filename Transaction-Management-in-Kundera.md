@@ -1,6 +1,6 @@
-Transaction handling in NoSQL is challenging. Most of them don't provide a way to ensure atomicity and concurrency and it's programmer's responsibility to ensure those cases where things may go wrong. Things get complicated when more than one data-stores are involved (cross-datastore persistence).
+Transaction handling in NoSQL is challenging. Most of them don't provide a way to ensure atomicity and concurrency and it's programmer's responsibility to ensure those cases where things may go wrong. It gets complicated when more than one data-stores are involved (cross-datastore persistence).
 
-Kundera, being a JPA provider supports Transaction Management. There are two ways you can achieve this. Keep reading.
+Kundera, being a JPA provider supports Transaction Management. There are two ways you can achieve this:
 
 ## EntityTransaction Methods
 
