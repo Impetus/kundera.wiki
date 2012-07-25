@@ -25,6 +25,7 @@ Welcome to the Kundera wiki!
 Data-store Specific Features
 * [Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Cassandra-Specific-Features)
 * [HBase](https://github.com/impetus-opensource/Kundera/wiki/HBase-Specific-Features)
+* [MongoDB](https://github.com/impetus-opensource/Kundera/wiki/MongoDB-Specific-Features)
 
 [[Transaction Management in Kundera]]
 
