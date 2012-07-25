@@ -27,5 +27,5 @@ Possible values for Compression algorithm are: GZ, LZO, SNAPPY and NONE.
 An example is:
 
 ```
-cf_defs=Person|GZ|123456|5|2,Department|GZ|654321|3|1
+cf_defs=Person|GZ|123456|5|2,Department|LZO|654321|3|1
 ```
