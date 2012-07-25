@@ -39,6 +39,6 @@ Querying, if used with underlying data store inbuilt secondary indexing, would b
 
 **Q:** OK...OK...I understand simplicity, ease of use and all that stuff, but what about flexibility and power that I am accustomed to while using that plain vanilla low level library like thrift?
 
-**A:** We understand JPA was built for relational databases and may not always allow you ways to perform functions (many times with certain tweaks) that are NoSQL specific. That's the reason we introduced data-store specific configuration in Kundera-2.0.7. For more on this, refer to Data-store Specific Features section on [[Home]].
+**A:** We understand JPA was built for relational databases and may not always provide you ways to perform functions (many times with certain tweaks) that are NoSQL specific. That's the reason we introduced data-store specific configuration in Kundera-2.0.7. For more on this, refer to Data-store Specific Features section on [[Home]].
 
 [[Home]]
