@@ -27,3 +27,5 @@ You can configure socket timeout (in millisecond) for time period, kundera will 
 ```
 socket.timeout=10000
 ```
+
+A sample property file is available [here](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-mongo/src/test/resources/kundera-mongo.properties).
