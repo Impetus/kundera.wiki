@@ -48,6 +48,23 @@ Refer to test case [EntityTransactionTest](https://github.com/impetus-opensource
 
 ## Java Transaction API (JTA)
 
+JTA is de-facto industry standard for transaction management (especially in container-managed environment). Kundera supports JTA and it works seamlessly with Spring too.
+
+javax.transaction.UserTransaction interface provides following methods for defining transaction boundaries and managing transactions on operations. 
+
+```
+  public abstract void begin() throws NotSupportedException, SystemException;
+  public abstract void commit() throws RollbackException, HeuristicMixedException, HeuristicRollbackException, SecurityException, IllegalStateException, SystemException;
+  public abstract void rollback() throws IllegalStateException, SecurityException, SystemException;
+  public abstract void setRollbackOnly() throws IllegalStateException, SystemException;
+  public abstract int getStatus() throws SystemException;
+  public abstract void setTransactionTimeout(int paramInt) throws SystemException;
+```
+
+KunderaJTAUserTransaction class in Kundera implements this interface. This makes it possible for container to call UserTransaction methods for transaction management.
+
+We have built a web application called twitample (available on Github [here](https://github.com/xamry/twitample)). It runs in tomcat and use JTA on all data-store operations. Feel free to run this and see code to get a feel of it.
+
 
 
 
