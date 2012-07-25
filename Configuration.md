@@ -43,4 +43,8 @@ Kundera (or any JPA provider for that matter) requires you to define persistence
 
 **kundera.client.property** _(Optional)_**:** Name of database-specific configuration file that must be in classpath.
 
+**kundera.username** _(Optional)_**:** User name to authenticate to for Cassandra and MongoDB.
+**kundera.password** _(Optional)_**:** Password for login authentication for Cassandra and MongoDB.
+
+
 [[Home]]
