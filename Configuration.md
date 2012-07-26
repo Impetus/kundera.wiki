@@ -39,7 +39,7 @@ Kundera (or any JPA provider for that matter) requires you to define persistence
 
 **kundera.pool.size.max.total** _(Optional)_**:** Cap on the total number of instances from all nodes combined.
 
-**index.home.dir** _(Optional)_**:** Directory path where you intend to store Lucene indexes (if you chose to use lucene indexes instead of inbuilt secondary indexes provided by underlying datastore). You must specify this value for HBase.
+**index.home.dir** _(Optional)_**:** Directory path where you intend to store Lucene indexes (if you chose to use lucene indexes instead of inbuilt secondary indexes provided by underlying datastore).
 
 **kundera.client.property** _(Optional)_**:** Name of database-specific configuration file that must be in classpath. For more, see Data-store Specific Features section on [[Home]].
 
