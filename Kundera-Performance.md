@@ -8,8 +8,8 @@ Kundera mongo API's performance was compared against Spring data / Morphia/Nativ
 Kundera is an JPA compliant object-to-datastore maping tool and intent was to calculate the overhead that Kundera is adding while it provides the mapping and other real cool features. 
 
 ## 2.0.7 
- * [kundera cassandra performance](https://github.com/impetus-opensource/Kundera/wiki/Kundera-Cassandra-performance-2.0.5)
- * [Kundera mongo performance](https://github.com/impetus-opensource/Kundera/wiki/Kundera-Mongo-performance)
+ * [kundera cassandra performance](https://github.com/impetus-opensource/Kundera/wiki/Kundera-Cassandra-performance-2.0.7)
+ * [Kundera mongo performance](https://github.com/impetus-opensource/Kundera/wiki/Kundera-Mongo-performance 2.0.7)
 
 ## 2.0.5 
  * [kundera cassandra performance](https://github.com/impetus-opensource/Kundera/wiki/Kundera-Cassandra-performance-2.0.5)
