@@ -15,50 +15,50 @@ Recently we did performance test(over mongoDB) over current kundera release(Kund
 
 <tr>
 <td align="right">1</td>
-<td align="right">27</td>
-<td align="right">9</td>
-<td align="right">31</td>
-<td align="right">36</td>
+<td align="right">1</td>
+<td align="right">5</td>
+<td align="right">119</td>
+<td align="right">37</td>
 </tr>
 
 <tr>
 <td align="right">1000</td>
-<td align="right">271</td>
-<td align="right">527</td>
-<td align="right">628</td>
-<td align="right">439</td>
+<td align="right">54</td>
+<td align="right">143</td>
+<td align="right">645</td>
+<td align="right">244</td>
 </tr>
 
 <tr>
 <td align="right">4000</td>
-<td align="right">783</td>
-<td align="right">1511</td>
-<td align="right">2061</td>
-<td align="right">1341</td>
+<td align="right">97</td>
+<td align="right">300</td>
+<td align="right">1693</td>
+<td align="right">534</td>
 </tr>
 
 <tr>
 <td align="right">40000</td>
-<td align="right">2579</td>
-<td align="right">3882</td>
-<td align="right">9623</td>
-<td align="right">4626</td>
+<td align="right">485</td>
+<td align="right">1254</td>
+<td align="right">12464</td>
+<td align="right">1664</td>
 </tr>
 
 <tr>
 <td align="right">100000</td>
-<td align="right">4051</td>
-<td align="right">6452</td>
-<td align="right">18089</td>
-<td align="right">6455</td>
+<td align="right">1476</td>
+<td align="right">2125</td>
+<td align="right">30880</td>
+<td align="right">2179</td>
 </tr>
 
 <tr>
 <td align="right">1000000</td>
-<td align="right">33864</td>
-<td align="right">38169</td>
-<td align="right">161793</td>
-<td align="right">37438</td>
+<td align="right">13561</td>
+<td align="right">18642</td>
+<td align="right">311743</td>
+<td align="right">24020</td>
 </tr>
 </table>
 
@@ -75,58 +75,58 @@ Recently we did performance test(over mongoDB) over current kundera release(Kund
 
 <tr>
 <td align="right">10</td>
-<td align="right">37</td>
-<td align="right">20</td>
-<td align="right">50</td>
-<td align="right">45</td>
+<td align="right">7</td>
+<td align="right">11</td>
+<td align="right">122</td>
+<td align="right">12</td>
 </tr>
 
 <tr>
 <td align="right">100</td>
-<td align="right">109</td>
-<td align="right">118</td>
-<td align="right">138</td>
-<td align="right">118</td>
+<td align="right">23</td>
+<td align="right">46</td>
+<td align="right">130</td>
+<td align="right">72</td>
 </tr>
 
 <tr>
 <td align="right">1000</td>
-<td align="right">501</td>
-<td align="right">829</td>
-<td align="right">1082</td>
-<td align="right">676</td>
+<td align="right">178</td>
+<td align="right">364</td>
+<td align="right">560</td>
+<td align="right">500</td>
 </tr>
 
 <tr>
 <td align="right">10000</td>
-<td align="right">4099</td>
-<td align="right">4859</td>
-<td align="right">6583</td>
-<td align="right">5065</td>
+<td align="right">1442</td>
+<td align="right">2282</td>
+<td align="right">3271</td>
+<td align="right">2814</td>
 </tr>
 
 <tr>
 <td align="right">40000</td>
-<td align="right">11572</td>
-<td align="right">13268</td>
-<td align="right">16373</td>
-<td align="right">13559</td>
+<td align="right">5734</td>
+<td align="right">7443</td>
+<td align="right">10314</td>
+<td align="right">7053</td>
 </tr>
 
 <tr>
 <td align="right">50000</td>
-<td align="right">13604</td>
-<td align="right">15844</td>
-<td align="right">19822</td>
-<td align="right">16238</td>
+<td align="right">7055</td>
+<td align="right">8470</td>
+<td align="right">12667</td>
+<td align="right">8673</td>
 </tr>
 
 <tr>
 <td align="right">100000</td>
-<td align="right">24755</td>
-<td align="right">28932</td>
-<td align="right">35576</td>
-<td align="right">29129</td>
+<td align="right">14167</td>
+<td align="right">16917</td>
+<td align="right">24668</td>
+<td align="right">17414</td>
 </tr>
 </table>
 
@@ -142,26 +142,26 @@ Recently we did performance test(over mongoDB) over current kundera release(Kund
 
 <tr>
 <td align="right">10</td>
-<td align="right">1117</td>
-<td align="right">2195</td>
-<td align="right">3677</td>
-<td align="right">2093</td>
+<td align="right">223</td>
+<td align="right">740</td>
+<td align="right">2886</td>
+<td align="right">1272</td>
 </tr>
 
 <tr>
 <td align="right">100</td>
-<td align="right">3706</td>
-<td align="right">6002</td>
-<td align="right">19177</td>
-<td align="right">6970</td>
+<td align="right">1448</td>
+<td align="right">1961</td>
+<td align="right">14542</td>
+<td align="right">2874</td>
 </tr>
 
 <tr>
 <td align="right">1000</td>
-<td align="right">28401</td>
-<td align="right">31415</td>
-<td align="right">156349</td>
-<td align="right">41367</td>
+<td align="right">12627</td>
+<td align="right">23617</td>
+<td align="right">308164</td>
+<td align="right">27199</td>
 </tr>
 </table>
 
