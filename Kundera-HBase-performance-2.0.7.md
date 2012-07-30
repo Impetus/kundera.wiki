@@ -149,12 +149,13 @@ Recently we did performance test over current kundera release(Kundera-2.0.7). Th
 
 **Source Code:** Source code for producing these results is available [here](https://github.com/downloads/impetus-opensource/Kundera/kundera-hbase-2.0.7-perf.jar).
 
-**Steps to run:**
+**Steps to run kundera & native hbase jar:**
 
 1. Download jar.
 2. java -jar <PATH to jar> -Xmx1024m -XX:MaxPermSize=128m (e.g. java -jar /home/impadmin/workspace/kundera-hbase-2.0.7-perf.jar -Xmx1024m -XX:MaxPermSize=128m
 
 **Steps to run datanucleus performance jar:**
+  
 1. Download datanucleus-performance.zip.
 2. Extract zip.
 3. java -jar <PATH to jar> {Number of records} {client type} {process mode} { number of threads} -Xmx1024m -XX:MaxPermSize=128m (e.g. java -jar /home/impadmin/workspace/datanucleus-hbase-perf.jar 1 dataNucleus b -Xmx1024m -XX:MaxPermSize=128m
