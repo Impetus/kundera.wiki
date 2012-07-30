@@ -14,44 +14,44 @@ Recently we did performance test over current kundera release(Kundera-2.0.7). Th
 
 <tr>
 <td align="right">1</td>
-<td align="right">108</td>
-<td align="right">123</td>
-<td align="right">173</td>
+<td align="right">3</td>
+<td align="right">15</td>
+<td align="right">66</td>
 </tr>
 
 <tr>
 <td align="right">1000</td>
-<td align="right">1882</td>
-<td align="right">1775</td>
-<td align="right">2016</td>
+<td align="right">167</td>
+<td align="right">211</td>
+<td align="right">1122</td>
 </tr>
 
 <tr>
 <td align="right">4000</td>
-<td align="right">5005</td>
-<td align="right">4086</td>
-<td align="right">5128</td>
+<td align="right">709</td>
+<td align="right">931</td>
+<td align="right">2422</td>
 </tr>
 
 <tr>
 <td align="right">40000</td>
-<td align="right">17882</td>
-<td align="right">16718</td>
-<td align="right">18903</td>
+<td align="right">6435</td>
+<td align="right">6429</td>
+<td align="right">8416</td>
 </tr>
 
 <tr>
 <td align="right">100000</td>
-<td align="right">38940</td>
-<td align="right">36776</td>
-<td align="right">41497</td>
+<td align="right">14383</td>
+<td align="right">16417</td>
+<td align="right">19843</td>
 </tr>
 
 <tr>
 <td align="right">1000000</td>
-<td align="right">422926</td>
-<td align="right">416727</td>
-<td align="right">451988</td>
+<td align="right">163779</td>
+<td align="right">162660</td>
+<td align="right">185139</td>
 </tr>
 </table>
 
@@ -67,51 +67,51 @@ Recently we did performance test over current kundera release(Kundera-2.0.7). Th
 
 <tr>
 <td align="right">10</td>
-<td align="right">148</td>
-<td align="right">100</td>
-<td align="right">117</td>
+<td align="right">8</td>
+<td align="right">13</td>
+<td align="right">24</td>
 </tr>
 
 <tr>
 <td align="right">100</td>
-<td align="right">350</td>
-<td align="right">363</td>
-<td align="right">361</td>
+<td align="right">54</td>
+<td align="right">71</td>
+<td align="right">244</td>
 </tr>
 
 <tr>
 <td align="right">1000</td>
-<td align="right">1793</td>
-<td align="right">1885</td>
-<td align="right">2180</td>
+<td align="right">507</td>
+<td align="right">553</td>
+<td align="right">1433</td>
 </tr>
 
 <tr>
 <td align="right">10000</td>
-<td align="right">11478</td>
-<td align="right">11480</td>
-<td align="right">14262</td>
+<td align="right">4449</td>
+<td align="right">4622</td>
+<td align="right">6198</td>
 </tr>
 
 <tr>
 <td align="right">40000</td>
-<td align="right">38887</td>
-<td align="right">37241</td>
-<td align="right">41977</td>
+<td align="right">17129</td>
+<td align="right">15977</td>
+<td align="right">19852</td>
 </tr>
 
 <tr>
 <td align="right">50000</td>
-<td align="right">48646</td>
-<td align="right">47749</td>
-<td align="right">49285</td>
+<td align="right">21835</td>
+<td align="right">21597</td>
+<td align="right">24969</td>
 </tr>
 
 <tr>
 <td align="right">100000</td>
-<td align="right">91280</td>
-<td align="right">92874</td>
-<td align="right">97707</td>
+<td align="right">43643</td>
+<td align="right">45286</td>
+<td align="right">51869</td>
 </tr>
 </table>
 
@@ -126,23 +126,23 @@ Recently we did performance test over current kundera release(Kundera-2.0.7). Th
 
 <tr>
 <td align="right">10</td>
-<td align="right">5929</td>
-<td align="right">5286</td>
-<td align="right">7722</td>
+<td align="right">1813</td>
+<td align="right">2030</td>
+<td align="right">3304</td>
 </tr>
 
 <tr>
 <td align="right">100</td>
-<td align="right">34750</td>
-<td align="right">32228</td>
-<td align="right">39124</td>
+<td align="right">15469</td>
+<td align="right">17400</td>
+<td align="right">20478</td>
 </tr>
 
 <tr>
 <td align="right">1000</td>
-<td align="right">368022</td>
-<td align="right">352711</td>
-<td align="right">393931</td>
+<td align="right">168812</td>
+<td align="right">164529</td>
+<td align="right">196495</td>
 </tr>
 </table>
 
