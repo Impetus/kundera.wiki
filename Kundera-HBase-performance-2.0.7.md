@@ -51,7 +51,7 @@ Recently we did performance test over current kundera release(Kundera-2.0.7). Th
 <td align="right">1000000</td>
 <td align="right">441918</td>
 <td align="right">375377</td>
-<td align="right">Not present</td>
+<td align="right">NA</td>
 </tr>
 </table>
 
