@@ -1,7 +1,7 @@
 Recently we did performance test(over mongoDB) over current kundera release(Kundera-2.0.7). So here are details (given below) :
 
 ### Release: 2.0.7
- * Enviornment: Amazon AWS ubuntu large instance (ami-09965860).
+ * Enviornment: centOs 4.2.
 
 ### Bulk Load:
 <table border="1">
@@ -166,14 +166,14 @@ Recently we did performance test(over mongoDB) over current kundera release(Kund
 </table>
 
 
-**Source Code:** Source code for producing these results is available [here](https://github.com/downloads/impetus-opensource/Kundera/kundera-2.0.7-perf.jar).
+**Source Code:** Source code for producing these results is available [here](https://github.com/downloads/impetus-opensource/Kundera/kundera-mongo-2.0.7-perf.jar).
 
 **Steps to run:**
 
 1. Download jar.
-2. java -jar <PATH to jar> {Number of records} {client type} {process mode} { number of threads} -Xmx1024m -XX:MaxPermSize=128m (e.g. java -jar /home/impadmin/workspace/kundera-2.0.7-perf.jar 1  pelops b -Xmx1024m -XX:MaxPermSize=128m
+2. java -jar <PATH to jar> {Number of records} {client type} {process mode} { number of threads} -Xmx1024m -XX:MaxPermSize=128m (e.g. java -jar /home/impadmin/workspace/kundera-2.0.7-perf.jar 1  kundera b -Xmx1024m -XX:MaxPermSize=128m
 
- {client type} => 1) kunderaMongo 2) springData 3) NativeMongoAPI 4) morphia
+ {client type} => 1) kundera 2) springData 3) native 4) morphia
  {process mode} => 1)c(Cnoncurrent) 2) b(Bulk) 3)cb(Concurrent+Bulk)
 
 ## Disclaimer:
