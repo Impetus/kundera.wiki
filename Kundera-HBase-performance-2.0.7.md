@@ -154,7 +154,7 @@ Recently we did performance test over current kundera release(Kundera-2.0.7). Th
 1. Download jar.
 2. java -jar <PATH to jar> {Number of records} {client type} {process mode} { number of threads} -Xmx1024m -XX:MaxPermSize=128m (e.g. java -jar /home/impadmin/workspace/kundera-hbase-2.0.7-perf.jar 1  kundera b -Xmx1024m -XX:MaxPermSize=128m
 
- {client type} => 1) Pelops 2) kundera 3) Hector
+ {client type} => 1) native 2) kundera 3) datanucleus
  {process mode} => 1)c(Cnoncurrent) 2) b(Bulk) 3)cb(Concurrent+Bulk)
 
 ## Disclaimer:
