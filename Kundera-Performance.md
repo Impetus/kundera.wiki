@@ -10,6 +10,7 @@ Kundera is an JPA compliant object-to-datastore maping tool and intent was to ca
 ## 2.0.7 
  * [kundera cassandra performance](https://github.com/impetus-opensource/Kundera/wiki/Kundera-Cassandra-performance-2.0.7)
  * [Kundera mongo performance](https://github.com/impetus-opensource/Kundera/wiki/Kundera-Mongo-performance 2.0.7)
+ * [Kundera hbase performance](https://github.com/impetus-opensource/Kundera/wiki/Kundera-HBase-performance-2.0.7)
 
 ## 2.0.5 
  * [kundera cassandra performance](https://github.com/impetus-opensource/Kundera/wiki/Kundera-Cassandra-performance-2.0.5)
