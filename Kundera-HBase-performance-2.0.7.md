@@ -16,35 +16,35 @@ Recently we did performance test over current kundera release(Kundera-2.0.7). Th
 <td align="right">1</td>
 <td align="right">154</td>
 <td align="right">11</td>
-<td align="right">165</td>
+<td align="right">124</td>
 </tr>
 
 <tr>
 <td align="right">1000</td>
 <td align="right">2175</td>
 <td align="right">439</td>
-<td align="right">2133</td>
+<td align="right">2493</td>
 </tr>
 
 <tr>
 <td align="right">4000</td>
 <td align="right">6396</td>
 <td align="right">1765</td>
-<td align="right">7636</td>
+<td align="right">6796</td>
 </tr>
 
 <tr>
 <td align="right">40000</td>
 <td align="right">23572</td>
 <td align="right">15262</td>
-<td align="right">81313</td>
+<td align="right">51403</td>
 </tr>
 
 <tr>
 <td align="right">100000</td>
 <td align="right">44817</td>
 <td align="right">36750</td>
-<td align="right">224690</td>
+<td align="right">193289</td>
 </tr>
 
 <tr>
