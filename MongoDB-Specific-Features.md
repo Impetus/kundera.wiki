@@ -1,4 +1,4 @@
-Kundera allows you to specify data-store specific hooks into a configuration file. You need to add below property into persistence.xml for your persistence unit. Here kundera-mongo.properties is the name of configuration file that must be in classpath of your application:
+Kundera + MongoDB [works like magic](http://xamry.wordpress.com/2011/05/02/working-with-mongodb-using-kundera/). Kundera allows you to specify MongoDB specific hooks into a configuration file that helps you use MongoDB's full power. You need to add below property into persistence.xml for your persistence unit. Here kundera-mongo.properties is the name of configuration file that must be in classpath of your application:
 
 ```
 <property name="kundera.client.property" value="kundera-mongo.properties" />
