@@ -1,7 +1,7 @@
 Recently we did performance test over current kundera release(Kundera-2.0.7). This release enable us to fully utilize usage of secondary index support provided by cassandra. So here are details (given below) :
 
 ### Release: 2.0.7
- * Enviornment: centOS 6.2.
+ * Enviornment: CentOS 6.2.
 
 ### Bulk Load:
 <table border="1">
