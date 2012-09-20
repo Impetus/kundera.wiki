@@ -1,5 +1,17 @@
 Allow developers to perform batch insert/update is an important feature keeping NOSQL and performance in mind.
 
-### Feature available: Since 2.0.8
+### Feature available: 2.0.8 on-wards.
 
 ### How to use:
+* In case want to know how to use Kundera, please [refer](https://github.com/impetus-opensource/Kundera/wiki/Getting-Started-in-5-minutes).
+
+**Persistence.xml:**
+Modifiy persistence.xml to add a property:  **``<property name="kundera.batch.size" value="5000" />``**
+>** _You can configure **value** as desired batch size._**> 
+
+**Implicit flush:** 
+Based on configured value, Kundera will handle implicit flush upon reaching batch size value.
+
+**Explicit flush:**
+You can flush explicitly, simply by invoking ``` entitymanger.flush()``` method.
+
