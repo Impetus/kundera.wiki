@@ -36,4 +36,4 @@ Data-store Specific Features
 [[FAQ]]
 
 
-Examples on using Kundera for persisting and accessing data to Cassandra/ HBase/ MongoDB can be found [here](http://github.com/impetus-opensource/Kundera-Examples).
+Examples on using Kundera for persisting and accessing data to Cassandra/ HBase/ MongoDB can be found [here](https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-tests).
