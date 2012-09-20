@@ -7,7 +7,7 @@ Allowing end-user to perform batch insert/update is an important feature keeping
 
 **Persistence.xml:**
 Modifiy persistence.xml to add a property:  **``<property name="kundera.batch.size" value="5000" />``**
->** _You can configure **value** as desired batch size._**> 
+>** _You can configure **value** as required batch size._**> 
 
 **Implicit flush:** 
 Based on configured value, Kundera will handle implicit flush upon reaching batch size value.
