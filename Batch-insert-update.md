@@ -1,4 +1,4 @@
-Allow developers to perform batch insert/update is an important feature keeping NOSQL and performance in mind.
+Allowing end-user to perform batch insert/update is an important feature keeping NOSQL and performance in mind.
 
 ### Feature available: Available for Cassandra/MongoDB/HBase from 2.0.8 on-wards.
 
