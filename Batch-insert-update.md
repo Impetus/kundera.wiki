@@ -16,6 +16,6 @@ Based on configured value, Kundera will handle implicit flush upon reaching batc
 * **Explicit flush:**
 You can flush explicitly, simply by invoking ``` entitymanger.flush()``` method.
 
-### **Sample Examples:** You can also refer:
+### Sample Examples:
 * [CassandraBatchProcessorTest](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/java/com/impetus/client/crud/CassandraBatchProcessorTest.java)
 * [MongoBatchProcessorTest](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-mongo/src/test/java/com/impetus/client/crud/MongoBatchProcessorTest.java)
