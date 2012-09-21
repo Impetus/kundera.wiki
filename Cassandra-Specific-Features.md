@@ -103,4 +103,6 @@ List<User> results = q.getResultList();
 
 ```
 
+An example test case is available [here](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/java/com/impetus/client/persistence/NativeQueryCQLV3Test.java).
+
 [[Home]]
