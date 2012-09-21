@@ -20,7 +20,9 @@ Kundera (or any JPA provider for that matter) requires you to define persistence
 _(PelopsClient used [scale7-pelops](https://github.com/s7/scale7-pelops) library while ThriftClient uses Cassandra [Thrift](http://thrift.apache.org/) library)_
 * For HBase: com.impetus.client.hbase.HBaseClientFactory
 * For MongoDB: com.impetus.client.mongodb.MongoDBClientFactory
+_(uses [mongo-java-driver](https://github.com/mongodb/mongo-java-driver) from [here](https://github.com/mongodb/mongo-java-driver/downloads))_
 * For RDBMS: com.impetus.client.rdbms.RDBMSClientFactory
+_(uses [hibernate](http://www.hibernate.org/) library)_
 
 **kundera.cache.provider.class:** This is L2 cache implementation class. It should be set to com.impetus.kundera.cache.ehcache.EhCacheProvider or your own cache provider class if you chose to make your own.
 
