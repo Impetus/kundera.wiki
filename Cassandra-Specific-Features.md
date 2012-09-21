@@ -85,5 +85,22 @@ When you run JPA query for searching a column within a super column, Kundera sea
 
 For an example: See [TwissandraTest](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/java/com/impetus/client/twitter/TwissandraTest.java).
 
+## CQL Version Setup
+
+Before running native queries (CQL in Cassandra), you can specify CQL version. Here is how to do it:
+
+```
+EntityManagerFactoryImpl emf = Persistence.createEntityManagerFactory("cassandra_pu");
+EntityManager em = emf.createEntityManager();
+        
+Map<String, Client> clientMap = (Map<String, Client>) em.getDelegate();
+PelopsClient pc = (PelopsClient)clientMap.get("cassandra_pu");
+pc.setCqlVersion("3.0.0");  //Other possible value is 2.0.0
+
+String nativeQuery = "SELECT * FROM users WHERE state='UT' AND birth_date > 1970";
+Query q = em.createNativeQuery(nativeQuery, User.class);  //User is entity class
+List<User> results = q.getResultList();
+
+```
 
 [[Home]]
