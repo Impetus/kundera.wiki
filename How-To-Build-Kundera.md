@@ -1,4 +1,4 @@
-Kundera is maven based project and project structure contains:
+Kundera is maven based project and it contains following modules:
 ### **Modules**
 * **Kundera-core**         _(Kundera core)_
 * **Kundera-cassandra**    _(Kundera Cassandra clients)_
