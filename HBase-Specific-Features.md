@@ -62,5 +62,6 @@ em.close();
 emf.close();
 ```
 
+[<<< Back to Datastore Specific Configuration](https://github.com/impetus-opensource/Kundera/wiki/Data-store-Specific-Configuration)
 
 [[Home]]
