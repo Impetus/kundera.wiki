@@ -8,11 +8,11 @@ Kundera is maven based project and project structure contains:
 * **Kundera-tests**        _(Kundera Test)_
 
 ### **Git build process:**
-* ``` **git clone git://github.com/impetus-opensource/Kundera.git** ```
-* ``` **git checkout trunk** ``` (Change "trunk" other branch,in case want to build any tag version).
-* ``` **cd Kundera** ```
-* To build complete project, please execute ``` mvn clean install ```
-* To build specific module, you need to execute ``` **mvn clean install -P{moduleName}** ```. Available profiles are: 
+* **``` git clone git://github.com/impetus-opensource/Kundera.git```**
+* **``` git checkout trunk ``` (Change "trunk" other branch,in case want to build any tag version).**
+* **``` cd Kundera ```**
+* To build complete project, please execute **``` mvn clean install ```**
+* To build specific module, you need to execute **``` mvn clean install -P{moduleName}```**. Available profiles are: 
        * cassandra
        * hbase
        * mongo
