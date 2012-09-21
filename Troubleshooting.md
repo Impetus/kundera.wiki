@@ -53,5 +53,6 @@ Caused by: InvalidRequestException(why:no keyspace has been specified)
 
 schemaName and persistenceUnit must match with the one specified in persistence.xml.
 
+Also you can refer [Here](https://github.com/impetus-opensource/Kundera/issues/90) for past discussions. Sample project (https://github.com/downloads/impetus-opensource/Kundera-Examples/project%20(1).zip) is also available on how to use with "jar-with-dependencies"
 
 [[Home]]
