@@ -1,6 +1,23 @@
 Below table lists different JPA query language constructs and whether they are supported for given datastore in Kundera.
 
+<table border="1">
+<tr>
+<td align="center">JPA-QL Clause</td>
+<td align="center">Cassandra</td>
+<td align="center">HBase</td>
+<td align="center">MongoDB</td>
+<td align="center">RDBMS</td>
+</tr>
 
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+
+</table>
 
 
 
