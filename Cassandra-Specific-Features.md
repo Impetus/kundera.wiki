@@ -62,7 +62,7 @@ Recommended way to provide settings in Counter column family is XML file:
 </table>
 ```
 
-Please note that <Counter column family Name> should be same as the table name specified at entity class definition, like this:
+Please note that Counter column family Name should be same as the table name specified at entity class definition, like this:
 
 ```
 @Entity
