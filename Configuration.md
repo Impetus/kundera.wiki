@@ -16,7 +16,7 @@ Kundera (or any JPA provider for that matter) requires you to define persistence
 **kundera.dialect:** Used by Kundera to determine persistence provider implementation. Possible values are cassandra, hbase and mongodb.
 
 **kundera.client.lookup.class:** This is used by Kundera to find low level data-store specific dialect class that it uses to perform operations on underlying datastore. Possible values are:
-* For Cassandra: com.impetus.client.cassandra.pelops.PelopsClientFactory
+* For Cassandra: com.impetus.client.cassandra.pelops.PelopsClientFactory OR com.impetus.client.cassandra.thrift.ThriftClientFactory 
 * For HBase: com.impetus.client.hbase.HBaseClientFactory
 * For MongoDB: com.impetus.client.mongodb.MongoDBClientFactory
 * For RDBMS: com.impetus.client.rdbms.RDBMSClientFactory
@@ -42,6 +42,8 @@ Kundera (or any JPA provider for that matter) requires you to define persistence
 **index.home.dir** _(Optional)_**:** Directory path where you intend to store Lucene indexes (if you chose to use lucene indexes instead of inbuilt secondary indexes provided by underlying datastore).
 
 **kundera.client.property** _(Optional)_**:** Name of database-specific configuration file that must be in classpath. For more, see Data-store Specific Features section on [[Home]].
+
+**kundera.batch.size** _(Optional)_**:** Batch size in integer for bulk insert/ update.
 
 **kundera.username** _(Optional)_**:** User name to authenticate to for Cassandra and MongoDB.
 
