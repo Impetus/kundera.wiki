@@ -26,7 +26,7 @@ Welcome to the Kundera wiki!
 
 [[Kundera's Client Consumption Framework]]
 
-Data-store Specific Features
+[[Data store Specific Configuration]]
 * [Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Cassandra-Specific-Features)
 * [HBase](https://github.com/impetus-opensource/Kundera/wiki/HBase-Specific-Features)
 * [MongoDB](https://github.com/impetus-opensource/Kundera/wiki/MongoDB-Specific-Features)
