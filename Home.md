@@ -2,6 +2,8 @@ Welcome to the Kundera wiki!
 
 [[Introduction]]
 
+[Building Kundera](https://github.com/impetus-opensource/Kundera/wiki/How-To-Build-Kundera)
+
 [[Basic Concepts]]
 
 [[Getting Started in 5 minutes]]
