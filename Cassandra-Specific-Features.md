@@ -6,6 +6,12 @@ In order to set [replication factor](http://www.datastax.com/docs/1.0/cluster_ar
 replication_factor=n
 ```
 
+OR in kundera-cassandra.xml (recommended)
+
+```
+<property name="replcation.factor" value="n" />
+```
+
 where 'n' is an integer number, e.g. 3
  
 
@@ -15,12 +21,16 @@ For setting [placement strategy](http://answers.oreilly.com/topic/2408-replica-p
 
 ```
 placement_strategy=org.apache.cassandra.locator.SimpleStrategy
-```
-
 OR
+placement_strategy=org.apache.cassandra.locator.NetworkTopologyStrategy
+```
+
+OR in kundera-cassandra.xml (recommended)
 
 ```
-placement_strategy=org.apache.cassandra.locator.NetworkTopologyStrategy
+<property name="strategy.class" value="SimpleStrategy" />
+OR
+<property name="strategy.class" value="NetworkTopologyStrategy" />
 ```
 
 ## Counter Column Family
@@ -56,6 +66,12 @@ public class WebPageHitCounter
 
 A sample property file is available [here](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/resources/kundera-cassandra.properties).
 
+
+Recommended way to provide settings in Counter column family is XML file:
+
+```
+
+```
 
 For example on how to use this feature, refer to test class [CountersTest](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/java/com/impetus/client/crud/countercolumns/CountersTest.java) and [SuperCountersTest](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/java/com/impetus/client/crud/countercolumns/SuperCountersTest.java).
 
