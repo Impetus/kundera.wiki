@@ -7,8 +7,9 @@ Kundera allows you to specify data-store specific hooks into a configuration fil
 Here property-file is the name of configuration file that must be in classpath of your application:
 
 Configuration files are allowed in two forms:
+
 1. property-file-name.properties _(deprecated, user xml file instead)_
-2. property-file-name.xml
+1. property-file-name.xml
 
 ## Property File _(deprecated, user XML file instead)_
 
@@ -79,6 +80,16 @@ Kundera allows to specify datastore specific configuration in an XML file in bel
 	</datastores>
 </clientProperties>
 ```
+
+
+Click on respective link below for datastore specific configuration details:
+
+* [Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Cassandra-Specific-Features)
+* [HBase](https://github.com/impetus-opensource/Kundera/wiki/HBase-Specific-Features)
+* [MongoDB](https://github.com/impetus-opensource/Kundera/wiki/MongoDB-Specific-Features)
+
+
+[[Home]]
 
 
  
