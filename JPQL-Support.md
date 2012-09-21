@@ -121,3 +121,8 @@ Below table lists different JPA query language constructs and whether they are s
 
 * Kundera supports all above query operations/ clauses on primary key attributes (@Id) and column attributes (@Column).
 * Queries that contain combination for primary key attribute and columns are supported.
+
+Examples on using JPQL can be [found here](https://github.com/impetus-opensource/Kundera-Examples/wiki/Queries).
+
+
+[[Home]]
