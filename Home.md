@@ -16,6 +16,8 @@ Welcome to the Kundera wiki!
 
 [[Sample Codes and Examples]]
 
+[[JPQL Support]]
+
 [[DDL Auto schema generation in Kundera]]
 
 [[Kundera's Client Extension Framework]]
