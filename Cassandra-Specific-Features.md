@@ -47,6 +47,21 @@ An example entry is:
 cf_defs=MyCounterColumnFamily1|CounterColumnType|UTF8Type,MyCounterColumnFamily2|CounterColumnType|UTF8Type
 ```
 
+A sample property file is available [here](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/resources/kundera-cassandra.properties).
+
+
+Recommended way to provide settings in Counter column family is XML file:
+
+```
+<table>
+    <name>MyCounterColumnFamily1</name>
+    <properties>
+        <property name="default.validation.class" value="CounterColumnType"></property>
+	<property name="key.validation.class" value="UTF8Type"></property>
+    </properties>
+</table>
+```
+
 Please note that <Counter column family Name> should be same as the table name specified at entity class definition, like this:
 
 ```
@@ -64,15 +79,6 @@ public class WebPageHitCounter
 }
 ```
 
-A sample property file is available [here](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/resources/kundera-cassandra.properties).
-
-
-Recommended way to provide settings in Counter column family is XML file:
-
-```
-
-```
-
 For example on how to use this feature, refer to test class [CountersTest](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/java/com/impetus/client/crud/countercolumns/CountersTest.java) and [SuperCountersTest](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/java/com/impetus/client/crud/countercolumns/SuperCountersTest.java).
 
 
@@ -88,10 +94,65 @@ For those who don't want to use Lucene indexing because of performance or other 
 inverted.indexing.enabled=true
 ```
 
+OR in XML file (recommended) as:
+
+```
+<property name="inverted.indexing.enabled" value="true" />
+```
+
 It enables insertion of records in inverted index column family when user inserts records in the original column family.
 When you run JPA query for searching a column within a super column, Kundera searches in inverted index first, retrieves Row key, and then finds records from original column family.
 
 For an example: See [TwissandraTest](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/java/com/impetus/client/twitter/TwissandraTest.java).
+
+
+Here is a sample XML configuration file:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<clientProperties>
+    <datastores>
+        <dataStore>
+	    <name>cassandra</name>
+	    <schemas>
+	        <schema>
+		    <name>KunderaCassandraXmlTest</name>
+		    <properties>
+		        <property name="strategy.class" value="SimpleStrategy" />
+			<property name="replcation.factor" value="1" />
+			<property name="durable.writes" value="true" />
+                        <property name="inverted.indexing.enabled" value="true" />
+		    </properties>
+		    <dataCenters>
+		        <dataCenter>
+			    <name>DC1</name>
+			    <value>3</value>
+			</dataCenter>
+			<dataCenter>
+			    <name>DC2</name>
+			    <value>2</value>
+			</dataCenter>
+		    </dataCenters>
+		    <tables>
+		        <table>
+			    <name>USERXYZ</name>
+			    <properties>
+			        <property name="default.validation.class" value="UTF8Type"></property>
+				<property name="key.validation.class" value="UTF8Type"></property>
+				<property name="comment" value="User Column Family"></property>
+				<property name="max.compaction.threshold" value="64"></property>
+				<property name="min.compaction.threshold" value="16"></property>
+				<property name="replicate.on.write" value="true"></property>
+				<property name="comparator.type" value="UTF8Type"></property>
+			    </properties>
+			</table>
+		    </tables>
+		</schema>
+	    </schemas>
+	</dataStore>
+    </datastores>
+</clientProperties>
+```
 
 ## CQL Version Setup
 
@@ -112,5 +173,6 @@ List<User> results = q.getResultList();
 ```
 
 An example test case is available [here](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/java/com/impetus/client/persistence/NativeQueryCQLV3Test.java).
+
 
 [[Home]]
