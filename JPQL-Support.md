@@ -43,74 +43,74 @@ Below table lists different JPA query language constructs and whether they are s
 
 <tr>
 <td align="center">AND</td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
 </tr>
 
 <tr>
 <td align="center">OR</td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
+<td align="center">X (Yes with Lucene)</td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
 </tr>
 
 <tr>
 <td align="center">BETWEEN</td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
 </tr>
 
 <tr>
 <td align="center">LIKE</td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
+<td align="center">X (Yes with Lucene)</td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
 </tr>
 
 <tr>
 <td align="center">=</td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
 </tr>
 
 <tr>
 <td align="center">&gt;</td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
 </tr>
 
 <tr>
 <td align="center">&lt;</td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
 </tr>
 
 <tr>
 <td align="center">&gt;=</td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
 </tr>
 
 <tr>
 <td align="center">&lt;=</td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
 </tr>
 </table>
 
