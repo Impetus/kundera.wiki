@@ -13,7 +13,12 @@ Configuration files are allowed in two forms:
 
 ## Property File _(deprecated, user XML file instead)_
 
-You can specify properties in the form of key value pairs.
+You can specify properties in the form of key value pairs:
+
+```
+property1=value1
+property2=value2
+```
 
 ## XML File _(Recommended)_
 
