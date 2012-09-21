@@ -1,6 +1,6 @@
 ## Release 2.1
  
-   1. https://github.com/impetus-opensource/Kundera/issues/90
+1. https://github.com/impetus-opensource/Kundera/issues/90
 1.    https://github.com/impetus-opensource/Kundera/issues/91
 1.    https://github.com/impetus-opensource/Kundera/issues/92
 1.    https://github.com/impetus-opensource/Kundera/issues/93
