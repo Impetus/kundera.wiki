@@ -3,12 +3,12 @@ Kundera uses maven as build tool, so build process is not at all difficult. You 
 ## Download Jars
 Depending upon underlying data-store(s) you are using in your application, you can download Kundera dependency jars from here:
 
-1. [kundera-cassandra-2.0.7-jar-with-dependencies.jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-cassandra-2.0.7-jar-with-dependencies.jar)
-2. [kundera-hbase-2.0.7-jar-with-dependencies.jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-hbase-2.0.7-jar-with-dependencies.jar)
-3. [kundera-mongo-2.0.7-jar-with-dependencies.jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-mongo-2.0.7-jar-with-dependencies.jar)
-4. [kundera-rdbms-2.0.7-jar-with-dependencies.jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-rdbms-2.0.7-jar-with-dependencies.jar)
-5. [kundera-rest-2.0.7-jar-with-dependencies.jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-rest-2.0.7-jar-with-dependencies.jar)
-6. [kundera-tests-2.0.7-jar-with-dependencies.jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-tests-2.0.7-jar-with-dependencies.jar)
+1. [kundera-cassandra-2.1-jar-with-dependencies.jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-cassandra-2.1-jar-with-dependencies.jar)
+2. [kundera-hbase-2.1-jar-with-dependencies.jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-hbase-2.1-jar-with-dependencies.jar)
+3. [kundera-mongo-2.1-jar-with-dependencies.jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-mongo-2.1-jar-with-dependencies.jar)
+4. [kundera-rdbms-2.1-jar-with-dependencies.jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-rdbms-2.1-jar-with-dependencies.jar)
+5. [kundera-rest-2.1-jar-with-dependencies.jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-rest-2.1-jar-with-dependencies.jar)
+
 
 ## Using Kundera with any maven project
 
@@ -42,32 +42,32 @@ Add dependency for Kundera (as given below) under dependencies section. (Include
  <dependency>
    <groupId>com.impetus.core</groupId>
    <artifactId>kundera-core</artifactId>
-   <version>2.0.7</version>
+   <version>2.1</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-cassandra</artifactId>
-   <version>2.0.7</version>
+   <version>2.1</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-hbase</artifactId>
-   <version>2.0.7</version>
+   <version>2.1</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-mongo</artifactId>
-   <version>2.0.7</version>
+   <version>2.1</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-rdbms</artifactId>
-   <version>2.0.7</version>
+   <version>2.1</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.rest</groupId>
    <artifactId>kundera-rest</artifactId>
-   <version>2.0.7</version>
+   <version>2.1</version>
  </dependency>
 ```
 
