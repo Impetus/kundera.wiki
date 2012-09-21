@@ -42,4 +42,16 @@ Caused by: InvalidRequestException(why:no keyspace has been specified)
 **Solution:** If you are using Cassandra as standalone server, you need to create your keyspaces and column families before persisting/ accessing data. 
 
 
+**2. I get below warning:**
+
+
+[WARN ] [main] com.impetus.kundera.metadata.KunderaMetadataManager - No Entity metadata found for the class class User. Any CRUD operation on this entity will fail.If your entity is for RDBMS, make sure you put fully qualified entity class name under class tag in persistence.xml for RDBMS persistence unit. Returning null value.
+
+**Solution:** This happens when Kundera is not able to read and load your entity classes. This is essential for it to perform almost any operation. Make sure your entity class is in classpath and is annotated with @Table in the following format:
+
+@Table(name="tableName", schema="schemaName@persistenceUnit")
+
+schemaName and persistenceUnit must match with the one specified in persistence.xml.
+
+
 [[Home]]
