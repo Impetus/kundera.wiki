@@ -1,21 +1,22 @@
-Kundera allows you to specify data-store specific hooks into a configuration file. You need to add below property into persistence.xml for your persistence unit. Here kundera-hbase.properties is the name of configuration file that must be in classpath of your application:
-
-```
-<property name="kundera.client.property" value="kundera-hbase.properties" />
-```
-
-You specify properties in this file as key-value pairs.
-
 ## Zookeeper host and port
+
+Add below entry into kundera-hbase.properties:
 
 ```
 zookeeper_host = localhost
 zookeeper_port = 2181
 ```
 
+OR into XML configuration file: (Recommended)
+
+```
+<property name="hbase.zookeeper.quorum" value="localhost"></property>
+<property name="hbase.zookeeper.property.clientPort" value="2181"></property>
+```
+
 ## Column Family related configuration
 
-You can specify column-family specific configurations and they will be applied on corresponding column families. Just put below comma-separated entry in kundera-hbase.properties:
+You can specify column-family specific configurations and they will be applied on corresponding column families. Just put below comma-separated entry into kundera-hbase.properties:
 
 ```
 cf_defs=<Table Name>|<Compression algorithm>|<Time to live>|<Max Version>|<min Version>
@@ -33,6 +34,52 @@ cf_defs=PERSON|GZ|123456|5|2,DEPARTMENT|LZO|654321|3|1
 
 An sample property file is available [here](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-hbase/src/test/resources/kundera-hbase.properties).
 
+
+Recommended way of specifying configuration is XML file. A sample file is given below:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<clientProperties>
+    <datastores>
+        <dataStore>
+	    <name>hbase</name>
+	        <connection>
+		    <properties>
+		        <property name="hbase.zookeeper.quorum" value="localhost"></property>
+			<property name="hbase.zookeeper.property.clientPort" value="2181"></property>
+                    </properties>
+		</connection>
+	        <schemas>
+		    <schema>
+		        <name>USERXYZ</name>
+			<tables>
+			    <table>
+			        <name>age</name>
+				<properties>
+				    <property name="TTL" value="12345678" />
+				    <property name="VERSIONS" value="6" />
+				    <property name="MIN_VERSIONS" value="3" />
+				    <property name="COMPRESSION" value="GZ" />
+				    <property name="COMPRESSION_COMPACT" value="GZ" />
+				</properties>
+			    </table>
+			    <table>
+			        <name>address</name>
+				<properties>
+				    <property name="TTL" value="1234567" />
+				    <property name="VERSIONS" value="5" />
+				    <property name="MIN_VERSIONS" value="2" />
+				    <property name="COMPRESSION" value="GZ" />
+				    <property name="COMPRESSION_COMPACT" value="GZ" />
+				</properties>
+			    </table>
+			</tables>
+		    </schema>
+		</schemas>
+	    </dataStore>
+	</datastores>
+</clientProperties>
+```
 
 ## Filters and Filter Lists
 
