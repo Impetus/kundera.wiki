@@ -18,6 +18,8 @@ Welcome to the Kundera wiki!
 
 [[JPQL Support]]
 
+[[Batch insert update]]
+
 [[DDL Auto schema generation in Kundera]]
 
 [[Kundera's Client Extension Framework]]
