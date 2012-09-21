@@ -17,6 +17,7 @@ Kundera (or any JPA provider for that matter) requires you to define persistence
 
 **kundera.client.lookup.class:** This is used by Kundera to find low level data-store specific dialect class that it uses to perform operations on underlying datastore. Possible values are:
 * For Cassandra: com.impetus.client.cassandra.pelops.PelopsClientFactory OR com.impetus.client.cassandra.thrift.ThriftClientFactory 
+_(PelopsClient used [scale7-pelops](https://github.com/s7/scale7-pelops) library while ThriftClient uses Cassandra [Thrift](http://thrift.apache.org/) library)_
 * For HBase: com.impetus.client.hbase.HBaseClientFactory
 * For MongoDB: com.impetus.client.mongodb.MongoDBClientFactory
 * For RDBMS: com.impetus.client.rdbms.RDBMSClientFactory
