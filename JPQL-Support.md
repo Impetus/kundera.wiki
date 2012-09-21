@@ -37,7 +37,7 @@ Below table lists different JPA query language constructs and whether they are s
 <td align="center">ORDER BY</td>
 <td align="center">X</td>
 <td align="center">X</td>
-<td align="center">X</td>
+<td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
 </tr>
 
