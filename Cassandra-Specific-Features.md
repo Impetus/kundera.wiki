@@ -1,19 +1,3 @@
-Kundera allows you to specify data-store specific hooks into a configuration file. You need to add below property into persistence.xml for your persistence unit.
-
-Configuration files are allowed in two forms:
-
-1. property-file-name.properties _(deprecated)_
-2. property-file-name.xml 
- Here kundera-cassandra.properties/ kundera-cassandra.xml is the name of configuration file that must be in classpath of your application:
-
-
-
-```
-<property name="kundera.client.property" value="kundera-cassandra.properties" />
-```
-
-You specify properties in this file as key-value pairs.
-
 ## Replication Factor
 
 In order to set [replication factor](http://www.datastax.com/docs/1.0/cluster_architecture/replication), just add below line into kundera-cassandra.properties:
