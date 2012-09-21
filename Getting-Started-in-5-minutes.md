@@ -48,7 +48,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
 		<dependency>
 			<groupId>com.impetus.client</groupId>
 			<artifactId>kundera-cassandra</artifactId>
-			<version>2.0.7</version>
+			<version>2.1</version>
 		</dependency>
 	</dependencies>
 
