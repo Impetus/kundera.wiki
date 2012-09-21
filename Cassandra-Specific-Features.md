@@ -1,4 +1,12 @@
-Kundera allows you to specify data-store specific hooks into a configuration file. You need to add below property into persistence.xml for your persistence unit. Here kundera-cassandra.properties is the name of configuration file that must be in classpath of your application:
+Kundera allows you to specify data-store specific hooks into a configuration file. You need to add below property into persistence.xml for your persistence unit.
+
+Configuration files are allowed in two forms:
+
+1. property-file-name.properties _(deprecated)_
+2. property-file-name.xml 
+ Here kundera-cassandra.properties/ kundera-cassandra.xml is the name of configuration file that must be in classpath of your application:
+
+
 
 ```
 <property name="kundera.client.property" value="kundera-cassandra.properties" />
