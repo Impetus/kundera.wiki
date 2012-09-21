@@ -1,7 +1,7 @@
 To allow end-user perform batch insert/update is an important feature keeping NOSQL and performance in mind.
 
 ### Feature available: 
-Available for Cassandra/MongoDB/HBase from 2.0.8 on-wards.
+Available for Cassandra/MongoDB/HBase from 2.1 on-wards.
 
 ### How to use:
 * In case want to know how to use Kundera, please [refer](https://github.com/impetus-opensource/Kundera/wiki/Getting-Started-in-5-minutes).
