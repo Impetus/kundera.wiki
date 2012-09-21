@@ -31,4 +31,6 @@ socket.timeout=10000
 A sample property file is available [here](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-mongo/src/test/resources/kundera-mongo.properties).
 
 
+[<<< Back to Datastore Specific Configuration](https://github.com/impetus-opensource/Kundera/wiki/Data-store-Specific-Configuration)
+
 [[Home]]
