@@ -23,3 +23,5 @@ Kundera is maven based project and it contains following modules:
 * **Skipping Tests:**
 
    You simply need to execute **``` mvn clean install -DskipTests ```**
+
+[Home](https://github.com/impetus-opensource/Kundera/wiki)
