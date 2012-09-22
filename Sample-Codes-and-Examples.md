@@ -20,6 +20,7 @@ Visit: https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-tests
 [How to: CRUD and JPA association handling using Kundera](http://mevivs.wordpress.com/2012/02/13/how-to-crud-and-jpa-association-handling-using-kundera/)
 
 
-
+### Users' Blogs
+[MongoDB / Cassandra JPA Service using Kundera](http://prabhubuzz.wordpress.com/2012/05/25/mongodb-cassandra-jpa-service-using-kundera/) - Raghav Prabhu
 
 [[Home]]
