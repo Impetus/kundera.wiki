@@ -1,6 +1,6 @@
 ### Kundera-Examples
-We have a separate project "Kundera-Examples" that contains example code. 
-Visit: https://github.com/impetus-opensource/Kundera-Examples
+We have a separate module "Kundera-tests" that contains example code. 
+Visit: https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-tests
 
 1. Example illustrating all data types supported by Kundera ([Data Types](https://github.com/impetus-opensource/Kundera-Examples/wiki/Data-Types))
 2. JPA Query Examples ([JPA Queries](https://github.com/impetus-opensource/Kundera-Examples/wiki/Queries))
