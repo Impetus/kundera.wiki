@@ -14,6 +14,7 @@ Visit: https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-tests
 
 ### Amresh's Blogs
 [Working with MongoDB using Kundera](http://xamry.wordpress.com/2011/05/02/working-with-mongodb-using-kundera/)
+
 [Writing Geospatial Queries for MongoDB in Java](http://architects.dzone.com/articles/writing-geospatial-queries)
 
 
