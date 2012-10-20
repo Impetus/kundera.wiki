@@ -26,5 +26,5 @@ Performing any CRUD operation is similar the way, for single primary key.
 
 You can refer here for [examples](https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-mongo/src/test/java/com/impetus/client/crud/compositeType).
 
-Current trunk branch supports it only for MongoDB, but feature will be enabled for cassandra as well with Kundera 2.2 release.
+**Note:**Current trunk branch supports it only for MongoDB, but feature will be enabled for cassandra as well with Kundera 2.2 release.
 
