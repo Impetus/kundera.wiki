@@ -170,7 +170,7 @@ import com.impetus.kundera.gis.geometry.Point;
 Point point = new Point(5.0, 6.0);
 Query q = em.createQuery("Select p from Person p where p.currentLocation > :point AND p.currentLocation < :maxDistance");
 q.setParameter("point", point);
-q.setParameter("maxDistance", maxDistance);
+q.setParameter("maxDistance", 1.0);
 List<Person> persons = q.getResultList();
 ```
 
