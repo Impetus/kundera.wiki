@@ -104,5 +104,62 @@ Geospatial queries in Kundera are written in JPA-QL. Following types of queries 
 
 ### Within Queries
 
+**Within Circle:**
+```
+import com.impetus.kundera.gis.geometry.Circle;
+
+Circle circle = new Circle(3.4, 5.4, 1.0);   /x, y and radius in that order
+Query q = em.createQuery("Select p from Person p where p.currentLocation IN ?1");
+q.setParameter(1, circle);
+List<Person> persons = q.getResultList();
+```
+
+**Within Envelope:**
+```
+import com.impetus.kundera.gis.geometry.Envelope;
+
+Envelope envelope = new Envelope(2.0, 5.0, 2.0, 5.0);
+Query q = em.createQuery("Select p from Person p where p.currentLocation IN :envelope");
+q.setParameter("envelope", envelope);
+List<Person> persons = q.getResultList();
+```
+
+**Within Triangle:**
+```
+import com.impetus.kundera.gis.geometry.Triangle;
+
+Triangle triangle = new Triangle(1.0, 1.0, 5.0, 1.0, 3.0, 4.0);
+Query q = em.createQuery("Select p from Person p where p.currentLocation IN :triangle");
+q.setParameter("triangle", triangle);
+List<Person> persons = q.getResultList();
+```
+
+**Within polygon:**
+```
+import com.impetus.kundera.gis.geometry.Polygon;
+import com.vividsolutions.jts.geom.CoordinateSequence;
+import com.vividsolutions.jts.geom.GeometryFactory;
+import com.vividsolutions.jts.geom.LinearRing;
+
+GeometryFactory factory = new GeometryFactory();
+Coordinate[] coordinates = new Coordinate[6];
+
+coordinates[0] = new Coordinate(1.0, 1.0);
+coordinates[1] = new Coordinate(1.0, 2.0);
+coordinates[2] = new Coordinate(3.0, 4, 0);
+coordinates[3] = new Coordinate(4.0, 3.0);
+coordinates[4] = new Coordinate(4.0, 1.0);
+coordinates[5] = new Coordinate(1.0, 1.0);
+
+CoordinateSequence points = factory.getCoordinateSequenceFactory().create(coordinates);
+
+LinearRing shell = new LinearRing(points, factory);
+LinearRing[] holes = new LinearRing[0];
+Polygon polygon = new Polygon(shell, holes, factory);
+
+Query q = em.createQuery("Select p from Person p where p.currentLocation IN :polygon");
+q.setParameter("polygon", polygon);
+List<Person> persons = q.getResultList();
+```
 
 ### Near Queries
