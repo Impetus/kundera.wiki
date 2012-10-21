@@ -80,7 +80,7 @@ Person p = em.find(Person.class, 1);
 em.close();
 ```
 
-## Update Entity
+### Update Entity
 ```
 em = emf.createEntityManager();
 Person p = em.find(Person.class, 1);
@@ -89,7 +89,7 @@ em.merge(p);
 em.close();
 ```
 
-## Delete Entity
+### Delete Entity
 
 ```
 em = emf.createEntityManager();
