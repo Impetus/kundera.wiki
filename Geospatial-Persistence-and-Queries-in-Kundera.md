@@ -19,12 +19,11 @@ public class Point extends com.vividsolutions.jts.geom.Point
 ```
 
 Point class encapsulates x, y and z coordinates. (z is unused as only 2D indexes are supported). Geolocation fields are allowed in entity classes as well as Embeddable classes.
-An entity class called Person and embedded class Vehicle are shown below. 
+An entity class called Person with geolocation field named currentLocation is shown below:
 
 ### Person.java
 ```
 import javax.persistence.Column;
-import javax.persistence.Embedded;
 import javax.persistence.Entity;
 import javax.persistence.Id;
 import javax.persistence.Table;
@@ -46,37 +45,59 @@ public class Person
     private String name;
   
     @Column(name = "CURRENT_LOCATION")
-    private Point currentLocation;
-
-    @Embedded
-    private Vehicle vehicle;
+    private Point currentLocation;   
     
     //Constructors and getters/ setters go here
 }
 
 ```
 
-### Vehicle.java
+## Specifying Geospatial Indexes
+
+As shown in code above, geospatial index can be specified on geolocation field(s) using @IndexCollection and @Index annotation.
+
+
+Performing CRUD
+
+Entities containing geolocation fields are saved, retrieved and deleted in the same way as normal entities. Code snippet below demonstrates this:
+
+### Save entity
+```
+EntityManagerFactory emf = Persistence.createEntityManagerFactory("mongo_pu");
+EntityManager em = null;
+
+em = emf.createEntityManager();
+Person person = new Person();
+person.setPersonId(1);
+person.setName("Amresh");
+person.setCurrentLocation(new Point(2.6, 5.4));
+em.persist();
+em.close();
+```
+
+### Find Entity
+```
+em = emf.createEntityManager();
+Person p = em.find(Person.class, 1);
+em.close();
+```
+
+## Update Entity
+```
+em = emf.createEntityManager();
+Person p = em.find(Person.class, 1);
+p.setName("Kuldeep");
+em.merge(p);
+em.close();
+```
+
+## Delete Entity
 
 ```
-import javax.persistence.Column;
-import javax.persistence.Embeddable;
-
-import com.impetus.kundera.gis.geometry.Point;
-import com.impetus.kundera.index.Index;
-import com.impetus.kundera.index.IndexCollection;
-
-@Embeddable
-@IndexCollection(columns = { @Index(name = "currentLocation", type = "GEO2D"),
-        @Index(name = "previousLocation", type = "GEO2D") })
-public class Vehicle
-{
-    @Column(name = "CURRENT_VEHICLE_LOCATION")
-    private Point currentLocation;
-
-    @Column(name = "PREVIOUS_VEHICLE_LOCATION")
-    private Point previousLocation;
-    
-    //Constructors and getters/ setters go here
-}
+em = emf.createEntityManager();
+Person p = em.find(Person.class, 1);
+em.remove(p);
+em.close();
 ```
+
+
