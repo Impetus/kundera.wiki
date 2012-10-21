@@ -99,3 +99,10 @@ em.close();
 ```
 
 ## Running Geospatial Queries
+
+Geospatial queries in Kundera are written in JPA-QL. Following types of queries are supported currently:
+
+### Within Queries
+
+
+### Near Queries
