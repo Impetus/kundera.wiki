@@ -8,7 +8,7 @@ Kundera uses [JTS Topology Suite](http://www.vividsolutions.com/jts/JTSHome.htm)
 
 In this document, we are going to explain how to declare geolocation fields, specify geospatial indexes, perform CRUD and run Geospatial queries. MongoDB will be used as datastore.
 
-## Declaring Geolocation Field
+## Declaring Geolocation Field and Specifying 2D index
 
 All geolocation fields should have data-type com.impetus.kundera.gis.geometry.Point which has following signature:
 
@@ -52,12 +52,10 @@ public class Person
 
 ```
 
-## Specifying Geospatial Indexes
-
 As shown in code above, geospatial index can be specified on geolocation field(s) using @IndexCollection and @Index annotation.
 
 
-Performing CRUD
+## Performing CRUD
 
 Entities containing geolocation fields are saved, retrieved and deleted in the same way as normal entities. Code snippet below demonstrates this:
 
@@ -100,4 +98,4 @@ em.remove(p);
 em.close();
 ```
 
-
+## Running Geospatial Queries
