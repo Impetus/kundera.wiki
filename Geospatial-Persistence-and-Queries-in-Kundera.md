@@ -202,3 +202,9 @@ Query q = em.createQuery("Select p from Person p where p.currentLocation IN ?1")
 q.setParameter(1, circle);
 List<Person> persons = q.getResultList();
 ```
+
+
+Code example/ Test case is available at: https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-mongo/src/test/java/com/impetus/client/gis/MongoGISTest.java
+
+
+[[Home]] 
