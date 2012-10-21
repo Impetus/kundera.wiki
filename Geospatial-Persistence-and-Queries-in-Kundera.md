@@ -163,3 +163,42 @@ List<Person> persons = q.getResultList();
 ```
 
 ### Near Queries
+
+```
+import com.impetus.kundera.gis.geometry.Point;
+
+Point point = new Point(5.0, 6.0);
+Query q = em.createQuery("Select p from Person p where p.currentLocation > :point AND p.currentLocation < :maxDistance");
+q.setParameter("point", point);
+q.setParameter("maxDistance", maxDistance);
+List<Person> persons = q.getResultList();
+```
+
+### Spherical Queries
+
+**Near Sphere:**
+
+```
+import com.impetus.kundera.gis.geometry.Point;
+import com.impetus.kundera.gis.SurfaceType;
+
+Point point = new Point(5.0, 6.0);
+point.setSurfaceType(SurfaceType.SPHERICAL);
+Query q = em.createQuery("Select p from Person p where p.currentLocation > :point AND p.currentLocation < :maxDistance");
+q.setParameter("point", point);
+q.setParameter("maxDistance", ((2.0 * 1.0 * 3.1416 / 360.0)));  //1.0 is radius
+List<Person> persons = q.getResultList();
+```
+
+**Center Sphere:**
+
+```
+import com.impetus.kundera.gis.geometry.Circle;
+import com.impetus.kundera.gis.SurfaceType;
+
+Circle circle = new Circle(3.4, 5.4, (2.0*2.0*3.1416/360.0));   /x, y and radius in that order
+circle.setSurfaceType(SurfaceType.SPHERICAL);
+Query q = em.createQuery("Select p from Person p where p.currentLocation IN ?1");
+q.setParameter(1, circle);
+List<Person> persons = q.getResultList();
+```
