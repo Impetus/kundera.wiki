@@ -13,4 +13,10 @@ Kundera is an JPA compliant object-to-datastore maping tool and intent was to ca
 
 
 
+
+
+
+[Archive](https://github.com/impetus-opensource/Kundera/wiki/Performance-Numbers-for-older-releases)
+
+
 [[Home]]
