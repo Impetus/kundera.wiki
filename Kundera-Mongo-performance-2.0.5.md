@@ -1,4 +1,4 @@
-Recently we did performance test(over mongoDB) over current kundera release(Kundera-2.0.5). So here are details (given below) :
+Recently we did performance test(over mongoDB) over Kundera-2.0.5. So here are details (given below) :
 
 ### Release: 2.0.5
  * Enviornment: Amazon AWS ubuntu large instance (ami-09965860).
