@@ -1,6 +1,5 @@
-Recently we did performance test(over mongoDB) over current kundera release(Kundera-2.0.7). So here are details (given below) :
+Recently we did performance test(over mongoDB) over current kundera release. So here are details (given below) :
 
-### Release: 2.0.7
  * Enviornment: centOs 4.2.
 
 ### Bulk Load:
