@@ -299,13 +299,15 @@ This interface is for running a JPA query and retrieving all matching records fr
 
 **URL:**
 ```
-http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/query/<JPA Query>
+http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/query/jpa/<JPA Query>?param1=value1&param2=value2&....
 ```
 **HTTP Method:** GET
 
 **Corresponding JPA operation:**
 ```
 Query query = entityManager.createQuery(jpaQueryString);
+query.setParameter("param1","value1");
+query.setParameter("param2","value2");
 return query.getResultList();
 ```
 
@@ -325,10 +327,109 @@ Example:
 	<author>Saurabh</author>
 	<publication>McGraw</publication>
    </book>
+</books>
+```
+
+### Run Named JPA Query
+This interface is for running a Named JPA query and retrieving all matching records from database.
+
+**URL:**
+```
+http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/query/jpa/<Entity Class Name>/<Named Query>?param1=value1&param2=value2&....
+```
+**HTTP Method:** GET
+
+**Corresponding JPA operation:**
+```
+Query query = entityManager.createNamedQuery(namedQueryString);
+query.setParameter("param1","value1");
+query.setParameter("param2","value2");
+return query.getResultList();
+```
+
+**Headers to be set:** 
+```
+Name: x-st
+Value: <Session token>
+```
+**Output:** Response status of OK with output entities in XML/ JSON format as the case may be.
+
+Example:
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<books>
    <book>
-	<isbn>2222222222222</isbn>
-	<author>Amresh</author>
-	<publication>Willey</publication>
+	<isbn>1111111111111</isbn>
+	<author>Saurabh</author>
+	<publication>McGraw</publication>
+   </book>
+</books>
+```
+
+### Run Native Query
+This interface is for running a Native query and retrieving all matching records from database.
+
+**URL:**
+```
+http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/query/native/<Entity Class Name>/q=<Native Query>
+```
+**HTTP Method:** GET
+
+**Corresponding JPA operation:**
+```
+Query query = entityManager.createNativeQuery(nativeQueryString, entityClass);
+return query.getResultList();
+```
+
+**Headers to be set:** 
+```
+Name: x-st
+Value: <Session token>
+```
+**Output:** Response status of OK with output entities in XML/ JSON format as the case may be.
+
+Example:
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<books>
+   <book>
+	<isbn>1111111111111</isbn>
+	<author>Saurabh</author>
+	<publication>McGraw</publication>
+   </book>
+</books>
+```
+
+### Run Named Native Query
+This interface is for running a Named Native query and retrieving all matching records from database.
+
+**URL:**
+```
+http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/query/native/<Entity Class Name>/<Named Native Query>
+```
+**HTTP Method:** GET
+
+**Corresponding JPA operation:**
+```
+Query query = entityManager.createNamedQuery(nativeQueryString, entityClass);
+return query.getResultList();
+```
+
+**Headers to be set:** 
+```
+Name: x-st
+Value: <Session token>
+```
+**Output:** Response status of OK with output entities in XML/ JSON format as the case may be.
+
+Example:
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<books>
+   <book>
+	<isbn>1111111111111</isbn>
+	<author>Saurabh</author>
+	<publication>McGraw</publication>
    </book>
 </books>
 ```
