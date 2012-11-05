@@ -301,7 +301,7 @@ This interface is for running a JPA query and retrieving all matching records fr
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/query/jpa/<JPA Query>?param1=value1&param2=value2&....
 ```
-**HTTP Method:** GET
+**HTTP Method:** GET/ POST/ PUT/ DELETE for Select/ Insert/ Update/ Delete queries respectively.
 
 **Corresponding JPA operation:**
 ```
@@ -337,7 +337,7 @@ This interface is for running a Named JPA query and retrieving all matching reco
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/query/jpa/<Entity Class Name>/<Named Query>?param1=value1&param2=value2&....
 ```
-**HTTP Method:** GET
+**HTTP Method:** GET/ POST/ PUT/ DELETE for Select/ Insert/ Update/ Delete queries respectively.
 
 **Corresponding JPA operation:**
 ```
@@ -373,7 +373,7 @@ This interface is for running a Native query and retrieving all matching records
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/query/native/<Entity Class Name>/q=<Native Query>
 ```
-**HTTP Method:** GET
+**HTTP Method:** GET/ POST/ PUT/ DELETE for Select/ Insert/ Update/ Delete queries respectively.
 
 **Corresponding JPA operation:**
 ```
@@ -407,7 +407,7 @@ This interface is for running a Named Native query and retrieving all matching r
 ```
 http://<host>:<port>/<web-context-url>/<JAX-RS Servlet URL Path>/kundera/api/query/native/<Entity Class Name>/<Named Native Query>
 ```
-**HTTP Method:** GET
+**HTTP Method:** GET/ POST/ PUT/ DELETE for Select/ Insert/ Update/ Delete queries respectively.
 
 **Corresponding JPA operation:**
 ```
@@ -558,6 +558,10 @@ Value: <Application token>
 
 **Output:** Response status of OK.
 
+
+Test cases demonstrating these operations can be found here:
+
+https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-rest/src/test/java/com/impetus/kundera/rest/resources
 
 
 [[Home]]
