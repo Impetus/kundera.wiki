@@ -44,7 +44,7 @@ _(uses [hibernate](http://www.hibernate.org/) library)_
 
 **index.home.dir** _(Optional)_**:** Directory path where you intend to store Lucene indexes (if you chose to use lucene indexes instead of inbuilt secondary indexes provided by underlying datastore).
 
-**kundera.client.property** _(Optional)_**:** Name of database-specific configuration file that must be in classpath. For more, see Data-store Specific Features section on [[Home]].
+**kundera.client.property** _(Optional)_**:** Name of database-specific configuration file that must be in classpath. For more, see [[Data store Specific Configuration]] section in [[Home]].
 
 **kundera.batch.size** _(Optional)_**:** Batch size in integer for bulk insert/ update.
 
