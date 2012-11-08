@@ -2,7 +2,7 @@ Welcome to the Kundera wiki!
 
 [[Introduction]]
 
-[[Kundera Releases]]
+[[Releases]]
 
 [[Kundera Architecture]]
 
