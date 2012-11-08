@@ -4,6 +4,10 @@ Welcome to the Kundera wiki!
 
 [[Releases]]
 
+* [[Stable Release]]
+* [[Older Releases]]
+* [[Archives]]
+
 [[Kundera Architecture]]
 
 [[Basic Concepts]]
