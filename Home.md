@@ -37,7 +37,7 @@ Configuration
 
 [[Sample Codes and Examples]]
 
-[[Kundera Performance]]
+[[Performance]]
 
 [[Troubleshooting]]
 
