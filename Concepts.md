@@ -1,4 +1,4 @@
-## Rules
+## Basic Rules
 * Entity classes must be annotated with  @Entity
 * Entity classes must be annotated with @Table with name and schema attributes to specify table name and schema name respectively. (Table and schema may have different meaning in different datastores)
 * Schema name should be in the format [Schema Name]@[Persistence Unit Name] if your entity is going to be stored in NoSQL datastores. However, for entities going to be stored in relational database you just specify schema name. 
