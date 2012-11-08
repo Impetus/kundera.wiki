@@ -2,19 +2,19 @@ Welcome to the Kundera wiki!
 
 [[Introduction]]
 
-[Building Kundera](https://github.com/impetus-opensource/Kundera/wiki/How-To-Build-Kundera)
+[[Kundera Releases]]
+
+[[Kundera Architecture]]
 
 [[Basic Concepts]]
 
 [[Getting Started in 5 minutes]]
 
+[Building Kundera](https://github.com/impetus-opensource/Kundera/wiki/How-To-Build-Kundera)
+
 [[Configuration]]
 
-[[Kundera Releases]]
-
 [[Download Kundera]]
-
-[[Kundera Architecture]]
 
 [[Sample Codes and Examples]]
 
