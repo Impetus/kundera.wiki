@@ -1,5 +1,3 @@
-## Datastores Supported
-
 Kundera currently supports following datastores:
 
 * Cassandra
