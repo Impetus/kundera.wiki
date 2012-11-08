@@ -1,0 +1,36 @@
+## Kundera 2.0.7:
+
+[kundera-cassandra-2.0.7](https://github.com/downloads/impetus-opensource/Kundera/kundera-cassandra-2.0.7-jar-with-dependencies.jar)
+
+[kundera-hbase-2.0.7](https://github.com/downloads/impetus-opensource/Kundera/kundera-hbase-2.0.7-jar-with-dependencies.jar)
+
+[kundera-mongo-2.0.7](https://github.com/downloads/impetus-opensource/Kundera/kundera-mongo-2.0.7-jar-with-dependencies.jar)
+
+[kundera-rdbms-2.0.7](https://github.com/downloads/impetus-opensource/Kundera/kundera-rdbms-2.0.7-jar-with-dependencies.jar)
+
+[kundera-rest-2.0.7](https://github.com/downloads/impetus-opensource/Kundera/kundera-rest-2.0.7-jar-with-dependencies.jar)
+
+## Kundera 2.0.6:
+
+[kundera-cassandra-2.0.6](https://github.com/downloads/impetus-opensource/Kundera/kundera-cassandra-2.0.6-jar-with-dependencies.jar)
+
+[kundera-hbase-2.0.6](https://github.com/downloads/impetus-opensource/Kundera/kundera-hbase-2.0.6-jar-with-dependencies.jar)
+
+[kundera-mongo-2.0.6](https://github.com/downloads/impetus-opensource/Kundera/kundera-mongo-2.0.6-jar-with-dependencies.jar)
+
+[kundera-rdbms-2.0.6](https://github.com/downloads/impetus-opensource/Kundera/kundera-rdbms-2.0.6-jar-with-dependencies.jar)
+
+## Kundera 2.0.5:
+
+[kundera-cassandra-2.0.5](https://github.com/downloads/impetus-opensource/Kundera/kundera-cassandra-2.0.5-jar-with-dependencies.jar)
+
+[kundera-hbase-2.0.5](https://github.com/downloads/impetus-opensource/Kundera/kundera-hbase-2.0.5-jar-with-dependencies.jar)
+
+[kundera-mongo-2.0.5](https://github.com/downloads/impetus-opensource/Kundera/kundera-mongo-2.0.5-jar-with-dependencies.jar)
+
+[kundera-rdbms-2.0.5](https://github.com/downloads/impetus-opensource/Kundera/kundera-rdbms-2.0.5-jar-with-dependencies.jar)
+
+
+[<<< Back to Releases](https://github.com/impetus-opensource/Kundera/wiki/Releases)
+
+[[Home]]
