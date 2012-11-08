@@ -24,7 +24,7 @@ Features
 * [[Object Mapper]]
 * [[Polyglot Persistence]]
 * Queries Support
-     * [[JPQL]]
+     * [[JPQL]] (JPA Query Language)
      * [[Native Queries]]
 * [[Batch insert update]]
 * [[Schema Generation]]
