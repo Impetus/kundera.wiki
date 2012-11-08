@@ -8,7 +8,7 @@ Welcome to the Kundera wiki!
 * [[Older Releases]]
 * [[Archives]]
 
-[[Kundera Architecture]]
+[[Architecture]]
 
 [[Basic Concepts]]
 
