@@ -18,8 +18,6 @@ Introduction
 
 [[Download Kundera]]
 
-[Building Kundera](https://github.com/impetus-opensource/Kundera/wiki/How-To-Build-Kundera)
-
 Features
 * [[Object Mapper]]
 * [[Polyglot Persistence]]
