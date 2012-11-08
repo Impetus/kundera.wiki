@@ -110,8 +110,11 @@ To build a specific module, you need to execute mvn clean install -P{moduleName}
 * mongo
 * rdbms
 
-For example to build hbase, you need to execute: mvn clean install -Phbase.
+For example to build hbase, you need to execute:
 
+```
+mvn clean install -Phbase
+```
 
 ***
 
