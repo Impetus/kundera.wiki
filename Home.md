@@ -14,11 +14,11 @@ Welcome to the Kundera wiki!
 
 [[Getting Started in 5 minutes]]
 
+[[Download Kundera]]
+
 [Building Kundera](https://github.com/impetus-opensource/Kundera/wiki/How-To-Build-Kundera)
 
 [[Configuration]]
-
-[[Download Kundera]]
 
 [[Sample Codes and Examples]]
 
