@@ -73,6 +73,15 @@ Add dependency for Kundera (as given below) under dependencies section. (Include
 
 ## Build From Source
 
+Kundera is maven based project and it contains following modules:
+
+* Kundera-core
+* Kundera-cassandra
+* Kundera-hbase
+* Kundera-mongo
+* Kundera-rest
+* Kundera-tests
+
 ### Setup Git
 
 ```
@@ -87,10 +96,23 @@ git remote add origin git@github.com:<your github user ID>/Kundera.git
 git clone git@github.com:impetus-opensource/Kundera.git
 (OR using https: git clone https://github.com/impetus-opensource/Kundera)
 cd Kundera
-git checkout trunk
+git checkout trunk (Change "trunk" to other branch,in case want to build any tag version)
 mvn clean install/mvn clean install -Dmaven.test.skip=true (For skipping test cases because they will fail if server is not running)
 mvn eclipse:clean eclipse:eclipse (generate eclipse project)
 ```
 
+### Building Specific Module
+
+To build a specific module, you need to execute mvn clean install -P{moduleName}. Available profiles are:
+
+* cassandra
+* hbase
+* mongo
+* rdbms
+
+For example to build hbase, you need to execute: mvn clean install -Phbase.
+
+
+***
 
 [[Home]]
