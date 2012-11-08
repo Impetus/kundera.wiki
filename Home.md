@@ -26,6 +26,7 @@ Features
 * [[Transaction Management in Kundera]]
 * [[Kundera's Client Consumption Framework]]
 * [[Geospatial Persistence and Queries]]
+* [Composite Keys](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera)
 
 Configuration
 * [[Common Configuration]]
