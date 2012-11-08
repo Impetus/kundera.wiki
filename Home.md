@@ -20,7 +20,9 @@ Welcome to the Kundera wiki!
 
 Features
 
-* [[JPQL Support]]
+* Queries Support
+     * [[JPQL]]
+     * [[Native Queries]]
 * [[Batch insert update]]
 * [[Schema Generation]]
 * [[Transaction Management]]
