@@ -18,7 +18,7 @@ If you want to build from source, pull the **tag** **"2.1"** from https://github
 
 Development Branch would be trunk, Check out the examples site! https://github.com/impetus-opensource/Kundera-Examples
 
-## Archives:
+## Older Releases:
 
 ### Kundera 2.0.7:
 
