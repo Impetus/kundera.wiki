@@ -28,5 +28,10 @@ You can refer here for examples:
 * [MongoDB](https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-mongo/src/test/java/com/impetus/client/crud/compositeType).
 * [Cassandra](https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-cassandra/src/test/java/com/impetus/client/crud/compositeType).
 
-**Note:**Current trunk branch supports it for MongoDB and cassandra. Feature will be available with 2.2 release.
+**Note:**Current trunk branch supports it for MongoDB and cassandra. Feature is available with release 2.2 onwards.
 
+
+***
+
+
+[[Home]]
