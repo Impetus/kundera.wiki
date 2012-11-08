@@ -13,7 +13,7 @@
 
 **Q:** I am amazed at the ease of use Kundera provides. But I am clueless whether it will give good performance in my enterprise application. Your thoughts?
 
-**A:** [Kundera performance numbers](http://github.com/impetus-opensource/Kundera/wiki/Kundera-Performance) are pretty close to what Pelops, Hector and other similar libraries provide. We tested Kundera with a million records and it worked well. You can test Kundera yourself (and we would love if you share your performance numbers with us).
+**A:** [Kundera performance numbers](https://github.com/impetus-opensource/Kundera/wiki/Performance) are pretty close to what Pelops, Hector and other similar libraries provide. We tested Kundera with a million records and it worked well. You can test Kundera yourself (and we would love if you share your performance numbers with us).
 
 
 **Q:** What do you mean by "Cross-datastore persistence"?
@@ -39,6 +39,6 @@ Querying, if used with underlying data store inbuilt secondary indexing, would b
 
 **Q:** OK...OK...I understand simplicity, ease of use and all that stuff, but what about flexibility and power that I am accustomed to while using that plain vanilla low level library like thrift?
 
-**A:** We understand JPA was built for relational databases and may not always provide you ways to perform functions (many times with certain tweaks) that are NoSQL specific. That's the reason we introduced data-store specific configuration in Kundera-2.0.7. For more on this, refer to Data-store Specific Features section on [[Home]].
+**A:** We understand JPA was built for relational databases and may not always provide you ways to perform functions (many times with certain tweaks) that are NoSQL specific. That's the reason we introduced data-store specific configuration in Kundera-2.0.7. For more on this, refer to [[Data store Specific Configuration]].
 
 [[Home]]
