@@ -7,7 +7,8 @@ Since JPA doesn't include any GIS related specification, Kundera uses [Simple Fe
 Kundera uses [JTS Topology Suite](http://www.vividsolutions.com/jts/JTSHome.htm), which conforms to the Simple Features Specification for SQL published by the Open GIS Consortium.
 
 In this document, we are going to explain how to declare geolocation fields, specify geospatial indexes, perform CRUD and run Geospatial queries. MongoDB will be used as datastore.
-[This presentation](http://www.10gen.com/presentations/mongosf-2011/geospatial-indexing-mongodb) is pretty helpful in understanding Geospatial support in MongoDB. [This article](http://java.dzone.com/articles/writing-geospatial-queries) helps you quick-start with writing geospatial queries in Java.
+
+[This presentation](http://www.10gen.com/presentations/mongosf-2011/geospatial-indexing-mongodb) is pretty helpful in understanding Geospatial support in MongoDB. A [quick-start](http://java.dzone.com/articles/writing-geospatial-queries) with writing geospatial queries in Java is a good starting point.
 
 ## Declaring Geolocation Field and Specifying 2D index
 
