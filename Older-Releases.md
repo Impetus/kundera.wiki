@@ -31,6 +31,8 @@
 [kundera-rdbms-2.0.5](https://github.com/downloads/impetus-opensource/Kundera/kundera-rdbms-2.0.5-jar-with-dependencies.jar)
 
 
+***
+
 [<<< Back to Releases](https://github.com/impetus-opensource/Kundera/wiki/Releases)
 
 [[Home]]
