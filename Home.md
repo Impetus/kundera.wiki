@@ -25,6 +25,7 @@ Features
 * [[DDL Auto schema generation in Kundera]]
 * [[Transaction Management in Kundera]]
 * [[Kundera's Client Consumption Framework]]
+* [[Geospatial Persistence and Queries]]
 
 Configuration
 * [[Common Configuration]]
