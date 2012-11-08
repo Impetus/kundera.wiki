@@ -1,4 +1,4 @@
-This page provides information on different configurations you would require to make in order to use Kundera.
+This page provides information on different configurations you would require to make (irrespective of datastore under use) in order to use Kundera.
 
 ## Persistence.xml
 
@@ -52,5 +52,7 @@ _(uses [hibernate](http://www.hibernate.org/) library)_
 
 **kundera.password** _(Optional)_**:** Password for login authentication for Cassandra and MongoDB.
 
+
+***
 
 [[Home]]
