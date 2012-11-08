@@ -1,3 +1,10 @@
+## Release 2.2
+
+1. Issue 132 - problem in loading entity metadata when giving class name in class tag of persistence.xml
+1. Issue 133 - Externalize the database connection configuration 
+1. Issue 136 - JPQL queries without WHERE clause or parameters fail
+1. Issue 135 - MongoDB: enable WriteConcern, Safe mode and other properties on operation level. 
+
 ## Release 2.1
  
 1. https://github.com/impetus-opensource/Kundera/issues/90
