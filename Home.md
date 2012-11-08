@@ -33,7 +33,7 @@ Configuration
      * [HBase](https://github.com/impetus-opensource/Kundera/wiki/HBase-Specific-Features)
      * [MongoDB](https://github.com/impetus-opensource/Kundera/wiki/MongoDB-Specific-Features)
 
-[[Kundera's Client Extension Framework]]
+[Extend Kundera](https://github.com/impetus-opensource/Kundera/wiki/Kundera%27s-Client-Extension-Framework)
 
 [[Sample Codes and Examples]]
 
