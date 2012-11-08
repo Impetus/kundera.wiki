@@ -21,7 +21,8 @@ Introduction
 [Building Kundera](https://github.com/impetus-opensource/Kundera/wiki/How-To-Build-Kundera)
 
 Features
-
+* [[Object Mapper]]
+* [[Polyglot Persistence]]
 * Queries Support
      * [[JPQL]]
      * [[Native Queries]]
