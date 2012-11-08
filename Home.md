@@ -26,12 +26,12 @@ Features
 * [[Transaction Management in Kundera]]
 * [[Kundera's Client Consumption Framework]]
 
-[[Configuration]]
-
-[[Data store Specific Configuration]]
-* [Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Cassandra-Specific-Features)
-* [HBase](https://github.com/impetus-opensource/Kundera/wiki/HBase-Specific-Features)
-* [MongoDB](https://github.com/impetus-opensource/Kundera/wiki/MongoDB-Specific-Features)
+Configuration
+* [[Common Configuration]]
+* [[Data store Specific Configuration]]
+     * [Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Cassandra-Specific-Features)
+     * [HBase](https://github.com/impetus-opensource/Kundera/wiki/HBase-Specific-Features)
+     * [MongoDB](https://github.com/impetus-opensource/Kundera/wiki/MongoDB-Specific-Features)
 
 [[Kundera's Client Extension Framework]]
 
