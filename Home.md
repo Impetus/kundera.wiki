@@ -16,8 +16,6 @@ Introduction
 
 [[Getting Started in 5 minutes]]
 
-[[Download Kundera]]
-
 Features
 * [[Object Mapper]]
 * [[Polyglot Persistence]]
