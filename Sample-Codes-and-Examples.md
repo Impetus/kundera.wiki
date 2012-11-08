@@ -17,6 +17,9 @@ Visit: https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-tests
 
 [Writing Geospatial Queries for MongoDB in Java](http://architects.dzone.com/articles/writing-geospatial-queries)
 
+[SQLifying NoSQL – Are ORM tools relevant to NoSQL?](http://architects.dzone.com/articles/sqlifying-nosql-%E2%80%93-are-orm)
+
+
 
 ### Vivek's Blogs
 [How to: CRUD and JPA association handling using Kundera](http://mevivs.wordpress.com/2012/02/13/how-to-crud-and-jpa-association-handling-using-kundera/)
