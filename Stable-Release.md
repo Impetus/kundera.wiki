@@ -18,6 +18,8 @@ Development Branch would be trunk, Check out the examples site! https://github.c
 
 
 
+***
+
 [<<< Back to Releases](https://github.com/impetus-opensource/Kundera/wiki/Releases)
 
 [[Home]]
