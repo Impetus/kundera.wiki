@@ -6,7 +6,7 @@ Polyglot Persistence (or Cross-datastore persistence as many call it) is the lat
 
 Kundera doesn't support JoinByPrimaryKeyColumn as of now, It's a proposed feature that we are planning to take up in next releases.
 
-You can [get started with Kundera in 5 minutes](http://github.com/impetus-opensource/Kundera/wiki/Getting-Started-in-5-minutes) if you are new. You can download latest release of Kundera [from here](http://github.com/impetus-opensource/Kundera/wiki/Download-Kundera).
+You can [get started with Kundera in 5 minutes](http://github.com/impetus-opensource/Kundera/wiki/Getting-Started-in-5-minutes) if you are new. You can download latest release of Kundera [from here](https://github.com/impetus-opensource/Kundera/wiki/Stable-Release).
 
 In this post, I will take you through this exciting journey. I am taking a simple example of two entities, namely PERSON and ADDRESS, to be stored into MySQL and Cassandra respectively. You can however choose any combination (Cassandra + HBase,  MongoDB + MySQL,  HBase + MongoDB etc.
 
