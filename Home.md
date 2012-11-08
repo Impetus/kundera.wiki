@@ -22,7 +22,7 @@ Features
 
 * [[JPQL Support]]
 * [[Batch insert update]]
-* [[DDL Auto schema generation in Kundera]]
+* [[Schema Generation]]
 * [[Transaction Management]]
 * [[REST Based Access]]
 * [[Geospatial Persistence and Queries]]
