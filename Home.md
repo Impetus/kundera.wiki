@@ -23,7 +23,7 @@ Features
 * [[JPQL Support]]
 * [[Batch insert update]]
 * [[DDL Auto schema generation in Kundera]]
-* [[Transaction Management in Kundera]]
+* [[Transaction Management]]
 * [[REST Based Access]]
 * [[Geospatial Persistence and Queries]]
 * [Composite Keys](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera)
