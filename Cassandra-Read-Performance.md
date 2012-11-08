@@ -115,22 +115,6 @@ Recently we did performance test over current kundera release. This release enab
 <td align="right">134674</td>
 <td align="right">28392</td>
 </tr>
-
-<tr>
-<td align="right">1000000</td>
-<td align="right">NA</td>
-<td align="right">NA</td>
-<td align="right">NA</td>
-<td align="right">NA</td>
-<td align="right">NA</td>
-<td align="right">NA</td>
-<td align="right">NA</td>
-<td align="right">NA</td>
-<td align="right">NA</td>
-<td align="right">NA</td>
-<td align="right">NA</td>
-<td align="right">NA</td>
-</tr>
 </table>
 
 
@@ -343,22 +327,6 @@ Recently we did performance test over current kundera release. This release enab
 <td align="right">2332</td>
 <td align="right">257876</td>
 <td align="right">NA</td>
-</tr>
-
-<tr>
-<td align="right">1000</td>
-<td align="right"></td>
-<td align="right"></td>
-<td align="right"></td>
-<td align="right"></td>
-<td align="right"></td>
-<td align="right"></td>
-<td align="right"></td>
-<td align="right"></td>
-<td align="right"></td>
-<td align="right"></td>
-<td align="right"></td>
-<td align="right"></td>
 </tr>
 </table>
 
