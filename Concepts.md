@@ -1,5 +1,3 @@
-# ***Basic Concepts***
-
 ## Rules
 * Entity classes must be annotated with  @Entity
 * Entity classes must be annotated with @Table with name and schema attributes to specify table name and schema name respectively. (Table and schema may have different meaning in different datastores)
