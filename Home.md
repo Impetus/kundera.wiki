@@ -24,7 +24,7 @@ Features
 * [[Batch insert update]]
 * [[DDL Auto schema generation in Kundera]]
 * [[Transaction Management in Kundera]]
-* [[Kundera's Client Consumption Framework]]
+* [[REST Based Access]]
 * [[Geospatial Persistence and Queries]]
 * [Composite Keys](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera)
 
