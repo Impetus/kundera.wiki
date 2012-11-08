@@ -10,7 +10,7 @@ Welcome to the Kundera wiki!
 
 [[Architecture]]
 
-[[Basic Concepts]]
+[[Concepts]]
 
 [[Getting Started in 5 minutes]]
 
