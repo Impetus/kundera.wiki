@@ -1,6 +1,8 @@
 Welcome to the Kundera wiki!
 
-[[Introduction]]
+Introduction
+* [[What is Kundera]]
+* [[Datastores Supported]]
 
 [[Releases]]
 
