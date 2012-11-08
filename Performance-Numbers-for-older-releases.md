@@ -1,14 +1,14 @@
 ## 2.0.5 
- * [kundera cassandra performance](https://github.com/impetus-opensource/Kundera/wiki/Kundera-Cassandra-performance-2.0.5)
- * [Kundera mongo performance](https://github.com/impetus-opensource/Kundera/wiki/Kundera-Mongo-performance-2.0.5)
-
-
+ 
+* Write
+    * [Cassandra Write Performance](https://github.com/impetus-opensource/Kundera/wiki/Kundera-Cassandra-performance-2.0.5)
+    * [Mongo Write Performance](https://github.com/impetus-opensource/Kundera/wiki/Kundera-Mongo-performance-2.0.5)
 
 ***
 
 
 
-[<<< Back to Kundera Performance](https://github.com/impetus-opensource/Kundera/wiki/Kundera-Performance)
+[<<< Back to Kundera Performance](https://github.com/impetus-opensource/Kundera/wiki/Performance)
 
 
 [[Home]]
