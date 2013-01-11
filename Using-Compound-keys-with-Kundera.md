@@ -11,6 +11,9 @@ public class PrimeUser
     
     @EmbeddedId
     private CompoundKey key;
+   
+   @Column  
+   private String nonKeyColumn; 
 ```
 Here key has to be an Embeddable entity:
 
@@ -22,7 +25,39 @@ public class CompoundKey
     @Column private int tweetId;
     @Column private UUID timeLineId;
 ```
-Performing any CRUD operation is similar the way, for single primary key.
+Here CompoundKey is essentially holding definition for **composite/compound key** for Cassandra or other NOSQls. And we need to define other non row key columns with Primary entity(holding reference of CompoundKey with @EmbeddedId). 
+
+### Composite/Compound Key in Cassandra
+Cassandra provides support of compositeKey via CQL3.0. To use Kundera with composite key support over Cassandra, we need to make sure order of fields defined in embeddable entity(e.g. CompoundKey) should be same as while creating column family script. For example:
+```
+CREATE TABLE users (
+    user_id varchar,
+    first_name varchar,
+    last_name varchar,
+    city varchar,
+    PRIMARY KEY (user_id, first_name));
+```
+Here order is user_id, first_name. user_id can be termed as partition key and first_name is "cluster/remaining key".
+
+So to ensure ordering, while defining embeddable entity within Kundera, it must be in same order. For example:
+```
+@Embeddable
+public class CassandraCompoundKey
+{
+    @Column private String user_id,;             ===> {partition key}
+    @Column private String first_name;           ====> {cluster/remaining key}
+    /**
+*
+*/
+    public CassandraCompoundKey()
+    {
+    }
+
+// setter and getters
+```
+
+
+Performing any CRUD operation is similar the way, for single primary key.  
 
 You can refer here for examples:
 * [MongoDB](https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-mongo/src/test/java/com/impetus/client/crud/compositeType).
