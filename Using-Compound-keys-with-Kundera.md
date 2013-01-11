@@ -28,7 +28,7 @@ public class CompoundKey
 Here CompoundKey is essentially holding definition for **composite/compound key** for Cassandra or other NOSQls. And we need to define other non row key columns with Primary entity(holding reference of CompoundKey with @EmbeddedId). 
 
 ### Composite/Compound Key in Cassandra
-Cassandra provides support of compositeKey via CQL3.0. To use Kundera with composite key support over Cassandra, we need to make sure order of fields defined in embeddable entity(e.g. CompoundKey) should be same as while creating column family script. For example:
+Cassandra provides support of [composite key](http://www.datastax.com/docs/1.1/ddl/column_family#composite-columns) via CQL3.0. To use Kundera with composite key support over Cassandra, we need to make sure order of fields defined in embeddable entity(e.g. CompoundKey) should be same as while creating column family script. For example:
 ```
 CREATE TABLE users (
     user_id varchar,
