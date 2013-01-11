@@ -44,7 +44,7 @@ So to ensure ordering, while defining embeddable entity within Kundera, it must 
 @Embeddable
 public class CassandraCompoundKey
 {
-    @Column private String user_id,;             ===> {partition key}
+    @Column private String user_id,;             ====> {partition key}
     @Column private String first_name;           ====> {cluster/remaining key}
     /**
 *
