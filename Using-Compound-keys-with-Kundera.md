@@ -55,7 +55,8 @@ public class CassandraCompoundKey
 
 // setter and getters
 ```
-## Note: 
+* ### Case-sensitivity
+ 
 Kundera ensures case sensitivity of CQL columns and column family name. For example, If column name is declared as:
 ```
 private String userId;
@@ -76,6 +77,12 @@ CREATE TABLE users (
     PRIMARY KEY (user_id, first_name));
 ```
 
+* ### Set CQL version 3:
+```
+        EntityManagerFactory emf = Persistence.createEntityManagerFactory("cassandra_pu");
+        EntityManager em = emf.createEntityManager();
+        em.setProperty("cql.version", "3.0.0");
+```
 
 Performing any CRUD operation is similar the way, for single primary key.  
 
