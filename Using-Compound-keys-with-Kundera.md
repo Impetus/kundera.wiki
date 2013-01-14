@@ -55,6 +55,26 @@ public class CassandraCompoundKey
 
 // setter and getters
 ```
+## Note: 
+Kundera ensures case sensitivity of CQL columns and column family name. For example, If column name is declared as:
+```
+private String userId;
+```
+OR
+```
+@Column(name="userId")
+private String userid;
+```
+Then, please make sure that while creating CQL column family you must ensure same. e.g.: 
+
+```
+CREATE TABLE users (
+    "userId" varchar,       <========== enclose userId within ""
+    first_name varchar,
+    last_name varchar,
+    city varchar,
+    PRIMARY KEY (user_id, first_name));
+```
 
 
 Performing any CRUD operation is similar the way, for single primary key.  
