@@ -77,7 +77,7 @@ CREATE TABLE users (
     PRIMARY KEY (user_id, first_name));
 ```
 
- ### * Set CQL version 3:
+### * Set CQL version 3:
 ```
         EntityManagerFactory emf = Persistence.createEntityManagerFactory("cassandra_pu");
         EntityManager em = emf.createEntityManager();
