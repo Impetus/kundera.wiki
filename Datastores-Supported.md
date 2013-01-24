@@ -4,6 +4,7 @@ Kundera currently supports following datastores:
 * HBase
 * MongoDB
 * Relational databases 
+* Redis
 
 
 ***
