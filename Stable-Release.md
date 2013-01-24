@@ -1,18 +1,7 @@
 **Latest stable release is: Kundera 2.3.**
 
 Kundera uses maven as build tool, so build process is not at all difficult. You can download Kundera packaged jar, use it in your maven project or build from source.
-
-## 1. Download Jars
-Depending upon underlying data-store(s) you are using in your application, you can download Kundera dependency jars from here:
-
-1. [kundera-cassandra-2.3-jar-with-dependencies.jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-cassandra-2.2-jar-with-dependencies.jar)
-2. [kundera-hbase-2.3-jar-with-dependencies.jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-hbase-2.3-jar-with-dependencies.jar)
-3. [kundera-mongo-2.3-jar-with-dependencies.jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-mongo-2.3-jar-with-dependencies.jar)
-4. [kundera-rdbms-2.3-jar-with-dependencies.jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-rdbms-2.3-jar-with-dependencies.jar)
-5. [kundera-rest-2.3-jar-with-dependencies.jar](https://github.com/downloads/impetus-opensource/Kundera/kundera-rest-2.3-jar-with-dependencies.jar)
-
-
-## 2. Using Kundera with any maven project
+## 1. Using Kundera with any maven project
 
 ### Repository Section
 
