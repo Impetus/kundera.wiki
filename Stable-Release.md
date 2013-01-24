@@ -90,6 +90,7 @@ Kundera is maven based project and it contains following modules:
 * Kundera-rest
 * Kundera-tests
 * Kundera-redis
+
 ### Setup Git
 
 ```
