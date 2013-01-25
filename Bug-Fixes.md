@@ -1,3 +1,25 @@
+## Release 2.3
+
+### Github Bug Fixes:
+
+1. https://github.com/impetus-opensource/Kundera/issues/163
+1. https://github.com/impetus-opensource/Kundera/issues/162
+1. https://github.com/impetus-opensource/Kundera/issues/154
+1. https://github.com/impetus-opensource/Kundera/issues/141
+1. https://github.com/impetus-opensource/Kundera/issues/133
+1. https://github.com/impetus-opensource/Kundera/issues/131
+1. https://github.com/impetus-opensource/Kundera/issues/127
+1. https://github.com/impetus-opensource/Kundera/issues/122
+1. https://github.com/impetus-opensource/Kundera/issues/121
+1. https://github.com/impetus-opensource/Kundera/issues/117
+1. https://github.com/impetus-opensource/Kundera/issues/84
+1. https://github.com/impetus-opensource/Kundera/issues/67
+
+### kundera-discuss Issues:
+
+1. Batch operation over Cassandra composite key not working.
+
+
 ## Release 2.2
 
 1. Issue 136 - JPQL queries without WHERE clause or parameters fail
