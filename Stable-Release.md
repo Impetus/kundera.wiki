@@ -68,7 +68,7 @@ Add dependency for Kundera (as given below) under dependencies section. (Include
 
 ```
 
-## 3. Build From Source
+## 2. Build From Source
 
 Kundera is maven based project and it contains following modules:
 
