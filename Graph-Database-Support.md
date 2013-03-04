@@ -12,5 +12,55 @@ We'll be using famous IMDB example for our demonstration. Below is graphical rep
 
 ## Definiing Entities
 
+### Actor
+
+```
+import java.util.HashMap;
+import java.util.Map;
+
+import javax.persistence.CascadeType;
+import javax.persistence.Column;
+import javax.persistence.Entity;
+import javax.persistence.FetchType;
+import javax.persistence.Id;
+import javax.persistence.ManyToMany;
+import javax.persistence.MapKeyJoinColumn;
+import javax.persistence.Table;
+
+import com.impetus.kundera.index.Index;
+import com.impetus.kundera.index.IndexCollection;
+
+@Entity
+@Table
+@IndexCollection(columns = { @Index(name = "name", type = "KEYS") })
+public class Actor
+{
+    @Id
+    @Column(name = "ACTOR_ID")
+    private int id;
+
+    @Column(name = "ACTOR_NAME")
+    private String name;
+
+    @ManyToMany(cascade = CascadeType.ALL, fetch = FetchType.EAGER)
+    @MapKeyJoinColumn(name = "ACTS_IN")
+    private Map<Role, Movie> movies;
+    
+    //Costructors, getters/ setters other methods ommitted.
+}
+
+```
+
+
+### Movie
+
+```
+```
+
+
+### Role
+
+```
+```
 
 
