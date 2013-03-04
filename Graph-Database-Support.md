@@ -42,6 +42,11 @@ public class Actor
     @MapKeyJoinColumn(name = "ACTS_IN")
     private Map<Role, Movie> movies;
     
+    public void addMovie(Role role, Movie movie)
+    {
+        if (movies == null) movies = new HashMap<Role, Movie>();
+        movies.put(role, movie);
+    }
     //Costructors, getters/ setters other methods ommitted.
 }
 
@@ -78,6 +83,11 @@ public class Movie
     @ManyToMany(fetch = FetchType.LAZY, mappedBy = "movies")
     private Map<Role, Actor> actors;
 
+    public void addActor(Role role, Actor actor)
+    {
+        if (actors == null) actors = new HashMap<Role, Actor>();
+        actors.put(role, actor);
+    }
     //Constructors, getters/ setters, other methods ommitted
 }
 ```
