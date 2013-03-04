@@ -12,7 +12,7 @@ We'll be using famous IMDB example for our demonstration. Below is graphical rep
 
 ## Definiing Entities
 
-### Actor
+### Actor Node Entity
 
 ```
 import java.util.HashMap;
@@ -27,12 +27,8 @@ import javax.persistence.ManyToMany;
 import javax.persistence.MapKeyJoinColumn;
 import javax.persistence.Table;
 
-import com.impetus.kundera.index.Index;
-import com.impetus.kundera.index.IndexCollection;
-
 @Entity
 @Table
-@IndexCollection(columns = { @Index(name = "name", type = "KEYS") })
 public class Actor
 {
     @Id
@@ -52,15 +48,68 @@ public class Actor
 ```
 
 
-### Movie
+### Movie Node Entity
 
 ```
+import java.util.HashMap;
+import java.util.Map;
+
+import javax.persistence.Column;
+import javax.persistence.Entity;
+import javax.persistence.FetchType;
+import javax.persistence.Id;
+import javax.persistence.ManyToMany;
+import javax.persistence.Table;
+
+@Entity
+@Table
+public class Movie
+{
+    @Id
+    @Column(name = "MOVIE_ID")
+    private String id;
+
+    @Column(name = "TITLE")
+    private String title;
+
+    @Column(name = "YEAR")
+    private int year;
+
+    @ManyToMany(fetch = FetchType.LAZY, mappedBy = "movies")
+    private Map<Role, Actor> actors;
+
+    //Constructors, getters/ setters, other methods ommitted
+}
 ```
 
 
-### Role
+### Role Relationship Entity
 
 ```
-```
+import javax.persistence.Column;
+import javax.persistence.Entity;
+import javax.persistence.Id;
+import javax.persistence.OneToOne;
+import javax.persistence.Table;
 
+@Entity
+@Table
+public class Role
+{
+    @Id
+    @Column(name = "ROLE_NAME")
+    private String roleName;
+
+    @Column(name = "ROLE_TYPE")
+    private String roleType;
+
+    @OneToOne
+    private Actor actor;
+
+    @OneToOne
+    private Movie movie;
+
+    //Constructors, getters/ setters, other methods ommitted
+}
+```
 
