@@ -6,10 +6,9 @@ If you are new to Kundera, you can start with [what is Kundera](https://github.c
 
 ## Defining Nodes and Relationships as Entities
 
-We'll be using 
+We'll be using famous IMDB example for our demonstration. Below is graphical representation of data that we would be representing in the form of entities.
 
-![IMDB Example](https://docs.google.com/uc?id=1aSAKyDLP0508p0te_NOGKOjZBFQQC73GW-Pvv17Tcps)
-
+![IMDB Example](https://docs.google.com/uc?id=0Bw5c4oycbYfdYlFnejZhT3dGcVE)
 
 
 
