@@ -222,3 +222,9 @@ import javax.persistence.Persistence;
         em.getTransaction().commit();
  
 ```
+
+## Polyglot Persistence
+
+![Polyglot Persistence](https://docs.google.com/uc?id=0Bw5c4oycbYfddUQ3ME13SGQ5c28)
+
+https://docs.google.com/file/d/0Bw5c4oycbYfddUQ3ME13SGQ5c28/edit?usp=sharing
