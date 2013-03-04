@@ -225,7 +225,7 @@ import javax.persistence.Persistence;
 
 ## Polyglot Persistence
 
-Kundera's [Polyglot Persistence](https://github.com/impetus-opensource/Kundera/wiki/Polyglot-Persistence) features allows you to store and retrieve part of your business data into multiple data stores. Since, it's not practical for a node in graph to point to a record in key-value based datastore for example, Kundera creates, what it calls, "Proxy Nodes" for this purpose. This is depicted in diagram below.
+Kundera's [Polyglot Persistence](https://github.com/impetus-opensource/Kundera/wiki/Polyglot-Persistence) allows you to store and retrieve part of your business data into multiple data stores. Since, it's not practical for a node in graph to point to a record in key-value based datastore for example, Kundera creates, what it calls, "Proxy Nodes" for this purpose. This is depicted in diagram below.
 
 ![Polyglot Persistence](https://docs.google.com/uc?id=0Bw5c4oycbYfdVUFsY1ZTQndaRmM)
 
