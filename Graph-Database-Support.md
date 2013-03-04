@@ -131,6 +131,9 @@ You need to put an entry for persistence unit specific to your Neo4j configurati
 ```
 <persistence-unit name="imdb">
 		<provider>com.impetus.kundera.KunderaPersistence</provider>
+                <class>com.impetus.client.neo4j.imdb.Actor</class>
+		<class>com.impetus.client.neo4j.imdb.Movie</class>
+		<class>com.impetus.client.neo4j.imdb.Role</class>
 		<properties>						
 			<property name="kundera.datastore.file.path" value="target/imdb.db" />			
 			<property name="kundera.dialect" value="neo4j" />
