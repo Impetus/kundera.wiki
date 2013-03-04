@@ -1,0 +1,1 @@
+In a fast connecting and complex world, Graph databases like [Neo4j](http://www.neo4j.org/), [InfiniteGraph](http://www.objectivity.com/products/infinitegraph/) etc are getting popular because they provide lightning-fast access to complex data found in social networks, recommendation engines and networked systems among other similar systems.
