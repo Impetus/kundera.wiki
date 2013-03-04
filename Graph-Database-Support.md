@@ -113,3 +113,99 @@ public class Role
 }
 ```
 
+## Configuration
+
+You need to put an entry for persistence unit specific to your Neo4j configuration. Kundera currently supports Neo4j server in embedded mode only, hence you would require to put database file name. 
+
+
+```
+<persistence-unit name="imdb">
+		<provider>com.impetus.kundera.KunderaPersistence</provider>
+		<properties>						
+			<property name="kundera.datastore.file.path" value="target/imdb.db" />			
+			<property name="kundera.dialect" value="neo4j" />
+			<property name="kundera.client.lookup.class"
+				value="com.impetus.client.neo4j.Neo4JClientFactory" />
+			<property name="kundera.cache.provider.class"
+				value="com.impetus.kundera.cache.ehcache.EhCacheProvider" />
+			<property name="kundera.cache.config.resource" value="/ehcache-test.xml" />
+			<property name="kundera.client.property" value="kunderaNeo4JTest.xml"/>
+			<property name="kundera.transaction.resource.class" value="com.impetus.client.neo4j.Neo4JTransaction" />
+		</properties>
+	</persistence-unit>
+```
+
+## CRUD
+
+```
+//Imports
+import javax.persistence.EntityManager;
+import javax.persistence.EntityManagerFactory;
+import javax.persistence.Persistence;
+
+/** Prepare data*/
+        // Actors
+        actor1 = new Actor(1, "Tom Cruise");
+        actor2 = new Actor(2, "Emmanuelle Béart");
+
+        // Movies
+        Movie movie1 = new Movie("m1", "War of the Worlds", 2005);
+        Movie movie2 = new Movie("m2", "Mission Impossible", 1996);
+        Movie movie3 = new Movie("m3", "Hell", 2009);
+
+        // Roles
+        Role role1 = new Role("Ray Ferrier", "Lead Actor");
+        role1.setActor(actor1);
+        role1.setMovie(movie1);
+        Role role2 = new Role("Ethan Hunt", "Lead Actor");
+        role2.setActor(actor1);
+        role2.setMovie(movie2);
+        Role role3 = new Role("Claire Phelps", "Lead Actress");
+        role3.setActor(actor2);
+        role1.setMovie(movie2);
+        Role role4 = new Role("Sophie", "Supporting Actress");
+        role4.setActor(actor2);
+        role1.setMovie(movie3);
+
+        // Relationships
+        actor1.addMovie(role1, movie1);
+        actor1.addMovie(role2, movie2);
+        actor2.addMovie(role3, movie2);
+        actor2.addMovie(role4, movie3);
+
+        movie1.addActor(role1, actor1);
+        movie2.addActor(role2, actor1);
+        movie2.addActor(role3, actor2);
+        movie3.addActor(role4, actor2);
+        
+        //Create Entity Manager
+        EntityManagerFactory emf = Persistence.createEntityManagerFactory("imdb");
+        EntityManager em = emf.createEntityManager();
+
+        //Write Actor and movie nodes alongwith Roles
+        //Please note, it's mandatory to run all modifying operations within transaction in Neo4J
+        em.getTransaction().begin();
+        em.persist(actor1);
+        em.persist(actor2);
+        em.getTransaction().commit();
+
+        //Fetch actors
+        em.clear();   //Clearing Persistence cache (not required but ensures data is fetched from database afresh)
+        Actor actor1 = em.find(Actor.class, 1);
+        Actor actor2 = em.find(Actor.class, 2);
+
+        //Update Actors
+        actor1.setName("Arnold");
+        actor2.setName("Julia");
+        em.getTransaction().begin();
+        em.merge(actor1);
+        em.merge(actor2);
+        em.getTransaction().commit();
+
+        //Delete Actors (operation is cascaded to Movies too)
+        em.getTransaction().begin();
+        em.remove(actor1);
+        em.remove(actor2);
+        em.getTransaction().commit();
+ 
+```
