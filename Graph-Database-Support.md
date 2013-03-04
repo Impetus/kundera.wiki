@@ -227,7 +227,7 @@ import javax.persistence.Persistence;
 
 Kundera's [Polyglot Persistence](https://github.com/impetus-opensource/Kundera/wiki/Polyglot-Persistence) features allows you to store and retrieve part of your business data into multiple data stores. Since, it's not practical for a node in graph to point to a record in key-value based datastore for example, Kundera creates, what it calls, "Proxy Nodes" for this purpose. This is depicted in diagram below.
 
-![Polyglot Persistence](https://docs.google.com/uc?id=0Bw5c4oycbYfddUQ3ME13SGQ5c28)
+![Polyglot Persistence](https://docs.google.com/uc?id=0Bw5c4oycbYfdVUFsY1ZTQndaRmM)
 
 You can test this feature yourself by changing Movie entity definition to:
 
