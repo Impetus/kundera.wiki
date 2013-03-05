@@ -242,9 +242,9 @@ public class Movie
 
 ## Batch Insertion
 
-[Batch insertion](http://docs.neo4j.org/chunked/milestone/batchinsert.html) in Neo4j bypasses transaction and performs faster, and well suited for initial import of data.
+[Batch insertions](http://docs.neo4j.org/chunked/milestone/batchinsert.html) in Neo4j bypasses transaction, are not thread safe, and as a result, perform faster. They are hence, well suited for initial import of data.
 
-You can run persist operation in batch by either of the following way:
+You can run persist operations as batch insertion by either of the following way:
 
 1. Specify "kundera.batch.size" property in persistence.xml, and persist operation will run in batch.
 
