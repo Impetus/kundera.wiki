@@ -239,3 +239,22 @@ public class Movie
     //Same attributes here
 }
 ```
+
+## Batch Insertion
+
+[Batch insertion](http://docs.neo4j.org/chunked/milestone/batchinsert.html) in Neo4j bypasses transaction and performs faster, and well suited for initial import of data.
+
+You can run persist operation in batch by either of the following way:
+
+1. Specify "kundera.batch.size" property in persistence.xml, and persist operation will run in batch.
+
+```
+    <property name="kundera.batch.size" value="5" />
+```
+2. Or, give a value to this property in Map, while creating EntityManagerFactory.
+
+```
+    Map properties = new HashMap();
+    properties.put(PersistenceProperties.KUNDERA_BATCH_SIZE, "5");
+    EntityManagerFactory emf = Persistence.createEntityManagerFactory("imdb", properties);
+```
