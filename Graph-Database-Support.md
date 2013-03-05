@@ -249,12 +249,23 @@ You can run persist operation in batch by either of the following way:
 1. Specify "kundera.batch.size" property in persistence.xml, and persist operation will run in batch.
 
 ```
-    <property name="kundera.batch.size" value="5" />
+    <property name="kundera.batch.size" value="5000" />
 ```
 2. Or, give a value to this property in Map, while creating EntityManagerFactory.
 
 ```
     Map properties = new HashMap();
-    properties.put(PersistenceProperties.KUNDERA_BATCH_SIZE, "5");
+    properties.put(PersistenceProperties.KUNDERA_BATCH_SIZE, "5000");
     EntityManagerFactory emf = Persistence.createEntityManagerFactory("imdb", properties);
 ```
+
+## JPA Queries
+
+Kundera converts JPA queries into Lucene queries and runs them directly on Lucene indexes. An example is:
+
+```
+    Query query = em.createQuery("select a from Actor a where a.name=:name");
+    query.setParameter("name", "Tom Cruise");
+    List<Actor> actors = query.getResultList();
+```
+
