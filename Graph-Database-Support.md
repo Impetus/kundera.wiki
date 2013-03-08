@@ -269,3 +269,12 @@ Kundera converts JPA queries into Lucene queries and runs them directly on Lucen
     List<Actor> actors = query.getResultList();
 ```
 
+## Limitations
+
+Some limitations/ features yet to be added are:
+
+1. Polyglot persistence will work only when owning side entity is for Neo4j.
+2. Because of graph's very nature, only Many-To-Many relationships are supported for the sake of simplicity. Support for other relationships maybe added later. 
+3. Unidirectional relationships are not tested hence not supported as of now. 
+4. Only JPA and Lucene queries supported as of now. Cypher and Gremlin are proposed to be added later.
+5. Neo4j will run in embedded mode only. REST client support is proposed for later releases.
