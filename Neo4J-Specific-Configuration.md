@@ -88,3 +88,7 @@ Neo4J specific XML configuration file, if put into classpath, is used by Kundera
 </datastores>
 </clientProperties>
 ```
+
+[<<< Back to Datastore Specific Configuration](https://github.com/impetus-opensource/Kundera/wiki/Data-store-Specific-Configuration)
+
+[[Home]]
