@@ -1,3 +1,5 @@
+**Note:** From release 2.3 onwards, we've stopped uploading Jars with dependencies due to space constraints. You are advised either to download artifacts using maven or build from source. 
+
 **Latest stable release is: Kundera 2.3.**
 
 Kundera uses maven as build tool, so build process is not at all difficult. You can download Kundera packaged jar, use it in your maven project or build from source.
