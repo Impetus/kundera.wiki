@@ -7,8 +7,12 @@ Available for Cassandra/MongoDB/HBase from 2.1 on-wards.
 * In case want to know how to use Kundera, please [refer](https://github.com/impetus-opensource/Kundera/wiki/Getting-Started-in-5-minutes).
 
 * **Persistence.xml:**
-Modifiy persistence.xml to add a property:  **``<property name="kundera.batch.size" value="5000" />``**
->** _You can configure **value** as required batch size._**> 
+Modifiy persistence.xml to add a property:
+
+``
+<property name="kundera.batch.size" value="5000" />
+``
+* ** You can configure **value** as required batch size._ 
 
 * **Implicit flush:** 
 Based on configured value, Kundera will handle implicit flush upon reaching batch size value.
