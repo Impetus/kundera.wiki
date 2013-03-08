@@ -1,13 +1,6 @@
 ## Zookeeper host and port
 
-Add below entry into kundera-hbase.properties:
-
-```
-zookeeper_host = localhost
-zookeeper_port = 2181
-```
-
-OR into XML configuration file: (Recommended)
+Add below entry into XML configuration file:
 
 ```
 <property name="hbase.zookeeper.quorum" value="localhost"></property>
@@ -16,26 +9,7 @@ OR into XML configuration file: (Recommended)
 
 ## Column Family related configuration
 
-You can specify column-family specific configurations and they will be applied on corresponding column families. Just put below comma-separated entry into kundera-hbase.properties:
-
-```
-cf_defs=<Table Name>|<Compression algorithm>|<Time to live>|<Max Version>|<min Version>
-```
-
-Possible values for Compression algorithm are: GZ, LZO, SNAPPY and NONE.
-
-
-An example is:
-
-```
-cf_defs=PERSON|GZ|123456|5|2,DEPARTMENT|LZO|654321|3|1
-```
-
-
-An sample property file is available [here](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-hbase/src/test/resources/kundera-hbase.properties).
-
-
-Recommended way of specifying configuration is XML file. A sample file is given below:
+You can specify column-family specific configurations and they will be applied on corresponding column families. Just put below comma-separated entry into XML file. A sample file is given below:
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
