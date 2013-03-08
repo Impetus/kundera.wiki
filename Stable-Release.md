@@ -1,6 +1,6 @@
 **Note:** _From release 2.3 onwards, we've stopped uploading Jars with dependencies due to space constraints. You are advised either to download artifacts using maven or build from source._
 
-**Latest stable release is: Kundera 2.3.**
+**Latest stable release is: Kundera 2.4.**
 
 Kundera uses maven as build tool, so build process is not at all difficult. You can download Kundera packaged jar, use it in your maven project or build from source.
 ## 1. Using Kundera with any maven project
@@ -35,37 +35,42 @@ Add dependency for Kundera (as given below) under dependencies section. (Include
  <dependency>
    <groupId>com.impetus.core</groupId>
    <artifactId>kundera-core</artifactId>
-   <version>2.3</version>
+   <version>2.4</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-cassandra</artifactId>
-   <version>2.3</version>
+   <version>2.4</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-hbase</artifactId>
-   <version>2.3</version>
+   <version>2.4</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-mongo</artifactId>
-   <version>2.3</version>
+   <version>2.4</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-rdbms</artifactId>
-   <version>2.3</version>
+   <version>2.4</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.rest</groupId>
    <artifactId>kundera-rest</artifactId>
-   <version>2.3</version>
+   <version>2.4</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-redis</artifactId>
-   <version>2.3</version>
+   <version>2.4</version>
+ </dependency>
+ <dependency>
+   <groupId>com.impetus.client</groupId>
+   <artifactId>kundera-neo4j</artifactId>
+   <version>2.4</version>
  </dependency>
 
 ```
@@ -81,6 +86,7 @@ Kundera is maven based project and it contains following modules:
 * Kundera-rest
 * Kundera-tests
 * Kundera-redis
+* Kundera-neo4j
 
 ### Setup Git
 
@@ -110,6 +116,7 @@ To build a specific module, you need to execute mvn clean install -P{moduleName}
 * mongo
 * rdbms
 * redis
+* neo4j
 
 For example to build hbase, you need to execute:
 
