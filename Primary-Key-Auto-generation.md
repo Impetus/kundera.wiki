@@ -1,34 +1,19 @@
-Kundera allows you to store object with generated primary key value, in NoSQL. (Currently supported for MOngoDB,HBase,Cassndra and Redis).
+Kundera allows you to store objects with generated primary key value in NoSQL. (Currently supported for MongoDB, HBase, Cassandra and Redis).
+
 To enable this feature, Entities must have @GeneratedValue annotation along with @Id annotation.
 
-Kundera supports following type of generation strategy:
+Kundera supports following types of generation strategies:
 
 1. AUTO
 2. SEQUENCE
 3. TABLE
 
 ## AUTO generation strategy
-Only supported by MongoDB, to generate primary key using auto generation strategy your id attribute must be String type .  
-### How to use AUTO generation strategy to generate primary key
 
+Only supported for MongoDB. To generate primary key using auto-generation strategy, id attribute in entity must be of String type.
+  
+In order to use Auto-generation strategy, set strategy to GenerationType.AUTO. (This is default in case you don't specify any strategy).
 
-```
-@Entity
-@Table(name = "USER", schema = "keyspace-Name@pu-name")
-public class User
-{
-    @Id
-    @GeneratedValue
-    private String id;
-
-    @Column
-    private String name;
-
-    // getter and setter
-}
-```
-
-OR
 
 ```
 @Entity
@@ -47,8 +32,10 @@ public class User
 ```
 
 ## SEQUENCE generation strategy
-Only supported by Redis client, to generate primary key using Sequence generation strategy your id attribute must be Integral type .  
-### How to use AUTO generation strategy to generate primary key
+
+Only supported for Redis client. To generate primary key using Sequence generation strategy, Id attribute in entity must be one of java's numberic types.
+  
+In order to use Sequence-generation strategy, set strategy to GenerationType.SEQUENCE. Rest attributes are self-explanatory and have their meanings derived from JPA.
 
 
 ```
@@ -86,9 +73,11 @@ public class User
 }
 
 ```
+
 ## TABLE generation strategy
-Only supported by HBase and Cassandra clients, to generate primary key using Table generation strategy your id attribute must be Integral type .
-### How to use AUTO generation strategy to generate primary key
+Only supported for HBase and Cassandra clients. To generate primary key using Table generation strategy,  Id attribute in entity must be one of java's numberic types.
+
+In order to use Table-generation strategy, set strategy to GenerationType.TABLE. Rest attributes are self-explanatory and have their meanings derived from JPA.
 
 
 ```
@@ -126,5 +115,8 @@ public class User
 }
 ```
 
-### Identity generation strategy
- Currently not supported by any client in Kundera.
+## Identity generation strategy
+  This is currently not supported by Kundera.
+
+
+[[Home]]
