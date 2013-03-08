@@ -16,7 +16,7 @@
 **A:** [Kundera performance numbers](https://github.com/impetus-opensource/Kundera/wiki/Performance) are pretty close to what Pelops, Hector and other similar libraries provide. We tested Kundera with a million records and it worked well. You can test Kundera yourself (and we would love if you share your performance numbers with us).
 
 
-**Q:** What do you mean by "Cross-datastore persistence"?
+**Q:** What do you mean by "Cross-datastore persistence" or "Polyglot Persistence"?
 
 **A:** Cross-datastore persistence is a unique and powerful feature added to Kundera. It enables you to perform CRUD operations on related entities to be persisted into different datastores, with a single method call.
 Take for instance a case of Photographer who has many albums which in turn have many photos.
