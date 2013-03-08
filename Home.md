@@ -29,6 +29,7 @@ Features
 * [[Transaction Management]]
 * [[REST Based Access]]
 * [[Geospatial Persistence and Queries]]
+* [[Graph Database Support]]
 * [Composite Keys](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera)
 
 Configuration
