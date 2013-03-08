@@ -1,12 +1,6 @@
 ## Replication Factor
 
-In order to set [replication factor](http://www.datastax.com/docs/1.0/cluster_architecture/replication), just add below line into kundera-cassandra.properties:
-
-```
-replication_factor=n
-```
-
-OR in kundera-cassandra.xml (recommended)
+In order to set [replication factor](http://www.datastax.com/docs/1.0/cluster_architecture/replication), just add below line into kundera-cassandra.xml:
 
 ```
 <property name="replcation.factor" value="n" />
@@ -17,15 +11,7 @@ where 'n' is an integer number, e.g. 3
 
 ## Placement Strategy
 
-For setting [placement strategy](http://answers.oreilly.com/topic/2408-replica-placement-strategies-when-using-cassandra/), add below line into kundera-cassandra.properties:
-
-```
-placement_strategy=org.apache.cassandra.locator.SimpleStrategy
-OR
-placement_strategy=org.apache.cassandra.locator.NetworkTopologyStrategy
-```
-
-OR in kundera-cassandra.xml (recommended)
+For setting [placement strategy](http://answers.oreilly.com/topic/2408-replica-placement-strategies-when-using-cassandra/), add below line into kundera-cassandra.xml:
 
 ```
 <property name="strategy.class" value="SimpleStrategy" />
@@ -35,22 +21,7 @@ OR
 
 ## Counter Column Family
 
-[Counter column families](http://wiki.apache.org/cassandra/Counters), available starting with Cassandra 0.8.0, are supported in Kundera. They are specified in kundera-cassandra.properties file as comma separated list:
-
-```
-cf_defs=<Counter column family Name>|<Default Validation Class>|<Comparator Type>
-```
-
-An example entry is:
-
-```
-cf_defs=MyCounterColumnFamily1|CounterColumnType|UTF8Type,MyCounterColumnFamily2|CounterColumnType|UTF8Type
-```
-
-A sample property file is available [here](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/resources/kundera-cassandra.properties).
-
-
-Recommended way to provide settings in Counter column family is XML file:
+[Counter column families](http://wiki.apache.org/cassandra/Counters), available starting with Cassandra 0.8.0, are supported in Kundera. They are specified in Cassandra Client configuration file like this:
 
 ```
 <table>
@@ -88,13 +59,7 @@ As a default behavior, Kundera uses Cassandra's secondary indexing mechanism for
 
 To overcome this limitation, users have an option to use Lucene Indexing, which can be switched on by specifying "index.home.dir" property in persistence.xml. It enables users to run queries in column families as well as super column families.
 
-For those who don't want to use Lucene indexing because of performance or other reasons, inverted indexing is an alternative. You can turn it on via specifying below property in kundera-cassandra.properties:
-
-```
-inverted.indexing.enabled=true
-```
-
-OR in XML file (recommended) as:
+For those who don't want to use Lucene indexing because of performance or other reasons, inverted indexing is an alternative. You can turn it on via specifying below property in XML file as:
 
 ```
 <property name="inverted.indexing.enabled" value="true" />
