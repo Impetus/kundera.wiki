@@ -269,6 +269,45 @@ Kundera converts JPA queries into Lucene queries and runs them directly on Lucen
     List<Actor> actors = query.getResultList();
 ```
 
+## Native Queries
+
+Native queries in JPA allow you to run query language supported by underlying database directly. 
+For Neo4J, Kundera supports only Lucene queries as of now. 
+
+### Running Lucene Queries
+
+You can run Lucene queries directly onto lucene indexes (both manual and auto). Here is how this works:
+
+```
+    emf = Persistence.createEntityManagerFactory("neo4j_persistence_unit");
+    em = emf.createEntityManager();
+    Query query = em.createNativeQuery("ACTOR_NAME:\"Tom Cruise\"", Actor.class);
+    List<Actor> actors = query.getResultList();
+```
+
+
+### Running Cypher Queries
+
+While you can't directly run Cypher queries using createNativeQuery() as of now, there is a way you can run cypher queries by getting a handle of GraphDatabaseService.
+
+```
+    emf = Persistence.createEntityManagerFactory("neo4j_persistence_unit");
+    em = emf.createEntityManager();
+    Map<String, Client> clients = (Map<String, Client>) em.getDelegate();
+    client = (Neo4JClient) clients.get("neo4j_persistence_unit");
+    GraphDatabaseService graphDb = client.getConnection();
+    ExecutionEngine engine = new ExecutionEngine(graphDb);
+    ExecutionResult result = engine.execute( "start n=node(\"1\") return n, n.name" );
+    em.close();
+    emf.close();
+```
+
+
+### Running Gremlin Queries
+
+Gremlin queries are proposed to be added in Kundera in later releases.
+
+
 ## Limitations
 
 Some limitations/ features yet to be added are:
