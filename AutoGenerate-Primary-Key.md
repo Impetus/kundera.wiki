@@ -125,6 +125,6 @@ public class User
     // getter and setter
 }
 ```
-## Note
+
 ### Identity generation strategy
  Currently not supported by any client in Kundera.
