@@ -26,6 +26,7 @@ Features
      * [[Native Queries]]
 * [[Batch insert update]]
 * [[Schema Generation]]
+* [[Primary Key Auto generation]]
 * [[Transaction Management]]
 * [[REST Based Access]]
 * [[Geospatial Persistence and Queries]]
