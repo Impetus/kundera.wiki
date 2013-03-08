@@ -1,10 +1,11 @@
 Kundera currently supports following datastores:
 
-* Cassandra
-* HBase
-* MongoDB
+* [Cassandra] (http://cassandra.apache.org/)
+* [HBase] (http://hbase.apache.org/)
+* [MongoDB] (http://www.mongodb.org/)
 * Relational databases 
-* Redis
+* [Redis] (http://redis.io/)
+* [Neo4j] (http://www.neo4j.org/)
 
 
 ***
