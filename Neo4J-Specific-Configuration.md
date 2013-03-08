@@ -1,4 +1,5 @@
 Neo4J specific XML configuration file, if put into classpath, is used by Kundera during its interaction with Neo4j database. These properties are same as those specified in neo4j.properties. A sample XML configuration file is given below:
+(Snippet from https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-neo4j/src/test/resources/kunderaNeo4JTest.xml)
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
