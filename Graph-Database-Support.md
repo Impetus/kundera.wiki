@@ -281,7 +281,7 @@ You can run Lucene queries directly onto lucene indexes (both manual and auto). 
 ```
     emf = Persistence.createEntityManagerFactory("neo4j_persistence_unit");
     em = emf.createEntityManager();
-    Query query = em.createNativeQuery("ACTOR_NAME:\"Tom Cruise\"", Actor.class);
+    Query query = em.createNativeQuery("ACTOR_NAME:Tom", Actor.class);
     List<Actor> actors = query.getResultList();
 ```
 
@@ -297,7 +297,7 @@ While you can't directly run Cypher queries using createNativeQuery() as of now,
     client = (Neo4JClient) clients.get("neo4j_persistence_unit");
     GraphDatabaseService graphDb = client.getConnection();
     ExecutionEngine engine = new ExecutionEngine(graphDb);
-    ExecutionResult result = engine.execute( "start n=node(\"1\") return n, n.name" );
+    ExecutionResult result = engine.execute("My Cypher Query String");
     em.close();
     emf.close();
 ```
