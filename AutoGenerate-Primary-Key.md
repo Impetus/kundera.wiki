@@ -84,10 +84,12 @@ public class User
 
     // getter and setter
 }
+
 ```
 ## TABLE generation strategy
 Only supported by HBase and Cassandra clients, to generate primary key using Table generation strategy your id attribute must be Integral type .
 ### How to use AUTO generation strategy to generate primary key
+
 
 ```
 @Entity
@@ -104,7 +106,7 @@ public class User
 
     // getter and setter
 }
-``` 
+```
 
 OR
 
