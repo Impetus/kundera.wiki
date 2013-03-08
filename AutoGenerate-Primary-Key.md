@@ -1,5 +1,6 @@
 Kundera allows you to store object with generated primary key value, in NoSQL. (Currently supported for MOngoDB,HBase,Cassndra and Redis).
 To enable this feature, Entities must have @GeneratedValue annotation along with @Id annotation.
+
 Kundera supports following type of generation strategy:
 
 1. AUTO
@@ -9,6 +10,7 @@ Kundera supports following type of generation strategy:
 ## AUTO generation strategy
 Only supported by MongoDB, to generate primary key using auto generation strategy your id attribute must be String type .  
 ### How to use AUTO generation strategy to generate primary key
+
 
 ```
 @Entity
@@ -24,7 +26,7 @@ public class User
 
     // getter and setter
 }
-``` 
+```
 
 OR
 
