@@ -4,23 +4,9 @@ Kundera allows you to specify data-store specific hooks into a configuration fil
 <property name="kundera.client.property" value="property-file" />
 ```
 
-Here property-file is the name of configuration file that must be in classpath of your application:
+Here property-file is the name of XML configuration file that must be in classpath of your application:
 
-Configuration files are allowed in two forms:
-
-1. property-file-name.properties _(deprecated, user xml file instead)_
-1. property-file-name.xml
-
-## Property File _(deprecated, user XML file instead)_
-
-You can specify properties in the form of key value pairs:
-
-```
-property1=value1
-property2=value2
-```
-
-## XML File _(Recommended)_
+## XML Property File
 
 Kundera allows to specify datastore specific configuration in an XML file in below format:
 
