@@ -50,6 +50,7 @@ public class User
 Only supported by Redis client, to generate primary key using Sequence generation strategy your id attribute must be Integral type .  
 ### How to use AUTO generation strategy to generate primary key
 
+
 ```
 @Entity
 @Table(name = "USER", schema = "keyspace-Name@pu-name")
@@ -65,7 +66,7 @@ public class User
 
     // getter and setter
 }
-``` 
+```
 
 OR
 
