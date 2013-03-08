@@ -12,7 +12,7 @@ Modifiy persistence.xml to add a property:
 ``
 <property name="kundera.batch.size" value="5000" />
 ``
-* ** You can configure **value** as required batch size._ 
+* You can configure **value** as required batch size._ 
 
 * **Implicit flush:** 
 Based on configured value, Kundera will handle implicit flush upon reaching batch size value.
