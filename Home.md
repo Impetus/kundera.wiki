@@ -43,7 +43,7 @@ Configuration
 
 [[Sample Codes and Examples]]
 
-[[Performance (Kundera 2.4)]]
+[Performance] (https://github.com/impetus-opensource/Kundera/wiki/Performance-%28Kundera-2.4%29)
 
 [[Troubleshooting]]
 
