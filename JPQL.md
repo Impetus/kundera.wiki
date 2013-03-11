@@ -73,6 +73,15 @@ Below table lists different JPA query language constructs and whether they are s
 <td align="center">&#10004;</td>
 </tr>
 
+
+<tr>
+<td align="center">IN</td>
+<td align="center">X</td>
+<td align="center">X</td>
+<td align="center">X</td>
+<td align="center">X</td>
+</tr>
+
 <tr>
 <td align="center">=</td>
 <td align="center">&#10004;</td>
