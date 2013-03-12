@@ -2,7 +2,8 @@
 
 **Latest stable release is: Kundera 2.4.**
 
-Kundera uses maven as build tool, so build process is not at all difficult. You can download Kundera packaged jar, use it in your maven project or build from source.
+Kundera uses maven as build tool, so build process is not at all difficult. You can either use Kundera in your maven project or build it from source.
+
 ## 1. Using Kundera with any maven project
 
 ### Repository Section
