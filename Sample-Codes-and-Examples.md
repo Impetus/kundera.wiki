@@ -7,7 +7,7 @@ Visit: https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-tests
 3. Spring Example ([Kundera+Spring](https://github.com/impetus-opensource/Kundera/wiki/Using-Kundera-with-Spring))
 4. Twitter like application using Kundera ([Twitter](https://github.com/impetus-opensource/Kundera/wiki/Twitter-Example))
 5. Cross-datastore persistence using Kundera ([Polyglot Persistence](https://github.com/impetus-opensource/Kundera/wiki/Polyglot-Persistence))
-6. Transitive Persistence using Kundera ([Pickr]https://github.com/impetus-opensource/Kundera/wiki/Pickr))
+6. Transitive Persistence using Kundera ([Pickr](https://github.com/impetus-opensource/Kundera/wiki/Pickr))
 7. Web-based application that uses JTA transactions on all operations using Kundera ([Twitample](https://github.com/xamry/twitample))
 
 
