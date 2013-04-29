@@ -9,7 +9,7 @@ Visit: https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-tests
 5. Cross-datastore persistence using Kundera ([Polyglot Persistence](https://github.com/impetus-opensource/Kundera/wiki/Polyglot-Persistence))
 6. Transitive Persistence using Kundera ([Pickr](https://github.com/impetus-opensource/Kundera/wiki/Pickr))
 7. Web-based application that uses JTA transactions on all operations using Kundera ([Twitample](https://github.com/xamry/twitample))
-
+8. Data persistence in Redis using Kundera ([Kundera-Redis] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-over-Redis))
 
 
 ### Amresh's Blogs
