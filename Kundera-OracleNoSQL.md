@@ -191,10 +191,14 @@ Exploiting Inverted indexing (or even Lucene Indexing if set using "index.home.d
 Here is a compilation of what is not supported currently, but we would like to see them in our kitty for Kundera-OracleNoSQL:
 
 1. Element Collections
-2. Composite Keys
+2. [Composite Keys](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera)
+3. [[Primary Key Auto generation]]
+4. [[Schema Generation]]
+5. Native Queries
+6. [[Geospatial Persistence and Queries]]
 
-Although OracleNoSQL doesn't provide transaction management, Kundera supports JPA/ JTA transactions using its default implementation.
-
+ - Although OracleNoSQL doesn't provide transaction management, Kundera supports [JPA/ JTA transactions](https://github.com/impetus-opensource/Kundera/wiki/Transaction-Management) using its default implementation.
+ - Batch operations are supported for OracleNoSQL in Kundera. For details, see: [[Batch insert update]]
 
 [[Home]]
 
