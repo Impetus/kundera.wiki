@@ -270,6 +270,7 @@ Here is a compilation of what is not supported currently, but we would like to s
  - Although OracleNoSQL doesn't provide transaction management, Kundera supports [JPA/ JTA transactions](https://github.com/impetus-opensource/Kundera/wiki/Transaction-Management) using its default implementation.
  - Batch operations are supported for OracleNoSQL in Kundera. For details, see: [[Batch insert update]].
  - Please use the Oracle NoSQL jars from the Oracle NoSQL distribution at http://download.oracle.com/otn-pub/otn_software/nosql-database/kv-ce-2.0.26.zip. For the convenience of those who want to build Kundera from source we have additionally placed the jars at http://kundera.googlecode.com/svn/maven2/maven-missing-resources/.
+ - [[Polyglot Persistence]] of OracleNoSQL, as you may have guessed, works seamlessly with other [databases supported by Kundera](https://github.com/impetus-opensource/Kundera/wiki/Datastores-Supported).
 
 [[Home]]
 
