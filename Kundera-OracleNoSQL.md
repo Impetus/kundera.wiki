@@ -150,7 +150,7 @@ An illustration of inverted index built by Kundera is given below:
 /PERSON_idx/office.location/San Jose/ - /1   ---> 1
 ```
 
-Queries:
+## JPA Queries:
 
 Exploiting Inverted indexing (or even Lucene Indexing if set using "index.home.dir" property in persistence.xml), Kundera supports JPA queries. Here are some examples:
 
@@ -186,7 +186,14 @@ Exploiting Inverted indexing (or even Lucene Indexing if set using "index.home.d
 
 ```
 
+## Our Wishlist
 
+Here is a compilation of what is not supported currently, but we would like to see them in our kitty for Kundera-OracleNoSQL:
+
+1. Element Collections
+2. Composite Keys
+
+Although OracleNoSQL doesn't provide transaction management, Kundera supports JPA/ JTA transactions using its default implementation.
 
 
 [[Home]]
