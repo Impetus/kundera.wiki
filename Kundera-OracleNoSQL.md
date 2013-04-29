@@ -125,9 +125,27 @@ Here is how data will look like when person entity is persisted.
 ```
 /PERSON/1/ - /PERSON_NAME        ---> John Smith
 /PERSON/1/ - /AGE                ---> 32
-/PERSON/1/ - /office/officeId    ---> 1
+/PERSON/1/ - /office/officeId    ---> L1
 /PERSON/1/ - /office/companyName ---> Impetus
 /PERSON/1/ - /office/location    ---> San Jose
 ```
 
-More content coming soon...
+## Inverted Indexing
+
+When we set below property in persistence.xml, an inverted index is built while persisting data, in order to facilitate searching of columns/ embedded columns using JPA queries:
+
+```
+<property name="kundera.indexer.class"
+			value="com.impetus.client.oraclenosql.index.OracleNoSQLInvertedIndexer" />
+```
+
+An illustration of inverted index built by Kundera is given below:
+
+
+```
+/PERSON_idx/PERSON_NAME/John Smith/ - /1     ---> 1
+/PERSON_idx/AGE/32/ - /1                     ---> 1
+/PERSON_idx/office.officeId/L1/ - /1         ---> 1
+/PERSON_idx/office.companyName/Impetus/ - /1 ---> 1
+/PERSON_idx/office.location/San Jose/ - /1   ---> 1
+```
