@@ -3,20 +3,20 @@
 ### Github Bug Fixes:
 1. https://github.com/impetus-opensource/Kundera/issues/240
 1. https://github.com/impetus-opensource/Kundera/issues/232
-1. https://github.com/impetus-opensource/Kundera/issues/231*
-1. https://github.com/impetus-opensource/Kundera/issues/230**
+1. https://github.com/impetus-opensource/Kundera/issues/231
+1. https://github.com/impetus-opensource/Kundera/issues/230
 1. https://github.com/impetus-opensource/Kundera/issues/226
-1. https://github.com/impetus-opensource/Kundera/issues/224**
 1. https://github.com/impetus-opensource/Kundera/issues/221
-1. https://github.com/impetus-opensource/Kundera/issues/218**
-1. https://github.com/impetus-opensource/Kundera/issues/215**
-1. https://github.com/impetus-opensource/Kundera/issues/209**
+1. https://github.com/impetus-opensource/Kundera/issues/218
+1. https://github.com/impetus-opensource/Kundera/issues/214
+1. https://github.com/impetus-opensource/Kundera/issues/209
 1. https://github.com/impetus-opensource/Kundera/issues/207
 1. https://github.com/impetus-opensource/Kundera/issues/196
 1. https://github.com/impetus-opensource/Kundera/issues/193
-1. https://github.com/impetus-opensource/Kundera/issues/190**
-1. https://github.com/impetus-opensource/Kundera/issues/188**
-1. https://github.com/impetus-opensource/Kundera/issues/182**
+1. https://github.com/impetus-opensource/Kundera/issues/190
+1. https://github.com/impetus-opensource/Kundera/issues/188
+1. https://github.com/impetus-opensource/Kundera/issues/182
+1. https://github.com/impetus-opensource/Kundera/issues/181
 
 
 ## Release 2.4
