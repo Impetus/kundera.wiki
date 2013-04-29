@@ -1,4 +1,4 @@
-[OracleNoSQL](http://www.oracle.com/technetwork/products/nosqldb/overview/index.html) is a distributed key-value database. Kundera supports OracleNoSQL (alongwith Redis, which is also a key-value database).
+[OracleNoSQL](http://www.oracle.com/technetwork/products/nosqldb/overview/index.html) is a distributed key-value database. Kundera supports OracleNoSQL (alongwith [Redis](https://github.com/impetus-opensource/Kundera/wiki/Kundera-over-Redis), which is also a key-value database).
 
 ## Entity to Key-Value store mapping 
 
@@ -38,6 +38,8 @@ All you have to do is to define persistence unit in persistence.xml file as show
 		</properties>
 	</persistence-unit>
 ```
+You may [visit here](https://github.com/impetus-opensource/Kundera/wiki/Common-Configuration) for detailed description of each property.
+
 
 ## CRUD
 
@@ -133,14 +135,14 @@ Here is how data will look like when person entity is persisted.
 
 ## Inverted Indexing
 
-When we set below property in persistence.xml, an inverted index is built while persisting data, in order to facilitate searching of columns/ embedded columns using JPA queries:
+When we set below property in persistence.xml, an inverted index is built while persisting data. This is done to facilitate searching of columns/ embedded columns using JPA queries (explained in next section):
 
 ```
 <property name="kundera.indexer.class"
 			value="com.impetus.client.oraclenosql.index.OracleNoSQLInvertedIndexer" />
 ```
 
-An illustration of inverted index built by Kundera is given below:
+An illustration of inverted index built by Kundera is given below (Data is similar to Person object from the previous section):
 
 
 ```
@@ -153,7 +155,7 @@ An illustration of inverted index built by Kundera is given below:
 
 ## JPA Queries:
 
-Exploiting Inverted indexing (or even Lucene Indexing if set using "index.home.dir" property in persistence.xml), Kundera supports JPA queries. Here are some examples:
+Exploiting inverted indexing (or even Lucene Indexing if set using "index.home.dir" property in persistence.xml), Kundera supports JPA queries. Here are some examples:
 
 
 ```
@@ -189,7 +191,7 @@ Exploiting Inverted indexing (or even Lucene Indexing if set using "index.home.d
 
 ## Reading/ writing LOBs
 
-OracleNoSQL supports reading/ writing of Large Objects [LOBs](http://docs.oracle.com/cd/NOSQL/html/GettingStartedGuide/lob.html) such as audio and video files. Using Kundera, you can read/ write LOBs using attribute of type java.io.File in entity classes.
+OracleNoSQL supports reading/ writing of Large Objects [LOBs](http://docs.oracle.com/cd/NOSQL/html/GettingStartedGuide/lob.html) such as audio and video files. Using Kundera, you can read/ write LOBs using attribute of type [java.io.File](http://docs.oracle.com/javase/6/docs/api/java/io/File.html) in entity classes.
 
 Here is an example:
 
@@ -242,7 +244,7 @@ LOBExample.java (Snippet)
         em.remove(userProfile);
 ```
 
-**Note:** Before performing LOB operations, you can configure below parameters that are applied on all operations until em.close(); is called. (In absence, default OracleNoSQL values are used).
+**Note:** Before performing LOB operations, you can configure below parameters that are applied on all operations until em.close() is called. (In absence, default OracleNoSQL settings are applied).
 
 ```
         em.setProperty("write.timeout", 10);
@@ -253,7 +255,7 @@ LOBExample.java (Snippet)
 
 ## Our Wishlist
 
-Here is a compilation of what is not supported currently, but we would like to see them in our kitty for Kundera-OracleNoSQL:
+Here is a compilation of what is not supported currently, but we would like to see them in our kitty for Kundera-OracleNoSQL soon:
 
 1. Element Collections
 2. [Composite Keys](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera)
@@ -262,8 +264,11 @@ Here is a compilation of what is not supported currently, but we would like to s
 5. Native Queries
 6. [[Geospatial Persistence and Queries]]
 
+**Also Note:**
+
  - Although OracleNoSQL doesn't provide transaction management, Kundera supports [JPA/ JTA transactions](https://github.com/impetus-opensource/Kundera/wiki/Transaction-Management) using its default implementation.
  - Batch operations are supported for OracleNoSQL in Kundera. For details, see: [[Batch insert update]]
+
 
 [[Home]]
 
