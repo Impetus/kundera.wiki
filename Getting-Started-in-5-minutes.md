@@ -52,7 +52,7 @@ mvn eclipse:clean eclipse:eclipse
 		<dependency>
 			<groupId>com.impetus.client</groupId>
 			<artifactId>kundera-cassandra</artifactId>
-			<version>2.4</version>
+			<version>2.5</version>
 		</dependency>
 	</dependencies>
 	<build>
