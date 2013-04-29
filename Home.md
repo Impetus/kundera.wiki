@@ -16,8 +16,6 @@ Introduction
 
 [[Getting Started in 5 minutes]]
 
-[Kundera-Redis](https://github.com/impetus-opensource/Kundera/wiki/Kundera-over-Redis-Connecting-...)
-
 Features
 * [[Object Mapper]]
 * [[Polyglot Persistence]]
