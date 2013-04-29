@@ -1,5 +1,6 @@
 [OracleNoSQL](http://www.oracle.com/technetwork/products/nosqldb/overview/index.html) is a distributed key-value database. Kundera supports OracleNoSQL (alongwith [Redis](https://github.com/impetus-opensource/Kundera/wiki/Kundera-over-Redis), which is also a key-value database).
 
+
 ## Entity to Key-Value store mapping 
 
 Kundera, being a JPA [object-mapper](https://github.com/impetus-opensource/Kundera/wiki/Object-mapper), maps entity class instances with data storage structure provided in underlying database. 
@@ -267,7 +268,7 @@ Here is a compilation of what is not supported currently, but we would like to s
 **Also Note:**
 
  - Although OracleNoSQL doesn't provide transaction management, Kundera supports [JPA/ JTA transactions](https://github.com/impetus-opensource/Kundera/wiki/Transaction-Management) using its default implementation.
- - Batch operations are supported for OracleNoSQL in Kundera. For details, see: [[Batch insert update]]
+ - Batch operations are supported for OracleNoSQL in Kundera. For details, see: [[Batch insert update]].
 
 
 [[Home]]
