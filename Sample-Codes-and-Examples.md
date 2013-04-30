@@ -28,6 +28,7 @@ Visit: https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-tests
 
 ### Users' Blogs
 [MongoDB / Cassandra JPA Service using Kundera](http://prabhubuzz.wordpress.com/2012/05/25/mongodb-cassandra-jpa-service-using-kundera/) - Raghav Prabhu
+
 [A JPA Facade for Neo4j](https://blogs.oracle.com/theaquarium/entry/a_jpa_facade_for_neo4j) - Reza Rahman
 
 [[Home]]
