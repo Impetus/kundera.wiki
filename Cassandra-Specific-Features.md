@@ -146,6 +146,15 @@ Here is a sample XML configuration file:
     </datastores>
 </clientProperties>
 ```
+## Switch from thrift to CQL Setup
+
+If you switch from thrift to CQL then all CRUD operation will be executed through execute cql query, switch to CQL will resolve the problem on interoperability i.e. creating schema using cql and doing crud using kundera, if you want to switch from thrift to CQL, then you have to specify it on EntityManagerFactory creation level, Here is how to do it:
+
+```
+Map propertyMap = new HashMap();
+propertyMap.put(CassandraConstants.CQL_VERSION, CassandraConstants.CQL_VERSION_3_0);
+EntityManagerFactoryImpl emf = Persistence.createEntityManagerFactory("cassandra_pu",propertyMap);
+```
 
 
 [<<< Back to Datastore Specific Configuration](https://github.com/impetus-opensource/Kundera/wiki/Data-store-Specific-Configuration)
