@@ -68,6 +68,9 @@ _Kundera uses thrift connection pool which gives slight benefit over raw thrift 
 
   <center>_(Image 5: Redis Performance Comparison)_</center>
 
+## Observations
+
+Kundera puts a slight overhead over native libraries it uses. A quick glance as charts shown above would reveal that Kundera adds more latency to operations, and results in lower throughput as compared to its native library counterpart. These overheads are small and a good tradeoff if we look at kind of key services it provides, namely: Ease of use, persistence cache management, transaction handling, secondary indexes, polyglot persistence among others.
 
 
 [[Home]]
