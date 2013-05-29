@@ -20,7 +20,7 @@ Below sections summarize performance run results for different databases:
 
 **No of threads:** 30
 
-_Kundera uses thrift connection pool which gives slight benefit over raw thrift APIs with multiple threads (see Image 1)._
+_Kundera uses connection pool which gives slight benefit over raw thrift APIs with multiple threads (see Image 1)._
 
 ![Cassandra Performance Comparison](https://docs.google.com/uc?id=0Bw5c4oycbYfdZTlVTWlqYTF6M00)
 
