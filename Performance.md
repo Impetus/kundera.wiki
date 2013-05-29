@@ -20,10 +20,11 @@ Below sections summarize performance run results for different databases:
 
 **No of threads:** 30
 
-_Kundera uses thrift connection pool which gives slight benefit over raw thrift APIs with multiple threads(see image 1)._
+_Kundera uses thrift connection pool which gives slight benefit over raw thrift APIs with multiple threads (see Image 1)._
 
 ![Cassandra Performance Comparison](https://docs.google.com/uc?id=0Bw5c4oycbYfdZTlVTWlqYTF6M00)
 
+  <center>_(Image 1: Cassandra Performance Comparison)_</center>
 
 ### HBase
 
@@ -33,6 +34,7 @@ _Kundera uses thrift connection pool which gives slight benefit over raw thrift 
 
 ![HBase Performance Comparison](https://docs.google.com/uc?id=0Bw5c4oycbYfdNHRlX3RBdnZITUU)
 
+  <center>_(Image 2: HBase Performance Comparison)_</center>
 
 ### MongoDB
 
@@ -43,6 +45,8 @@ _Kundera uses thrift connection pool which gives slight benefit over raw thrift 
 ![MongoDB Performance Comparison](https://docs.google.com/uc?id=0Bw5c4oycbYfdaWFRTHpvWUtDVEE)
 
 
+  <center>_(Image 3: MongoDB Performance Comparison)_</center>
+
 ### Neo4j
 
 **Workload:** 1 million
@@ -52,6 +56,8 @@ _Kundera uses thrift connection pool which gives slight benefit over raw thrift 
 ![Neo4j Performance Comparison](https://docs.google.com/uc?id=0Bw5c4oycbYfdNXlWRDR6cGt5dlE)
 
 
+  <center>_(Image 4: Neo4j Performance Comparison)_</center>
+
 ### Redis
 
 **Workload:** 1 million
@@ -59,6 +65,8 @@ _Kundera uses thrift connection pool which gives slight benefit over raw thrift 
 **No of threads:** 5 
 
 ![Redis Performance Comparison](https://docs.google.com/uc?id=0Bw5c4oycbYfdd2YtUDhpTmJUYkk)
+
+  <center>_(Image 5: Redis Performance Comparison)_</center>
 
 
 
