@@ -6,7 +6,9 @@ Kundera's performance was benchmarked against different native libraries it is b
 
 **Hardware used: **
 
+
 MD Athlon(tm) 64 X2 Dual Core Processor 4000+ running Ubuntu 12.04 LTS
+
 RAM: 4GB
 
 Source code is available at: https://github.com/impetus-opensource/kundera-benchmarks
