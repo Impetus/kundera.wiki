@@ -4,7 +4,7 @@ This page provides information on Kundera's performance while performing read/ w
 
 Kundera's performance was benchmarked against different native libraries it is based upon. Yahoo!'s [YCSB Framework](68.180.206.246/files/ycsb.pdf‎) was used for measuring throughput and latency. 
 
-**Hardware used: **
+**Hardware used:**
 
 
 MD Athlon(tm) 64 X2 Dual Core Processor 4000+ running Ubuntu 12.04 LTS
