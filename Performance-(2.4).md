@@ -1,4 +1,3 @@
-
 Release: 2.4
 
 ## Kundera-cassandra
