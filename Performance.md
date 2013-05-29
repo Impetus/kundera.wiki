@@ -21,7 +21,7 @@ Below sections summarize performance run results for different databases.
 
 ### HBase
 
-![HBase Performance Comparison](https://docs.google.com/uc?id=0Bw5c4oycbYfdWGx1UFV5Si1iN28)
+![HBase Performance Comparison](https://docs.google.com/uc?id=0Bw5c4oycbYfdNHRlX3RBdnZITUU)
 
 ### MongoDB
 
