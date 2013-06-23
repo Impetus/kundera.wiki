@@ -129,4 +129,8 @@ true/false
 <td align="center"><b>retry.delay</b></td>
 <td align="left">retry delay(in seconds)</td>
 </tr>
+<tr>
+<td align="left">max.wait</td>
+<td align="left">wait time in case all active connections are busy(in mili seconds)</td>
+
 </table>
