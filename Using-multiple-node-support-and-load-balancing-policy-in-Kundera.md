@@ -129,7 +129,4 @@ true/false
 <td align="center"><b>retry.delay</b></td>
 <td align="left">retry delay(in seconds)</td>
 </tr>
-<tr>
-<td align="center"><b>max.wait</b></td>
-</tr>
 </table>
