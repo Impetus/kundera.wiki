@@ -53,6 +53,7 @@ In case different Cassandra nodes are running on different ports, it is required
      <!-- Load balancing specific configuration -->
     <properties>
 	<property name="loadbalancing.policy" value="roundrobin"></property>
+        <property name="retry" value="true"></property>
         <property name="retry.delay" value="1"></property>
     </properties>
  </connection>
@@ -128,4 +129,9 @@ true/false
 <td align="center"><b>retry.delay</b></td>
 <td align="left">retry delay(in seconds)</td>
 </tr>
+<tr>
+<td align="center"><b>max.wait</b></td>
+<td align="left">maximum wait in case all active connections are busy(in seconds)</td>
+</tr>
+
 </table>
