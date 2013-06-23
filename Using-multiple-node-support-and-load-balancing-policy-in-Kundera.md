@@ -10,8 +10,6 @@ Multiple node support and configuring load balancing policies are now supported 
 in **persistence.xml**.
 
 To configure load balancer for available set of properties(see **Load balancing specific properties** section), you need to create an external file say(KunderaNodeConfig.xml) as:
-
-```
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <clientProperties>
