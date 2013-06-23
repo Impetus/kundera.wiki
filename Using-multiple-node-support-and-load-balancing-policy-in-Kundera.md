@@ -9,6 +9,31 @@ Multiple node support and configuring load balancing policies are now supported 
 ```
 in **persistence.xml**.
 
+To configure load balancer for available set of properties(see **Load balancing specific properties** section), you need to create an external file say(KunderaNodeConfig.xml) as:
+
+```
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<clientProperties>
+  <datastores>
+   <dataStore>
+	<name>cassandra</name>
+	<connection>
+  	 <servers>
+        </servers>
+     <!-- Load balancing specific configuration -->
+    <properties>
+	<property name="loadbalancing.policy" value="roundrobin"></property>
+        <property name="retry" value="true"></property>
+        <property name="retry.delay" value="1"></property>
+        <property name="max.wait" value="3000"></property> 
+    </properties>
+ </connection>
+</dataStore>
+</datastores>
+</clientProperties>
+```
+
 ## Multiple nodes with different port
 In case different Cassandra nodes are running on different ports, it is required to map such configurations in form of "external file" configuration as(say KunderaNodeConfig.xml):
 
@@ -62,6 +87,7 @@ In case different Cassandra nodes are running on different ports, it is required
 </datastores>
 </clientProperties>
 ```
+
 Next step is to map such external configuration file(KunderaLoadConfig.xml) within persistence.xml as:
 
 ```
