@@ -131,7 +131,7 @@ true/false
 </tr>
 <tr>
 <td align="center"><b>max.wait</b></td>
-<td align="left">maximum wait in case all active connections are busy(in seconds)</td>
+<td align="left">maximum wait in case all active connections are busy(in milli seconds)</td>
 </tr>
 
 </table>
