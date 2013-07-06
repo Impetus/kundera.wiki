@@ -52,7 +52,7 @@ mvn eclipse:clean eclipse:eclipse
 		<dependency>
 			<groupId>com.impetus.client</groupId>
 			<artifactId>kundera-cassandra</artifactId>
-			<version>2.5</version>
+			<version>2.6</version>
 		</dependency>
 	</dependencies>
 	<build>
@@ -160,7 +160,7 @@ public class User
 ### Create Keyspace and Column family in cassandra
 
 ```
-amresh@impetus-ubuntu:/usr/local/apache-cassandra-1.1.6/bin$ ./cassandra-cli --host localhost --port 9160
+amresh@impetus-ubuntu:/usr/local/apache-cassandra-1.2.5/bin$ ./cassandra-cli --host localhost --port 9160
 Connected to: "Test Cluster" on localhost/9160
 Welcome to the Cassandra CLI.
 Type 'help;' or '?' for help.
