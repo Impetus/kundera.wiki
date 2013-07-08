@@ -43,7 +43,7 @@ Configuration
 
 [[Sample Codes and Examples]]
 
-[[Blogs and Articles]]
+[Blogs and Articles] (https://github.com/impetus-opensource/Kundera/wiki/Blogs--and-Articles)
 
 [[Performance]]
 
