@@ -43,6 +43,8 @@ Configuration
 
 [[Sample Codes and Examples]]
 
+[[Blogs and Articles]]
+
 [[Performance]]
 
 [[Troubleshooting]]
