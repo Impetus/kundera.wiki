@@ -5,7 +5,7 @@
 
 [SQLifying NoSQL – Are ORM tools relevant to NoSQL?](http://architects.dzone.com/articles/sqlifying-nosql-%E2%80%93-are-orm)
 
-[Using Kundera with Play! Framework] (http://xamry.wordpress.com/2013/07/06/play-nosql-building-nosql-applications-with-play-framework/)
+[Using Kundera with Play! Framework] (http://architects.dzone.com/articles/play-nosql-building-nosql)
 
 ### Vivek's Blog
 [How to: CRUD and JPA association handling using Kundera](http://mevivs.wordpress.com/2012/02/13/how-to-crud-and-jpa-association-handling-using-kundera/)
