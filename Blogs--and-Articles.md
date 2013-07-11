@@ -5,6 +5,8 @@
 
 [SQLifying NoSQL – Are ORM tools relevant to NoSQL?](http://architects.dzone.com/articles/sqlifying-nosql-%E2%80%93-are-orm)
 
+[Marrying JPA with graph databases] (http://xamry.wordpress.com/2013/03/01/marrying-jpa-with-graph-databases/)
+
 [Using Kundera with Play! Framework] (http://architects.dzone.com/articles/play-nosql-building-nosql)
 
 ### Vivek's Blog
@@ -13,8 +15,6 @@
 
 ### Users' Blogs/ Articles
 [MongoDB / Cassandra JPA Service using Kundera](http://prabhubuzz.wordpress.com/2012/05/25/mongodb-cassandra-jpa-service-using-kundera/) - Raghav Prabhu
-
-[A JPA Facade for Neo4j](https://blogs.oracle.com/theaquarium/entry/a_jpa_facade_for_neo4j) - Reza Rahman
 
 [Java ORMs for MongoDB] (http://ilya40umov.wordpress.com/2013/03/15/java-orms-for-mongodb/) - Ilya Sorokoumov
 
