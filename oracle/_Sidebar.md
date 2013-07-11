@@ -1,6 +1,5 @@
 **[[Kundera OracleNoSQL]]**
 
-<br/>
 * [[Entity to Key-Value store mapping]]<br/>
 * [[Oracle NoSQL Configuration]]<br/>
 * [[OracleNoSQL CRUD]]<br/>
