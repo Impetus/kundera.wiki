@@ -22,7 +22,7 @@ Below sections summarize performance run results for different databases:
 
 **Note:** _Kundera uses connection pool which gives slight benefit over raw thrift APIs with multiple threads (see Image 1)._
 
-![Cassandra Performance Comparison](https://docs.google.com/uc?id=0Bw5c4oycbYfdZTlVTWlqYTF6M00)
+![Cassandra Performance Comparison](images/perf_cassandra.png)
 
   <center>_(Image 1: Cassandra Performance Comparison)_</center>
 
@@ -32,7 +32,7 @@ Below sections summarize performance run results for different databases:
 
 **No of threads:** 30
 
-![HBase Performance Comparison](https://docs.google.com/uc?id=0Bw5c4oycbYfdNHRlX3RBdnZITUU)
+![HBase Performance Comparison](images/perf_hbase.png)
 
   <center>_(Image 2: HBase Performance Comparison)_</center>
 
@@ -42,7 +42,7 @@ Below sections summarize performance run results for different databases:
 
 **No of threads:** 5
 
-![MongoDB Performance Comparison](https://docs.google.com/uc?id=0Bw5c4oycbYfdaWFRTHpvWUtDVEE)
+![MongoDB Performance Comparison](images/perf_mongo.png)
 
 
   <center>_(Image 3: MongoDB Performance Comparison)_</center>
@@ -53,7 +53,7 @@ Below sections summarize performance run results for different databases:
 
 **No of threads:** 20
 
-![Neo4j Performance Comparison](https://docs.google.com/uc?id=0Bw5c4oycbYfdNXlWRDR6cGt5dlE)
+![Neo4j Performance Comparison](images/perf_neo4j.png)
 
 
   <center>_(Image 4: Neo4j Performance Comparison)_</center>
@@ -64,7 +64,7 @@ Below sections summarize performance run results for different databases:
 
 **No of threads:** 5 
 
-![Redis Performance Comparison](https://docs.google.com/uc?id=0Bw5c4oycbYfdd2YtUDhpTmJUYkk)
+![Redis Performance Comparison](images/perf_redis.png)
 
   <center>_(Image 5: Redis Performance Comparison)_</center>
 
