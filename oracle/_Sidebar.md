@@ -2,20 +2,13 @@
 
 
 
-[[Entity to Key-Value store mapping]]
-
-[[Oracle NoSQL Configuration]]
-
-[[OracleNoSQL CRUD]]
-
-[[Oracle NoSQL Storage of Embedded Objects]]
-
-[[Oracle NoSQL Inverted Indexing]]
-
-[[OracleNoSQL JPA Queries]]
-
-[[Oracle NoSQL Reading Writing LOBs]]
-
+[[Entity to Key-Value store mapping]]<br/>
+[[Oracle NoSQL Configuration]]<br/>
+[[OracleNoSQL CRUD]]<br/>
+[[Oracle NoSQL Storage of Embedded Objects]]<br/>
+[[Oracle NoSQL Inverted Indexing]]<br/>
+[[OracleNoSQL JPA Queries]]<br/>
+[[Oracle NoSQL Reading Writing LOBs]]<br/>
 [[Oracle NoSQL Wishlist]]
 
 

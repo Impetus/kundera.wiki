@@ -1,7 +1,3 @@
-
-
-## JPA Queries:
-
 Exploiting inverted indexing (or even Lucene Indexing if set using "index.home.dir" property in persistence.xml), Kundera supports JPA queries. Here are some examples:
 
 

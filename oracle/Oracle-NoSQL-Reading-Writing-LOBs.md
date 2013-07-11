@@ -1,7 +1,3 @@
-
-
-## Reading/ writing LOBs
-
 OracleNoSQL supports reading/ writing of Large Objects [LOBs](http://docs.oracle.com/cd/NOSQL/html/GettingStartedGuide/lob.html) such as audio and video files. Using Kundera, you can read/ write LOBs using attribute of type [java.io.File](http://docs.oracle.com/javase/6/docs/api/java/io/File.html) in entity classes.
 
 Here is an example:

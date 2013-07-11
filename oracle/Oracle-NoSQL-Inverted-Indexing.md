@@ -1,7 +1,3 @@
-
-
-## Inverted Indexing
-
 When we set below property in persistence.xml, an inverted index is built while persisting data. This is done to facilitate searching of columns/ embedded columns using JPA queries (explained in next section):
 
 ```
