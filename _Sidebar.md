@@ -1,4 +1,4 @@
-[[Home]]
+**[[Home]]**
 * [[Datastores Supported]]<br/>
 [[Releases]]
 * [[Stable Release]]
