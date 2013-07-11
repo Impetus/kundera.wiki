@@ -2,11 +2,10 @@
 
 
 
-<table border="0" width="100%">
+<table border="0">
 <tr>
-<td align="left"><a href="https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL">Previous</a></td>
-<td align="center"><a href="https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL">Home</a></td>
-<td align="right"><a href="https://github.com/impetus-opensource/Kundera/wiki/Entity-to-Key-Value-store-mapping">Next</a></td>
+<td width="300" align="left"><a href="https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL">Previous</a></td>
+<td  width="400" align="center"><a href="https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL">Home</a></td>
+<td  width="300" align="right"><a href="https://github.com/impetus-opensource/Kundera/wiki/Entity-to-Key-Value-store-mapping">Next</a></td>
 </tr>
 </table>
-
