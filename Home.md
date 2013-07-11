@@ -39,6 +39,8 @@ Configuration
      * [MongoDB](https://github.com/impetus-opensource/Kundera/wiki/MongoDB-Specific-Features)
      * [Neo4j] (https://github.com/impetus-opensource/Kundera/wiki/Neo4J-Specific-Configuration) 
 
+[Kundera with OracleNoSQL] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL)
+
 [Extend Kundera](https://github.com/impetus-opensource/Kundera/wiki/Kundera%27s-Client-Extension-Framework)
 
 [[Sample Codes and Examples]]
