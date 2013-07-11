@@ -6,13 +6,13 @@ In order to demonstrate Kundera's power, we'll make a twitter like application f
 
 ## Cassandra Data Model
 
-![Cassandra Data Model](https://docs.google.com/uc?id=0Bw5c4oycbYfdaUpIRlBtMEh2eW8)
+![Cassandra Data Model](images/twitter_cassandra.jpg)
 ## HBase Data Model
 
-![HBase Data Model](https://docs.google.com/uc?id=0Bw5c4oycbYfdU2N6dElGU2NQYzg)
+![HBase Data Model](images/twitter_hbase.jpg)
 ## MongoDB Data Model
 
-![MongoDB Data Model](https://docs.google.com/uc?id=0Bw5c4oycbYfdS3RCVUtiVmVVWnM)
+![MongoDB Data Model](images/twitter_mongo.jpg)
 
 # Entities
 In this example, we'll use below entities:
