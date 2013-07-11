@@ -1,5 +1,3 @@
-Welcome to the Kundera wiki!
-
 Introduction
 * [[What is Kundera]]
 * [[Datastores Supported]]
@@ -54,5 +52,3 @@ Configuration
 [[FAQ]]
 
 [Feedback](https://github.com/impetus-opensource/Kundera/wiki/Feedback)
-
-Examples on using Kundera for persisting and accessing data to Cassandra/ HBase/ MongoDB can be found [here](https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-tests).
