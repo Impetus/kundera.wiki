@@ -1,33 +1,33 @@
 **[[Home]]**
 * [[Datastores Supported]]<br/>
-[[Releases]]
-* [[Stable Release]]
-* [[Older Releases]]
-* [[Archives]]<br/>
-[[Architecture]]<br/>
-[[Concepts]]<br/>
-[[Getting Started in 5 minutes]]<br/>
-Features
-* [[Object Mapper]]
-* [[Polyglot Persistence]]
-* Queries Support
-     * [[JPQL]] (JPA Query Language)
-     * [[Native Queries]]
-* [[Batch insert update]]
-* [[Schema Generation]]
-* [[Primary Key Auto generation]]
-* [[Transaction Management]]
-* [[REST Based Access]]
-* [[Geospatial Persistence and Queries]]
-* [[Graph Database Support]]
-* [Composite Keys](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera)<br/>
-Configuration
-* [[Common Configuration]]
-* [[Data store Specific Configuration]]
-     * [Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Cassandra-Specific-Features)
-     * [HBase](https://github.com/impetus-opensource/Kundera/wiki/HBase-Specific-Features)
-     * [MongoDB](https://github.com/impetus-opensource/Kundera/wiki/MongoDB-Specific-Features)
-     * [Neo4j] (https://github.com/impetus-opensource/Kundera/wiki/Neo4J-Specific-Configuration)<br/>
+* [[Releases]]
+     * [[Stable Release]]
+     * [[Older Releases]]
+     * [[Archives]]<br/>
+* [[Architecture]]<br/>
+* [[Concepts]]<br/>
+* [[Getting Started in 5 minutes]]<br/>
+* **Features**
+     * [[Object Mapper]]
+     * [[Polyglot Persistence]]
+     * Queries Support
+          * [[JPQL]] (JPA Query Language)
+          * [[Native Queries]]
+     * [[Batch insert update]]
+     * [[Schema Generation]]
+     * [[Primary Key Auto generation]]
+     * [[Transaction Management]]
+     * [[REST Based Access]]
+     * [[Geospatial Persistence and Queries]]
+     * [[Graph Database Support]]
+     * [Composite Keys](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera)<br/>
+* **Configuration**
+     * [[Common Configuration]]
+     * [[Data store Specific Configuration]]
+          * [Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Cassandra-Specific-Features)
+          * [HBase](https://github.com/impetus-opensource/Kundera/wiki/HBase-Specific-Features)
+          * [MongoDB](https://github.com/impetus-opensource/Kundera/wiki/MongoDB-Specific-Features)
+          * [Neo4j] (https://github.com/impetus-opensource/Kundera/wiki/Neo4J-Specific-Configuration)<br/>
 * [Kundera with OracleNoSQL] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL)<br/>
 * [Extend Kundera](https://github.com/impetus-opensource/Kundera/wiki/Kundera%27s-Client-Extension-Framework)<br/>
 * [[Sample Codes and Examples]]<br/>
