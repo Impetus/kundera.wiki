@@ -1,5 +1,3 @@
-## Entity to Key-Value store mapping 
-
 Kundera, being a JPA [object-mapper](https://github.com/impetus-opensource/Kundera/wiki/Object-mapper), maps entity class instances with data storage structure provided in underlying database. 
 
 Below is a simplified depiction of entity class to key-value pair mapping mechanism adopted by Kundera:

@@ -1,6 +1,7 @@
 [[Kundera OracleNoSQL]]
 
-
+<br/>
+<br/>
 
 [[Entity to Key-Value store mapping]]<br/>
 [[Oracle NoSQL Configuration]]<br/>
@@ -12,11 +13,13 @@
 [[Oracle NoSQL Wishlist]]
 
 
+<br/>
+<br/>
+<br/>
 
 
 
-
-[[Home]]
+[Kundera Wiki Home] (https://github.com/impetus-opensource/Kundera/wiki)
 
 
 

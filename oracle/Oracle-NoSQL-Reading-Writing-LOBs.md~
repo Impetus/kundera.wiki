@@ -1,7 +1,3 @@
-
-
-## Reading/ writing LOBs
-
 OracleNoSQL supports reading/ writing of Large Objects [LOBs](http://docs.oracle.com/cd/NOSQL/html/GettingStartedGuide/lob.html) such as audio and video files. Using Kundera, you can read/ write LOBs using attribute of type [java.io.File](http://docs.oracle.com/javase/6/docs/api/java/io/File.html) in entity classes.
 
 Here is an example:
@@ -63,3 +59,12 @@ LOBExample.java (Snippet)
         em.setProperty("time.unit", TimeUnit.SECONDS);
         em.setProperty("consistency", Consistency.NONE_REQUIRED);
 ```
+
+
+<table border="0">
+<tr>
+<td width="300" align="left"><a href="https://github.com/impetus-opensource/Kundera/wiki/OracleNoSQL-JPA-Queries">Previous</a></td>
+<td width="400" align="center"><a href="https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL">Home</a></td>
+<td width="300" align="right"><a href="https://github.com/impetus-opensource/Kundera/wiki/Oracle-NoSQL-Wishlist">Next</a></td>
+</tr>
+</table>

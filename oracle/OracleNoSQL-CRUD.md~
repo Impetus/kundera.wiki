@@ -1,5 +1,3 @@
-## CRUD
-
 Insert, Find, Update and Remove operations are pure-JPA and are straightforward.
 
 ```

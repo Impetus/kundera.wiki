@@ -31,3 +31,11 @@ Exploiting inverted indexing (or even Lucene Indexing if set using "index.home.d
         int deleteCount =  query.executeUpdate();
 
 ```
+
+<table border="0">
+<tr>
+<td width="300" align="left"><a href="https://github.com/impetus-opensource/Kundera/wiki/Oracle-NoSQL-Inverted-Indexing">Previous</a></td>
+<td width="400" align="center"><a href="https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL">Home</a></td>
+<td width="300" align="right"><a href="https://github.com/impetus-opensource/Kundera/wiki/Oracle-NoSQL-Reading-Writing-LOBs">Next</a></td>
+</tr>
+</table>

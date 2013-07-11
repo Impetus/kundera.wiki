@@ -20,3 +20,14 @@ All you have to do is to define persistence unit in persistence.xml file as show
 	</persistence-unit>
 ```
 You may [visit here](https://github.com/impetus-opensource/Kundera/wiki/Common-Configuration) for detailed description of each property.
+
+
+<table border="0">
+<tr>
+<td width="300" align="left"><a href="https://github.com/impetus-opensource/Kundera/wiki/Entity-to-Key-Value-store-mapping">Previous</a></td>
+<td width="400" align="center"><a href="https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL">Home</a></td>
+<td width="300" align="right"><a href="https://github.com/impetus-opensource/Kundera/wiki/OracleNoSQL-CRUD">Next</a></td>
+</tr>
+</table>
+
+

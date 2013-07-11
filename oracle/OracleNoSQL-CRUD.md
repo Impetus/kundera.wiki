@@ -27,3 +27,12 @@ Insert, Find, Update and Remove operations are pure-JPA and are straightforward.
         em.close();
         emf.close();
 ```
+
+
+<table border="0">
+<tr>
+<td width="300" align="left"><a href="https://github.com/impetus-opensource/Kundera/wiki/Oracle-NoSQL-Configuration">Previous</a></td>
+<td width="400" align="center"><a href="https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL">Home</a></td>
+<td width="300" align="right"><a href="https://github.com/impetus-opensource/Kundera/wiki/Oracle-NoSQL-Storage-of-Embedded-Objects">Next</a></td>
+</tr>
+</table>

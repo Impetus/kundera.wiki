@@ -1,5 +1,3 @@
-## Storage of Embeddable objects
-
 Columns of embeddable objects are stored in a way similar to regular columns, with the exception that minor keys have two components: (1) Embedded column name, and (2) Column name in embeddable class.
 
 Let's add an embeddable attribute to our Person class, persist person object and see how it's stored in OracleNoSQL.

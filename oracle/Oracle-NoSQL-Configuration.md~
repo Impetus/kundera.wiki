@@ -1,5 +1,3 @@
-## Configuration
-
 All you have to do is to define persistence unit in persistence.xml file as shown below:
 
 ```
