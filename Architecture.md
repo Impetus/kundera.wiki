@@ -16,7 +16,7 @@ On top of kundera-core, we have different modules for different datastores. Each
 
 A graphical representation of Kundera Architecture is shown below:
 
-![Kundera Architecture](https://docs.google.com/uc?id=0Bw5c4oycbYfdeGFkZzBoOEIxeGM)
+![Kundera Architecture](images/Kundera_Architecture.jpg)
 
 
 
