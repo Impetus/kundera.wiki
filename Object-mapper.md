@@ -6,7 +6,7 @@ Here is a compilation of data types supported in Kundera:
 
 ## Data Types supported:
 
-![data-types-supported](https://docs.google.com/uc?id=0B7bEs21Ugk11ZXBRMnU3TkNnVk0)
+![data-types-supported](images/data_types.png)
 
 ***
 

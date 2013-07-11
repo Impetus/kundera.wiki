@@ -8,7 +8,7 @@ If you are new to Kundera, you can start with [what is Kundera](https://github.c
 
 We'll be using famous IMDB example for our demonstration. Below is graphical representation of data that we would be representing in the form of entities. (Top two circles are **Actor** nodes while bottom 3 nodes are **Movie** nodes. They are connected by edges that represent **Role** relationships)
 
-![IMDB Example](https://docs.google.com/uc?id=0Bw5c4oycbYfdYlFnejZhT3dGcVE)
+![IMDB Example](images/imdb.jpg)
 
 ## Definiing Entities
 
@@ -227,7 +227,7 @@ import javax.persistence.Persistence;
 
 Kundera's [Polyglot Persistence](https://github.com/impetus-opensource/Kundera/wiki/Polyglot-Persistence) allows you to store and retrieve part of your business data into multiple data stores. Since, it's not practical for a node in graph to point to a record in key-value based datastore for example, Kundera creates, what it calls, "Proxy Nodes" for this purpose. This is depicted in diagram below.
 
-![Polyglot Persistence](https://docs.google.com/uc?id=0Bw5c4oycbYfdVUFsY1ZTQndaRmM)
+![Polyglot Persistence](images/imdb_polyglot.jpg)
 
 You can test this feature yourself by changing Movie entity definition to:
 
