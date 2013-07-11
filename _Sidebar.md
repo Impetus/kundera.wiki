@@ -8,19 +8,19 @@
 **[[Concepts]]**<br/>
 **[[Getting Started in 5 minutes]]**<br/>
 **Features**
-* [[Object Mapper]]
-* [[Polyglot Persistence]]
-* Queries Support
-     * [[JPQL]] (JPA Query Language)
-     * [[Native Queries]]
-* [[Batch insert update]]
-* [[Schema Generation]]
-* [[Primary Key Auto generation]]
-* [[Transaction Management]]
-* [[REST Based Access]]
-* [[Geospatial Persistence and Queries]]
-* [[Graph Database Support]]
-* [Composite Keys](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera)<br/>
+     * [[Object Mapper]]
+     * [[Polyglot Persistence]]
+     * Queries Support
+          * [[JPQL]] (JPA Query Language)
+          * [[Native Queries]]
+     * [[Batch insert update]]
+     * [[Schema Generation]]
+     * [[Primary Key Auto generation]]
+     * [[Transaction Management]]
+     * [[REST Based Access]]
+     * [[Geospatial Persistence and Queries]]
+     * [[Graph Database Support]]
+     * [Composite Keys](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera)<br/>
 **Configuration**
 * [[Common Configuration]]
 * [[Data store Specific Configuration]]
