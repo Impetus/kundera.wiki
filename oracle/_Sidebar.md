@@ -1,4 +1,4 @@
-[[Kundera OracleNoSQL]]
+**[[Kundera OracleNoSQL]]**
 
 <br/>
 * [[Entity to Key-Value store mapping]]<br/>
