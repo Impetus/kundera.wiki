@@ -1,13 +1,13 @@
 **[[Home]]**
 * [[Datastores Supported]]<br/>
-[[Releases]]
+**[[Releases]]**
 * [[Stable Release]]
 * [[Older Releases]]
 * [[Archives]]<br/>
-[[Architecture]]<br/>
-[[Concepts]]<br/>
-[[Getting Started in 5 minutes]]<br/>
-Features
+**[[Architecture]]**<br/>
+**[[Concepts]]**<br/>
+**[[Getting Started in 5 minutes]]**<br/>
+**Features**
 * [[Object Mapper]]
 * [[Polyglot Persistence]]
 * Queries Support
@@ -21,7 +21,7 @@ Features
 * [[Geospatial Persistence and Queries]]
 * [[Graph Database Support]]
 * [Composite Keys](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera)<br/>
-Configuration
+**Configuration**
 * [[Common Configuration]]
 * [[Data store Specific Configuration]]
      * [Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Cassandra-Specific-Features)
