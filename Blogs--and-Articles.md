@@ -18,6 +18,7 @@
 
 [Java ORMs for MongoDB] (http://ilya40umov.wordpress.com/2013/03/15/java-orms-for-mongodb/) - Ilya Sorokoumov
 
+[Developing the extension for Smartfox server using Maven, Spring, Hibernate and Kundera] (http://smecsia.me/blog/74/Developing+the+extension+for+Smartfox+server+using+Maven%2C+Spring%2C+Hibernate+and+Kundera) - Ilya Sadykov
 
 
 ***
