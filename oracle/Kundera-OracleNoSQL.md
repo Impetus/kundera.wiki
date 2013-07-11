@@ -2,7 +2,7 @@
 
 
 
-<table border="0">
+<table border="0" width="100%">
 <tr>
 <td align="left"><a href="https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL">Previous</a></td>
 <td align="center"><a href="https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL">Home</a></td>
