@@ -1,6 +1,5 @@
-[[Kundera OracleNoSQL]]
+**[[Kundera OracleNoSQL]]**
 
-<br/>
 * [[Entity to Key-Value store mapping]]<br/>
 * [[Oracle NoSQL Configuration]]<br/>
 * [[OracleNoSQL CRUD]]<br/>
@@ -13,7 +12,7 @@
 <br/>
 <br/>
 
-[Kundera Wiki Home] (https://github.com/impetus-opensource/Kundera/wiki)
+**[Kundera Wiki Home] (https://github.com/impetus-opensource/Kundera/wiki)**
 
 
 
