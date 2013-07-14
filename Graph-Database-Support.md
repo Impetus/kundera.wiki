@@ -10,7 +10,7 @@ We'll be using famous IMDB example for our demonstration. Below is graphical rep
 
 ![IMDB Example](images/imdb.jpg)
 
-## Definiing Entities
+## Defining Entities
 
 ### Actor Node Entity
 
