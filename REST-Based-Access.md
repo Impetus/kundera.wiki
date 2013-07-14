@@ -48,7 +48,7 @@ Operations supported in Kundera are explained below:
 We'll use these acronyms:
 ```
 <host> : Host URL where Kundera powered web application is hosted.
-<port> : Port on while web application listens.
+<port> : Port on which web application listens.
 <web-context-url> : Web context URL.
 <JAX-RS Servlet URL Path> : URL path of JAX-RS servlet. In the above web.xml file, its value is /rest.
 ```
