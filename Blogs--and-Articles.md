@@ -9,6 +9,8 @@
 
 [Using Kundera with Play! Framework] (http://architects.dzone.com/articles/play-nosql-building-nosql)
 
+[Deploying Polyglot (RDBMS + NoSQL) Applications on Openshift] (http://xamry.wordpress.com/2013/07/15/deploying-polyglot-rdbms-nosql-applications-on-openshift)
+
 ### Vivek's Blog
 [How to: CRUD and JPA association handling using Kundera](http://mevivs.wordpress.com/2012/02/13/how-to-crud-and-jpa-association-handling-using-kundera/)
 
