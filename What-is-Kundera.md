@@ -9,4 +9,4 @@ Kundera is JPA 2.0 compatible. It strictly uses JPA annotations to map your obje
 There are some [basic rules ](https://github.com/impetus-opensource/Kundera/wiki/Concepts) that you need to keep in mind while working with annotations in Kundera. 
 
 
-Examples on using Kundera for persisting and accessing data to Cassandra/ HBase/ MongoDB can be found [here](https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-tests).
+Examples on using Kundera for persisting and accessing data can be found [here](https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-tests).
