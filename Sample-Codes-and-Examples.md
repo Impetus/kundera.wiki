@@ -11,6 +11,6 @@ Visit: https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-tests
 7. Web-based application that uses JTA transactions on all operations using Kundera ([Kwitter](https://github.com/impetus-opensource/kwitter))
 8. Data persistence in Redis using Kundera ([Kundera-Redis] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-over-Redis))
 9. Data persistence in OracleNoSQL using Kundera ([Kundera-OracleNoSQL] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL))
-
+10. Collection support in Cassandra [[ElementCollection of Basic Types]]
 
 [[Home]]
