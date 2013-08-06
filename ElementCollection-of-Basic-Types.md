@@ -1,5 +1,14 @@
 Kundera supports ElementCollection of both Embeddable and Basic types. In this example, we'll demonstrate ElementCollection being used for storing things into Cassandra collection types.
 
+## DDL Script for Cassandra cqlsh
+
+```
+CREATE KEYSPACE "KunderaExamples" WITH replication = {'class':'SimpleStrategy','replication_factor':3};
+USE "KunderaExamples";
+CREATE TABLE blog_posts (post_id int,body text, tags set<text>, liked_by list<int>, comments map<int, text>,PRIMARY KEY(post_id));
+CREATE INDEX ON blog_posts(body);
+```
+
 ## Entity
 
 ```
@@ -50,7 +59,112 @@ public class BlogPost
     @Column(name="comments")
     private Map<Integer, String> comments; 
     
-    //Getters, setters and constructors    
+    /**
+     * @return the postId
+     */
+    public int getPostId()
+    {
+        return postId;
+    }
+
+    /**
+     * @param postId the postId to set
+     */
+    public void setPostId(int postId)
+    {
+        this.postId = postId;
+    }
+
+    /**
+     * @return the body
+     */
+    public String getBody()
+    {
+        return body;
+    }
+
+    /**
+     * @param body the body to set
+     */
+    public void setBody(String body)
+    {
+        this.body = body;
+    }
+
+    /**
+     * @return the tags
+     */
+    public Set<String> getTags()
+    {
+        return tags;
+    }
+
+    /**
+     * @param tags the tags to set
+     */
+    public void setTags(Set<String> tags)
+    {
+        this.tags = tags;
+    }
+
+    /**
+     * @return the likedBy
+     */
+    public List<Integer> getLikedBy()
+    {
+        return likedBy;
+    }
+
+    /**
+     * @param likedBy the likedBy to set
+     */
+    public void setLikedBy(List<Integer> likedBy)
+    {
+        this.likedBy = likedBy;
+    }
+
+    /**
+     * @return the comments
+     */
+    public Map<Integer, String> getComments()
+    {
+        return comments;
+    }
+
+    /**
+     * @param comments the comments to set
+     */
+    public void setComments(Map<Integer, String> comments)
+    {
+        this.comments = comments;
+    }
+    
+    public void addTag(String tag)
+    {
+        if(tags == null)
+        {
+            tags = new HashSet<String>();
+        }
+        tags.add(tag);
+    }
+    
+    public void addLikedBy(int likedByUserId)
+    {
+        if(likedBy == null)
+        {
+            likedBy = new ArrayList<Integer>();
+        }
+        likedBy.add(likedByUserId);
+    }
+    
+    public void addComment(int userId, String comment)
+    {
+        if(comments == null)
+        {
+            comments = new HashMap<Integer, String>();
+        }
+        comments.put(userId, comment);
+    }    
 }
 
 ```
