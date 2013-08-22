@@ -3,7 +3,7 @@ Kundera has been gaining lot of traction, and we have been constantly working to
 
 ## Application Name: 
 
-Aimy
+**Aimy**
 
 ### Description
 The server side of the massive multiplayer online game based on Smartfox 
