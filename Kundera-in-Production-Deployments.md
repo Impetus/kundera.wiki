@@ -13,7 +13,7 @@ Hibernate was used to store the transaction-aware data into PostgreSQL and Kunde
 
 ### Expedia Partner Central
 
-**Organization :** Expedia.inc
+**Organization :** Expedia.inc ![i-free](images/expedia-logo.png) 
 Expedia, Inc. is the largest online travel company in the world, with an extensive brand portfolio that includes some of the world’s leading online travel brands, including Expedia.com®, Hotels.com®,Hotwire®, 
 Egencia®,eLong™, Venere.com®, trivago®,Classic Vacations®, Expedia® CruiseShipCenters®.
 
