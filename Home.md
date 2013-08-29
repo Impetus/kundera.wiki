@@ -12,6 +12,3 @@ There are some [basic rules ](https://github.com/impetus-opensource/Kundera/wiki
 
 
 Examples on using Kundera for persisting and accessing data to/ from [supported datastores](https://github.com/impetus-opensource/Kundera/wiki/Datastores-Supported) can be found [here](https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-tests).
-
-
-

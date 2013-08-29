@@ -35,4 +35,5 @@
 * [[Performance]]<br/>
 * [[Troubleshooting]]<br/>
 * [[FAQ]]<br/>
+* [Production deployments](https://github.com/impetus-opensource/Kundera/wiki/Kundera-in-Production-Deployments)
 * [Feedback](https://github.com/impetus-opensource/Kundera/wiki/Feedback)
