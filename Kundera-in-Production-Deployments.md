@@ -18,4 +18,4 @@ Expedia, Inc. is the largest online travel company in the world, with an extensi
 Egencia®,eLong™, Venere.com®, trivago®,Classic Vacations®, Expedia® CruiseShipCenters®.
 
 **Use case :**  
-  Expedia® Partner Central (www.expediapartnercentral.com), an online resource that simplifies the way hotels interact with Expedia, helping them get more value from Expedia’s global marketplace.Expedia central uses an internal tool for the users to upload content about the hotels and manage them. This application uses Kundera in its backend to interact with it database.
+  Expedia® Partner Central (www.expediapartnercentral.com) is an online resource that simplifies the way hotels interact with Expedia, helping them get more value from Expedia’s global marketplace.Expedia central uses an internal tool for the users to upload content about the hotels and manage them. This application uses Kundera in its backend to interact with it database.
