@@ -13,9 +13,9 @@ Hibernate was used to store the transaction-aware data into PostgreSQL and Kunde
 
 ### Expedia Partner Central
 
-**Organization :** Expedia.inc ![i-free](images/expedia-logo.png)                                          
+**Organization :** Expedia.inc                                   
 Expedia, Inc. is the largest online travel company in the world, with an extensive brand portfolio that includes some of the world’s leading online travel brands, including Expedia.com®, Hotels.com®,Hotwire®, 
 Egencia®,eLong™, Venere.com®, trivago®,Classic Vacations®, Expedia® CruiseShipCenters®.
 
 **Use case :**  
-  Expedia® Partner Central (www.expediapartnercentral.com) is an online resource that simplifies the way hotels interact with Expedia, helping them get more value from Expedia’s global marketplace.Expedia central uses an internal tool for the users to upload content about the hotels and manage them. This application uses Kundera in its backend to interact with it database.
+  Expedia® Partner Central is an online resource that simplifies the way hotels interact with Expedia, helping them get more value from Expedia’s global marketplace.Expedia central uses an internal tool for the users to upload content about the hotels and manage them. This application uses Kundera in its backend to interact with it database.
