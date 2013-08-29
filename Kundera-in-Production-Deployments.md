@@ -2,8 +2,7 @@ Kundera has been gaining a lot of traction lately, and we have been constantly w
 
 ## User Stories :
 
-### Aimy _(multiplayer Online game application)_ 
-![i-free](images/i-free-logo.jpg)                                                       
+### Aimy _(multiplayer Online game application)_ ![i-free](images/i-free-logo.png)                                                       
 Aimy is a multiplayer online game by i-free whose server side is based on Smartfox game server and application server side code uses Spring, Hibernate and Kundera in its backend. Its mobile clients for Android and iOS are developed with Unity3D. 
 
 **Use case :**
