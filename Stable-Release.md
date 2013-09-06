@@ -1,6 +1,6 @@
 **Note:** _From release 2.3 onwards, we've stopped uploading Jars with dependencies due to space constraints. You are advised either to download artifacts using maven or build from source._
 
-**Latest stable release is: Kundera 2.6.**
+**Latest stable release is: Kundera 2.7.**
 
 Kundera uses maven as build tool, so build process is not at all difficult. You can either use Kundera in your maven project or build it from source.
 
@@ -36,49 +36,53 @@ Add dependency for Kundera (as given below) under dependencies section. (Include
  <dependency>
    <groupId>com.impetus.core</groupId>
    <artifactId>kundera-core</artifactId>
-   <version>2.6</version>
+   <version>2.7</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-cassandra</artifactId>
-   <version>2.6</version>
+   <version>2.7</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-hbase</artifactId>
-   <version>2.6</version>
+   <version>2.7</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-mongo</artifactId>
-   <version>2.6</version>
+   <version>2.7</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-rdbms</artifactId>
-   <version>2.6</version>
+   <version>2.7</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.rest</groupId>
    <artifactId>kundera-rest</artifactId>
-   <version>2.6</version>
+   <version>2.7</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-redis</artifactId>
-   <version>2.6</version>
+   <version>2.7</version>
  </dependency>
   <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-oracle-nosql</artifactId>
-   <version>2.6</version>
+   <version>2.7</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-neo4j</artifactId>
-   <version>2.6</version>
+   <version>2.7</version>
  </dependency>
-
+ <dependency>
+   <groupId>com.impetus.client</groupId>
+   <artifactId>kundera-elastic-search</artifactId>
+   <version>2.7</version>
+ </dependency>
 ```
 
 ## 2. Build From Source
