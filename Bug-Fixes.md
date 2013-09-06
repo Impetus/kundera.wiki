@@ -1,5 +1,16 @@
 ## Release 2.6
 ### Github Bug Fixes:
+1. https://github.com/impetus-opensource/Kundera/issues/201
+1. https://github.com/impetus-opensource/Kundera/issues/215
+1. https://github.com/impetus-opensource/Kundera/issues/234
+1. https://github.com/impetus-opensource/Kundera/issues/333
+1. https://github.com/impetus-opensource/Kundera/issues/362
+1. https://github.com/impetus-opensource/Kundera/issues/350
+1. https://github.com/impetus-opensource/Kundera/issues/365
+
+
+## Release 2.6
+### Github Bug Fixes:
 1. https://github.com/impetus-opensource/Kundera/issues/313
 1. https://github.com/impetus-opensource/Kundera/issues/285
 1. https://github.com/impetus-opensource/Kundera/issues/280
