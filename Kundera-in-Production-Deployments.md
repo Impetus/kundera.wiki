@@ -1,4 +1,4 @@
-Kundera has been gaining a lot of traction lately, and we have been constantly working to improve it further and enrich it with features in its upcoming releases. If you are using Kundera in production environment, please write to us at impetus-opensource@gmail.com and share your experience.
+Kundera has been gaining a lot of traction lately, and we have been constantly working to improve it further and enrich it with features in its upcoming releases. If you are using Kundera in production environment, please write to us at kundera@impetus.co.in and share your experience.
 
 ## User Stories :
 
