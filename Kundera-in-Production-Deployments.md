@@ -27,3 +27,14 @@ Creative Mobile develops and publishes cross-platform multiplayer games includin
 
 **Use case :**  
    Fruits is a Social match3 game developed at Creative Mobile OÜ  which uses Kundera in its backend. Kundera powers our several applications since 2012. It has nice performance in production, and we don't have to worry about the database selection. One of our project was recently migrated from Cassandra to MongoDB. Thanks to Kundera! It was done without any code changes. Also, if we rarely face some issue, Kundera developers' support and response is incredibly fast! As fast as Kundera itself. We have another big project coming out in January 2014, and we're going to use Kundera as main persistence provider for sure. Because we trust Kundera.
+
+
+##More...
+
+* An online shopping site which will be launching its first product soon is using Kundera to handle its several Cassandra DBs(keyspaces). They say :
+
+> _We are very happy with Kundera, as it has allowed us to cover all our requirements without too many complications. The JPA capabilities of Kundera are very attractive, and allow to keep the code cleaner and better organized. Another important plus of Kundera is its very supportive development team, which is always ready to help us in solving any problem that shows up. We managed to start using Cassandra (with Kundera) in our product in a matter of days! Obviously there were some complex things we had to learn (and keep on learning), but I do think this is normal for any solution you decide to use_.  
+
+* An online accounting software development company has one of its system in production which uses  kundera for ETL Pipeline thus leveraging its polyglot capabilities. In this system , they extract data from two data sources , merge it and store it into Cassandra so that they can run batch process to generate different business feeds. These feeds are  then syndicated to its external partners like google, Bing.
+
+* Another famous Online Gaming App is using Kundera for a Cassandra Cluster of Size ( DC1(25), DC2(10), DC3(1) ) and soon plan to use it for their next bigger project which will use cross store database and JPA. They also plan on recommending Kundera and share their user experiences with the developers in upcoming Communication for Cassandra in Tokyo
