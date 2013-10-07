@@ -20,9 +20,9 @@ Egencia®,eLong™, Venere.com®, trivago®,Classic Vacations®, Expedia® Cruis
 **Use case :**  
   Expedia® Partner Central is an online resource that simplifies the way hotels interact with Expedia, helping them get more value from Expedia’s global marketplace.Expedia central uses an internal tool for the users to upload content about the hotels and manage them. This application uses Kundera in its backend to interact with it database.
 
-### Fruits
+### Fruits                        
 
-**Organization :** Creative Mobile OÜ                                 
+**Organization :** Creative Mobile OÜ ![Creative Mobile OU](images/creative_mobile.png)                            
 Creative Mobile develops and publishes cross-platform multiplayer games including the famous  Android & iOS based app "Nitro Nation™ Drag Racing" . The company was founded in 2010 in Tallinn, Estonia, by a small group of former colleagues who recognized the potential of Android and freeware mobile games. During the next two years games developed and published by CM were downloaded to over 100 million devices, peaking at 2 million daily users.
 
 **Use case :**  
