@@ -4,20 +4,20 @@ Kundera has been gaining a lot of traction lately, and we have been constantly w
 
 ### Aimy _(multiplayer Online game application)_    
 
-**Organization :** i-free ![i-free](images/i-free-logo.png)                                                     
+**Organization :**                                               
 [i-Free](http://www.i-free.com/en) is a Russian innovation company operating which develops and implements cutting-edge solutions in mobile and NFC technology, electronic finance, digital content distribution, electronic payments and micropayments, applications for smartphones and new network devices, digital products for the B2C market, and B2B projects in mobile marketing.
 
 **Use case :**                                                
 Aimy is a multiplayer online game by i-free. Aimy's server side is based on Smartfox game server and application server side code uses Spring, Hibernate and Kundera in its backend. Its mobile clients for Android and iOS are developed with Unity3D. 
 Hibernate was used to store the transaction-aware data into PostgreSQL and Kundera was used to store different data into Cassandra. Later, with changes in requirement the data had to be migrated to MongoDB. By using Kundera the migration to Mongodb was smooth and seamless for us. 
 
-### [Fruits](http://vk.com/fruktiki3)                       
+### Fruits                  
 
-**Organization :** Creative Mobile OÜ ![Creative Mobile OU](images/creative_mobile.png)                            
+**Organization :** Creative Mobile OÜ                    
 [Creative Mobile](http://creative-mobile.com/) develops and publishes cross-platform multiplayer games including the famous  Android & iOS based app "Nitro Nation™ Drag Racing" . The company was founded in 2010 in Tallinn, Estonia, by a small group of former colleagues who recognized the potential of Android and freeware mobile games. During the next two years games developed and published by CM were downloaded to over 100 million devices, peaking at 2 million daily users.
 
 **Use case :**  
-   Fruits is a Social match3 game developed at Creative Mobile OÜ  which uses Kundera in its backend. Kundera powers our several applications since 2012. It has nice performance in production, and we don't have to worry about the database selection. One of our project was recently migrated from Cassandra to MongoDB. Thanks to Kundera! It was done without any code changes. Also, if we rarely face some issue, Kundera developers' support and response is incredibly fast! As fast as Kundera itself. We have another big project coming out in January 2014, and we're going to use Kundera as main persistence provider for sure. Because we trust Kundera.
+   [Fruits](http://vk.com/fruktiki3)  is a Social match3 game developed at Creative Mobile OÜ  which uses Kundera in its backend. Kundera powers our several applications since 2012. It has nice performance in production, and we don't have to worry about the database selection. One of our project was recently migrated from Cassandra to MongoDB. Thanks to Kundera! It was done without any code changes. Also, if we rarely face some issue, Kundera developers' support and response is incredibly fast! As fast as Kundera itself. We have another big project coming out in January 2014, and we're going to use Kundera as main persistence provider for sure. Because we trust Kundera.
 
 ### Expedia Partner Central
 
