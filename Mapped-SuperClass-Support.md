@@ -1,5 +1,5 @@
 ### Introduction:
-Mapped super class is used to define state and mapping information that is common to multiple entity classes.For further details refer 
+Mapped super class is used to define state and mapping information that is common to multiple entity classes.For further details refer [github#56](https://github.com/impetus-opensource/Kundera/issues/56)
 
 ### Why Support it ?
 
@@ -9,8 +9,7 @@ In order to become a stronger JPA provider and enable support of traditional nor
 
 Sample Transaction use case
 
-A sample class annotated with @MappedSuperclass .This class ca be inherited by specific transaction type entities and its attributes can be overridden.
-
+A sample class annotated with @MappedSuperclass 
 ```
 @MappedSuperclass
 public class Transaction 
@@ -65,7 +64,7 @@ public class DebitTransaction extends Transaction
 ### Inheritance Strategy:
 
 Sample Transaction Use Case :
-A sample class annotated with @Entity .This class is inherited by specific transaction type entities and depending on inheritance strategy the data is persisted accordingly.
+A sample class annotated with @Entity .This class is inherited by transaction type entities and depending on inheritance strategy the data is persisted accordingly.
 
 ```
 @Entity
