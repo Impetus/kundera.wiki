@@ -44,6 +44,7 @@ Define specific entity class mapping within <class> tag explicitly in persistenc
     <class>com.impetus.kundera.tests.entities.PersonDetail</class>
     ....
 </persistence-unit>
+
 ```
 
 **Entity with @Table annotation/without schema **:
@@ -68,6 +69,7 @@ public class PersonDetail
     /** The last name. */
     @Column(name = "last_name")
     private String lastName;
+
 ```
 
 **Existing entities with hardcoded @Table annotation will continue to work as previously**
