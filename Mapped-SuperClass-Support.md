@@ -3,7 +3,7 @@ Mapped super class is used to define state and mapping information that is commo
 
 ### Why Support it ?
 
-In order to become a stronger JPA provider Kundera has also enabled support of Mapped Superclasses.
+In order to become a stronger JPA provider Kundera has also enabled support of Mapped Superclasses and Inheritance strategy.
 
 ### Mapped SuperClass as concrete class :
 
@@ -98,8 +98,9 @@ Entity Transaction :
         debitTx.setAmount(-10);
         em.persist(debitTx);
 ```
-**Benefits **:
-- MappedSuperClass can be used to inherit properties and methods.
+
+**Benefits** :
+- Mapped Superclass and inheritance Strategy enable tradition normalized relational database schema support.
 
 **To-do** :
 - No join table support enabled
