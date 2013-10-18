@@ -100,11 +100,9 @@ Debit Transaction :
 
 @Entity
 @DiscriminatorValue(value="DEBIT")
-
 @AttributeOverrides(value = { @AttributeOverride(name = "txId", column = @Column(name = "DEBIT_ID")),
-        @AttributeOverride(name = "bankIdentifier", column = @Column(name = "DEBIT_BANK_IDENT")),
-        @AttributeOverride(name = "transactionDt", column = @Column(name = "TX_DT")) })
-
+@AttributeOverride(name = "bankIdentifier", column = @Column(name = "DEBIT_BANK_IDENT")),
+@AttributeOverride(name = "transactionDt", column = @Column(name = "TX_DT")) })
 public class DebitTransaction extends Transaction
 {
 
@@ -140,4 +138,4 @@ Entity Transaction :
 - Another advantage of enabling the same is that attributes that are common to multiple persistent classes can be defined in the superclass without having to suffer the performance consequences.
 
 **To-do** :
-- No join table support enabled
+- Enable join table support
