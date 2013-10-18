@@ -1,11 +1,13 @@
 ### Introduction:
-According to JPA specifications a Mapped super class is used to define state and mapping information that is common to multiple entity classes.A mapped superclass cannot be queried directly and thus must not be passed as an argument to EntityManager or Query operations. It is a super class which does not have any separate table.It can never be a part of persistent relationship and can be concrete or an abstract class.
+Mapped super class is used to define state and mapping information that is common to multiple entity classes.It is a super class which does not have any separate table.It is never be a part of persistent relationship and can be concrete or an abstract class. Kundera, being a JPA provider supports Mapped super class. 
 
-Why Support it ?
+### Why Support it ?
 
-In order to enable JPA compliance of this 
+In order to become a stronger JPA provider Kundera has also enabled support of Mapped Superclasses.
 
-Mapped SuperClass :
+### Examples:
+
+**Mapped SuperClass** :
 
 ```
 @MappedSuperclass
@@ -24,7 +26,7 @@ public class Transaction
     private Date transactionDt;
 ```
 
-Inheritance Strategy:
+**Inheritance Strategy**:
 
 ```
 @Entity
@@ -40,4 +42,4 @@ public class Transaction extends AbstractTransaction
 
 No join table support enabled
 
-Benefits :
+
