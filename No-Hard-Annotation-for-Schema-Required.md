@@ -1,8 +1,8 @@
 ### Background :
-JPA specifications allow entity classes to be created without schema definition mentioned in each class thus making it more flexible to be used across multiple persistence unit and in different schema. Thus in order to enable this flexibility this support is now enabled in Kundera.
+JPA specifications allow entity classes to be created without schema definition mentioned in each class thus making it more flexible to be used across multiple persistence unit and in different schema. Kundera also enables this flexibility by allowing to create entities without any hardcoded annotation for its schema definition .
 
 ### Why support it ?
- Earlier by giving hard coded schema definitions in an entity a single class could be used only for one datastore for a specific persistence unit. 
+By giving hard coded schema definitions in an entity a single class could be used only for one datastore for a specific persistence unit. 
 
 A typical Entity class in Kundera looked like this :
 ```
