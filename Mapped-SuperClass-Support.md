@@ -1,5 +1,5 @@
 ### Introduction:
-Mapped super class is used to define state and mapping information that is common to multiple entity classes.It is a super class which does not have any separate table.It is never be a part of persistent relationship and can be concrete or an abstract class. Kundera has now enabled Mapped super class support. 
+Mapped super class is used to define state and mapping information that is common to multiple entity classes.It is a super class which does not have any separate table.It is never be a part of persistent relationship and can be concrete or an abstract class. Kundera has now enabled Mapped super class and Inheritance strategy support with all the datastores that it currently supports. 
 
 ### Why Support it ?
 
@@ -45,7 +45,6 @@ DebitTransaction :
 
 ```
 @Entity
-@DiscriminatorValue(value="DEBIT")
 @IndexCollection(columns={@Index(name="bankIdentifier")})
 public class DebitTransaction extends Transaction
 {
