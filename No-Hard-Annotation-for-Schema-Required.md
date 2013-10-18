@@ -37,16 +37,6 @@ public class PersonDetail
     private String firstName;
 ```
 
-### For Polyglot persistence:
-Define specific entity class mapping within <class> tag explicitly in persistence.xml.
-```
-<persistence-unit name="noAnnotationAddMongo">
-    <provider>com.impetus.kundera.KunderaPersistence</provider>
-    <class>com.impetus.kundera.tests.entities.PersonDetail</class>
-    ....
-</persistence-unit>
-
-```
 **Entity with @Table annotation/without schema** : 
 
 Kundera will internally resolve schema and table name(Using kundera.keyspace property in persistence.xml), 
@@ -71,6 +61,18 @@ public class PersonDetail
     private String lastName;
 
 ```
+
+### For Polyglot persistence:
+Define specific entity class mapping within <class> tag explicitly in persistence.xml.
+```
+<persistence-unit name="noAnnotationAddMongo">
+    <provider>com.impetus.kundera.KunderaPersistence</provider>
+    <class>com.impetus.kundera.tests.entities.PersonDetail</class>
+    ....
+</persistence-unit>
+
+```
+
 
 **Existing entities with hardcoded @Table annotation will continue to work as previously**
 
