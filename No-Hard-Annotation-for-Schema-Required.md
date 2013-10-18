@@ -4,7 +4,7 @@ Kundera has enabled flexibility to add entities without specifying any hardcoded
 ### Why support it ?
 By giving hard coded schema definitions in an entity a single class could be used only for one datastore for a specific persistence unit. 
 
-A typical Entity class in Kundera looked like this :
+A typical Entity class in Kundera :
 ```
 @Entity
 @Table(name = "KunderaUser", schema = "KunderaMetaDataTest@metaDataTest")
@@ -16,6 +16,8 @@ public class KunderaUser
     private String userId;
 ```
 In the above model ,in case of polyglot persistence if an entity has to be used for different datastores it had to be replicated with details of its schema and persistence unit mentioned again. So in order to resolve this issue and also adhere to JPA specifications making hard annotation for schema in a class is now made optional in Kundera
+
+However, **Existing entities with hardcoded @Table annotation will continue to work as previously**
 
 ### Examples :
 
@@ -63,7 +65,7 @@ public class PersonDetail
 ```
 
 ### For Polyglot persistence:
-Define entity class without any schema annotation in specific persistence-unit within <class> tag explicitly in persistence.xml and use same entity class to persist data in the multiple datastores.
+Define entity class without any schema annotation in specific persistence-unit within class tag explicitly in persistence.xml and use same entity class to persist data in the multiple datastores.
 ```
 <persistence-unit name="noAnnotationAddCassandra">
 	 <provider>com.impetus.kundera.KunderaPersistence</provider>
@@ -91,8 +93,6 @@ Define entity class without any schema annotation in specific persistence-unit w
 
 ```
 
-
-**Existing entities with hardcoded @Table annotation will continue to work as previously**
 
 ### Benefits :
 - Same class can be used for persisting data over multiple data stores in different schema using Kundera.
