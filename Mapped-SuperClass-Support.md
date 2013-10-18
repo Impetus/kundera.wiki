@@ -7,8 +7,8 @@ In order to become a stronger JPA provider Kundera has also enabled support of M
 
 ### Examples:
 
-**Mapped SuperClass** :
-An example of the case of Mapped superclass being used as concrete class.
+**Mapped SuperClass as concrete class** :
+
 ```
 @MappedSuperclass
 @Table(name = "TRNX")
@@ -27,7 +27,7 @@ public class Transaction
 ```
 
 
-**Inheritance Strategy**:
+**Mapped SuperClass with Inheritance Strategy**:
 
 ```
 @Entity
@@ -101,7 +101,9 @@ CreditTransaction creditTx = new CreditTransaction();
         em.persist(debitTx);
 
 ```
-No join table support enabled
 
 **Benefits **:
-This will enable usage 
+- MappedSuperClass can be used to inherit properties and methods.
+
+**To-do** :
+- No join table support enabled
