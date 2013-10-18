@@ -70,7 +70,7 @@ public class PersonDetail
     private String lastName;
 ```
 
-**Existing entities with hardcoded @Table annotation will continue to work as previously.**
+**Existing entities with hardcoded @Table annotation will continue to work as previously**
 
 ### Benefits :
 - Same class can be used for persisting data over multiple data stores in different schema using Kundera.
