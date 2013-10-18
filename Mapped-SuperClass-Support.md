@@ -5,9 +5,7 @@ Mapped super class is used to define state and mapping information that is commo
 
 In order to become a stronger JPA provider Kundera has also enabled support of Mapped Superclasses.
 
-### Examples:
-
-**Mapped SuperClass as concrete class** :
+### Mapped SuperClass as concrete class :
 
 ```
 @MappedSuperclass
@@ -27,7 +25,7 @@ public class Transaction
 ```
 
 
-**Mapped SuperClass with Inheritance Strategy**:
+### Inheritance Strategy:
 
 ```
 @Entity
@@ -82,7 +80,7 @@ public class DebitTransaction extends Transaction
 Entity Transaction :
 
 ```
-CreditTransaction creditTx = new CreditTransaction();
+        CreditTransaction creditTx = new CreditTransaction();
         creditTx.setTxId("credit1");
         creditTx.setTxStatus(Status.APPROVED);
         creditTx.setBankIdentifier("sbi");
@@ -99,9 +97,7 @@ CreditTransaction creditTx = new CreditTransaction();
         debitTx.setBankIdentifier("sbi");
         debitTx.setAmount(-10);
         em.persist(debitTx);
-
 ```
-
 **Benefits **:
 - MappedSuperClass can be used to inherit properties and methods.
 
