@@ -21,6 +21,7 @@ In the above model ,in case of polyglot persistence if an entity has to be used 
 
 ### For Single persistence unit:
  **Optional @Table  annotation** : 
+
 Kundera will internally resolve schema and table name(Using kundera.keyspace property in persistence.xml), By default Entity name will be treated as table name unless it is explicitly provided.
 
 ```
@@ -46,8 +47,7 @@ Define specific entity class mapping within <class> tag explicitly in persistenc
 </persistence-unit>
 
 ```
-
-**Entity with @Table annotation/without schema **:
+**Entity with @Table annotation/without schema** : 
 
 Kundera will internally resolve schema and table name(Using kundera.keyspace property in persistence.xml), 
 The table name will be the one given with @Table Annotation.
