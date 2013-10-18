@@ -1,5 +1,7 @@
-Use same class for persisting data over multiple data stores in different schema using Kundera now ! 
-In our latest release we have removed the compulsion of binding an entity hard annotated with schema and its pu name.
+### Background :
+
+### Why support it ?
+ Earlier by hard coded schema in the entity a single entity could be used only for one datastore for a specific persistence unit. 
 
 A typical Entity class in Kundera :
 ```
@@ -12,11 +14,13 @@ public class KunderaUser
     @Column(name = "USER_ID")
     private String userId;
 ```
+In case of polyglot persistence if an entity has to be used for different datastores it had to be replicated with details of its schema and persistence unit mentioned again. So in order to resolve this issue and adhere to JPA compliance rules making hard annotation for schema in a class is made optional in Kundera
 
-Mentioned below are  the ways in which you can create Entity classes and use with Kundera now.
+### Examples :
 
-### Entity without @Table annotation : 
-As per JPA specifications , the default persistence unit and schema name are picked from persistence unit for which the EntityManagerFactory have been instantiated in case when no table annotation is given. The table name is same as entity class name.
+### For Single persistence unit:
+ **Optional @Table  annotation** : 
+Kundera will internally resolve schema and table name(Using kundera.keyspace property in persistence.xml), By default Entity name will be treated as table name unless it is explicitly provided.
 
 ```
 @Entity
@@ -31,7 +35,8 @@ public class PersonDetail
     private String firstName;
 ```
 
-This class can also be mapped in multiple persistence-unit and its schema name is picked from PU definition.
+### For Polyglot persistence:
+Define specific entity class mapping within <class> tag explicitly in persistence.xml.
 ```
 <persistence-unit name="noAnnotationAddMongo">
     <provider>com.impetus.kundera.KunderaPersistence</provider>
@@ -40,8 +45,9 @@ This class can also be mapped in multiple persistence-unit and its schema name i
 </persistence-unit>
 ```
 
-### Entity with @Table annotation/without schema: 
-As per JPA specifications , the default persistence unit and schema name in this case will be picked from persistence unit for which the EntityManagerFactory have been instantiated. The table name will be the one given in @table Annotation.
+**Entity with @Table annotation/without schema: **
+Kundera will internally resolve schema and table name(Using kundera.keyspace property in persistence.xml), 
+The table name will be the one given with @Table Annotation.
 ```
 @Entity
 @Table(name = "person")
@@ -60,19 +66,11 @@ public class PersonDetail
     @Column(name = "last_name")
     private String lastName;
 ```
+**Existing entities with hardcoded @Table annotation will continue to work as previously.**
 
-### Entity with @Table annotation with schema: 
-In this case it will be strictly checked that this class can only be used for this schema and pu and not any other.
-```
-@Entity
-@Table(name = "KunderaUser", schema = "KunderaMetaDataTest@metaDataTest")
-public class KunderaUser
-{
-
-    @Id
-    @Column(name = "USER_ID")
-    private String userId;
-```
+### Benefits :
+- Same class can be used for persisting data over multiple data stores in different schema using Kundera.
+- The entity available for a Nosql datastore can also be used with Hiberante thus preventing the changes required in existing apps using Hiberante.
 
 
 
