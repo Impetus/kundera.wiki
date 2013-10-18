@@ -1,5 +1,5 @@
 ### Introduction:
-Mapped super class is used to define state and mapping information that is common to multiple entity classes.It is a super class which does not have any separate table.It is never be a part of persistent relationship and can be concrete or an abstract class. Kundera has now enabled Mapped super class and Inheritance strategy support with all the datastores that it currently supports. 
+Mapped super class is used to define state and mapping information that is common to multiple entity classes.For further details refer 
 
 ### Why Support it ?
 
@@ -8,9 +8,11 @@ In order to become a stronger JPA provider and enable support of traditional nor
 ### Mapped SuperClass as concrete class :
 
 Sample Transaction use case
+
+A sample class annotated with @MappedSuperclass .This class ca be inherited by specific transaction type entities and its attributes can be overridden.
+
 ```
 @MappedSuperclass
-@Table(name = "TRNX")
 public class Transaction 
 {
 
@@ -24,11 +26,13 @@ public class Transaction
     @Column
     private Date transactionDt;
 ```
-CreditTransaction :
+
+**CreditTransaction** :
 
 ```
 @Entity
 @Table(name = "TRNX_CREDIT")
+@AttributeOverride(name="bankIdentifier",column= @Column(name="CREDIT_BANK_IDENT"))
 @IndexCollection(columns={@Index(name="bankIdentifier")})
 public class CreditTransaction extends Transaction
 {
@@ -41,10 +45,11 @@ public class CreditTransaction extends Transaction
     private Status txStatus;
 ```
 
-DebitTransaction :
+**DebitTransaction** :
 
 ```
 @Entity
+@AttributeOverride(name="bankIdentifier",column= @Column(name="CREDIT_BANK_IDENT"))
 @IndexCollection(columns={@Index(name="bankIdentifier")})
 public class DebitTransaction extends Transaction
 {
@@ -58,11 +63,10 @@ public class DebitTransaction extends Transaction
 ```
 
 ### Inheritance Strategy:
-It can be implemented in two ways :
- - Discriminator column 
- - Attribute Override
 
 Sample Transaction Use Case :
+A sample class annotated with @Entity .This class is inherited by specific transaction type entities and depending on inheritance strategy the data is persisted accordingly.
+
 ```
 @Entity
 @Table(name = "TRNX")
@@ -130,11 +134,29 @@ Entity Transaction :
         debitTx.setBankIdentifier("sbi");
         debitTx.setAmount(-10);
         em.persist(debitTx);
+
+        waitThread(wait);
+        em.clear();
+        String creditQuery = "Select c from CreditTransaction c where c.bankIdentifier = 'sbi'";
+
+        Query query = em.createQuery(creditQuery);
+
+        List<CreditTransaction> results = query.getResultList();
+        Assert.assertEquals(1, results.size());
+        Assert.assertEquals("credit1", results.get(0).getTxId());
+
+        em.clear();
+        String debitQuery = "Select d from DebitTransaction d where d.bankIdentifier = 'sbi'";
+
+        query = em.createQuery(debitQuery);
+
+        List<DebitTransaction> debitResults = query.getResultList();
+        Assert.assertEquals(1, debitResults.size());
+        Assert.assertEquals("debit1", debitResults.get(0).getTxId());
 ```
 
 **Benefits** :
-- Mapped Superclass and inheritance Strategy enable tradition normalized relational database schema support.
-- Another advantage of enabling the same is that attributes that are common to multiple persistent classes can be defined in the superclass without having to suffer the performance consequences.
+- Mapped Superclass and inheritance Strategy will enable the traditional(normalized) relational database migration to NoSQL.
 
 **To-do** :
 - Enable join table support
