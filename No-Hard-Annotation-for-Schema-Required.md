@@ -1,5 +1,5 @@
 ### Background :
-JPA specifications allow entity classes to be created without schema definition mentioned in each class thus making it more flexible to be used across multiple persistence unit and in different schema. Kundera also enables this flexibility by allowing to create entities without any hardcoded annotation for its schema definition .
+Kundera has enabled flexibility to add entities without specifying any hardcoded schema annotation. For further details please refer [github#315](https://github.com/impetus-opensource/Kundera/issues/315)
 
 ### Why support it ?
 By giving hard coded schema definitions in an entity a single class could be used only for one datastore for a specific persistence unit. 
@@ -63,13 +63,31 @@ public class PersonDetail
 ```
 
 ### For Polyglot persistence:
-Define specific entity class mapping within <class> tag explicitly in persistence.xml.
+Define entity class without any schema annotation in specific persistence-unit within <class> tag explicitly in persistence.xml and use same entity class to persist data in the multiple datastores.
 ```
-<persistence-unit name="noAnnotationAddMongo">
-    <provider>com.impetus.kundera.KunderaPersistence</provider>
-    <class>com.impetus.kundera.tests.entities.PersonDetail</class>
+<persistence-unit name="noAnnotationAddCassandra">
+	 <provider>com.impetus.kundera.KunderaPersistence</provider>
+	 <class>com.impetus.kundera.tests.entities.PersonDetail</class>
+	 <exclude-unlisted-classes>true</exclude-unlisted-classes>
+	 <properties>
+	   <property name="kundera.nodes" value="localhost" />
+	   <property name="kundera.port" value="9160" />
+	   <property name="kundera.keyspace" value="KunderaTests" />
     ....
 </persistence-unit>
+
+<persistence-unit name="noAnnotationAddMongo">
+	<provider>com.impetus.kundera.KunderaPersistence</provider>
+	<class>com.impetus.kundera.tests.entities.PersonDetail</class>
+	<exclude-unlisted-classes>true</exclude-unlisted-classes>
+	<properties>
+	   <property name="kundera.nodes" value="localhost" />
+	   <property name="kundera.port" value="27017" />
+	   <property name="kundera.keyspace" value="KunderaTests" />
+	   <property name="kundera.dialect" value="mongodb" />
+ ....
+</persistence-unit>
+
 
 ```
 
@@ -78,7 +96,8 @@ Define specific entity class mapping within <class> tag explicitly in persistenc
 
 ### Benefits :
 - Same class can be used for persisting data over multiple data stores in different schema using Kundera.
-- The entity available for a Nosql datastore can also be used with Hiberante thus preventing the changes required in existing apps using Hiberante.
+- The entities used with Hiberante can also be used for a Nosql datastore using Kundera. This will enable easy integration for applications using more than one data store.
+- It will allow easy context switching of persistence units for same entity class.
 - Schema related parameters for an entity need not be replicated in every entity class.
 
 
