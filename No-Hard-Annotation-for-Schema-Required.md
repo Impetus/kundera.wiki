@@ -15,7 +15,7 @@ public class KunderaUser
     @Column(name = "USER_ID")
     private String userId;
 ```
-In the above model ,in case of polyglot persistence if an entity has to be used for different datastores it had to be replicated with details of its schema and persistence unit mentioned again. So in order to resolve this issue and adhere to JPA compliance specifications making hard annotation for schema in a class is made optional in Kundera
+In the above model ,in case of polyglot persistence if an entity has to be used for different datastores it had to be replicated with details of its schema and persistence unit mentioned again. So in order to resolve this issue and also adhere to JPA specifications making hard annotation for schema in a class is now made optional in Kundera
 
 ### Examples :
 
