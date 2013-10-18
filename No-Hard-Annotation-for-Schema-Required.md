@@ -95,8 +95,8 @@ Define entity class without any schema annotation in specific persistence-unit w
 
 
 ### Benefits :
-- Same class can be used for persisting data over multiple data stores in different schema using Kundera.
-- The entities used with Hiberante can also be used for a Nosql datastore using Kundera. This will enable easy integration for applications using more than one data store.
+- Same class can be used for persisting data over multiple data stores in different schema.
+- The existing applications using Hiberante can also integrate a Nosql datastore using Kundera without re writing the entities for same data.
 - It will allow easy context switching of persistence units for same entity class.
 - Schema related parameters for an entity need not be replicated in every entity class.
 
