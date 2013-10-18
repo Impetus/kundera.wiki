@@ -26,38 +26,9 @@ public class Transaction
     private Date transactionDt;
 ```
 
-Entities for use Concrete class :
-
-```
-@Entity
-@Table(name = "TRNX_CREDIT")
-public class CreditTransaction extends Transaction
-{
-
-    @Column
-    private Integer amount;
-
-    @Column
-    @Enumerated(EnumType.STRING)
-    private Status txStatus;
-```
-```
-@Entity
-public class DebitTransaction extends Transaction
-{
-
-    @Column
-    private Integer amount;
-
-    @Column
-    @Enumerated(EnumType.STRING)
-    private Status txStatus;
-```
 
 **Inheritance Strategy**:
-It can be implemnted in two ways :
- - Discriminator column :
- - Attribute Override
+
 ```
 @Entity
 @Table(name = "TRNX")
@@ -70,6 +41,66 @@ public class Transaction extends AbstractTransaction
     private String bankIdentifier;
 ```
 
+It can be implemented in two ways :
+ - Discriminator column 
+ - Attribute Override
+
+Sample Use Case :
+CreditTransaction :
+```
+@Entity
+@Table(name = "TRNX_CREDIT")
+@DiscriminatorValue(value = "CREDIT")
+@AttributeOverride(name="bankIdentifier",column= @Column(name="CREDIT_BANK_IDENT"))
+@IndexCollection(columns={@Index(name="bankIdentifier")})
+public class CreditTransaction extends Transaction
+{
+
+    @Column
+    private Integer amount;
+
+    @Column
+    @Enumerated(EnumType.STRING)
+    private Status txStatus;
+```
+Debit Transaction :
+```
+
+@Entity
+@DiscriminatorValue(value="DEBIT")
+
+@AttributeOverrides(value = { @AttributeOverride(name = "txId", column = @Column(name = "DEBIT_ID")),
+        @AttributeOverride(name = "bankIdentifier", column = @Column(name = "DEBIT_BANK_IDENT")),
+        @AttributeOverride(name = "transactionDt", column = @Column(name = "TX_DT")) })
+
+public class DebitTransaction extends Transaction
+{
+
+    @Column
+    private Integer amount;
+```
+Entity Transaction :
+
+```
+CreditTransaction creditTx = new CreditTransaction();
+        creditTx.setTxId("credit1");
+        creditTx.setTxStatus(Status.APPROVED);
+        creditTx.setBankIdentifier("sbi");
+        creditTx.setTransactionDt(new Date());
+        creditTx.setAmount(10);
+        em.persist(creditTx);
+
+        waitThread(wait);
+
+        DebitTransaction debitTx = new DebitTransaction();
+        debitTx.setTxId("debit1");
+        debitTx.setTxStatus(Status.PENDING);
+        debitTx.setTransactionDt(new Date());
+        debitTx.setBankIdentifier("sbi");
+        debitTx.setAmount(-10);
+        em.persist(debitTx);
+
+```
 No join table support enabled
 
 **Benefits **:
