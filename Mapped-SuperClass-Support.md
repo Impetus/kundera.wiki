@@ -8,7 +8,7 @@ In order to become a stronger JPA provider Kundera has also enabled support of M
 ### Examples:
 
 **Mapped SuperClass** :
-
+An example of the case of Mapped superclass being used as concrete class.
 ```
 @MappedSuperclass
 @Table(name = "TRNX")
@@ -26,8 +26,38 @@ public class Transaction
     private Date transactionDt;
 ```
 
-**Inheritance Strategy**:
+Entities for use Concrete class :
 
+```
+@Entity
+@Table(name = "TRNX_CREDIT")
+public class CreditTransaction extends Transaction
+{
+
+    @Column
+    private Integer amount;
+
+    @Column
+    @Enumerated(EnumType.STRING)
+    private Status txStatus;
+```
+```
+@Entity
+public class DebitTransaction extends Transaction
+{
+
+    @Column
+    private Integer amount;
+
+    @Column
+    @Enumerated(EnumType.STRING)
+    private Status txStatus;
+```
+
+**Inheritance Strategy**:
+It can be implemnted in two ways :
+ - Discriminator column :
+ - Attribute Override
 ```
 @Entity
 @Table(name = "TRNX")
@@ -42,4 +72,5 @@ public class Transaction extends AbstractTransaction
 
 No join table support enabled
 
-
+**Benefits **:
+This will enable usage 
