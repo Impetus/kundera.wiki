@@ -46,9 +46,11 @@ Define specific entity class mapping within <class> tag explicitly in persistenc
 </persistence-unit>
 ```
 
-**Entity with @Table annotation/without schema: **
+**Entity with @Table annotation/without schema **:
+
 Kundera will internally resolve schema and table name(Using kundera.keyspace property in persistence.xml), 
 The table name will be the one given with @Table Annotation.
+
 ```
 @Entity
 @Table(name = "person")
@@ -67,6 +69,7 @@ public class PersonDetail
     @Column(name = "last_name")
     private String lastName;
 ```
+
 **Existing entities with hardcoded @Table annotation will continue to work as previously.**
 
 ### Benefits :
