@@ -7,6 +7,7 @@ In order to become a stronger JPA provider and enable support of traditional nor
 
 ### Mapped SuperClass as concrete class :
 
+Sample Transaction use case
 ```
 @MappedSuperclass
 @Table(name = "TRNX")
@@ -23,10 +24,46 @@ public class Transaction
     @Column
     private Date transactionDt;
 ```
+CreditTransaction :
 
+```
+@Entity
+@Table(name = "TRNX_CREDIT")
+@IndexCollection(columns={@Index(name="bankIdentifier")})
+public class CreditTransaction extends Transaction
+{
+
+    @Column
+    private Integer amount;
+
+    @Column
+    @Enumerated(EnumType.STRING)
+    private Status txStatus;
+```
+
+DebitTransaction :
+
+```
+@Entity
+@DiscriminatorValue(value="DEBIT")
+@IndexCollection(columns={@Index(name="bankIdentifier")})
+public class DebitTransaction extends Transaction
+{
+
+    @Column
+    private Integer amount;
+
+    @Column
+    @Enumerated(EnumType.STRING)
+    private Status txStatus;
+```
 
 ### Inheritance Strategy:
+It can be implemented in two ways :
+ - Discriminator column 
+ - Attribute Override
 
+Sample Transaction Use Case :
 ```
 @Entity
 @Table(name = "TRNX")
@@ -39,11 +76,8 @@ public class Transaction extends AbstractTransaction
     private String bankIdentifier;
 ```
 
-It can be implemented in two ways :
- - Discriminator column 
- - Attribute Override
 
-Sample Use Case :
+
 CreditTransaction :
 ```
 @Entity
@@ -77,6 +111,8 @@ public class DebitTransaction extends Transaction
     @Column
     private Integer amount;
 ```
+
+
 Entity Transaction :
 
 ```
