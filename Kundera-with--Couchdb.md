@@ -2,15 +2,10 @@
 
 ***
 
-[Redis](http://redis.io/) is an open-source, networked, in-memory, key-value data store. Redis provides support for following data types:
-* String
-* List of string
-* Set of string
-* Sorted set of string
-* HashSet of string
 
-## JPA Way
-As a JPA provider, Kundera provides support for Redis. It allows to perform CRUD and query operation over Redis in jpa way. Let's look into how to use Kundera over Redis as database.
+
+## Support
+As a JPA provider, Kundera provides support for Couchdb. It allows to perform CRUD and query operation over Couchdb in jpa way. Let's look into how to use Kundera over Couchdb as database.
 
 * **Entity**
 ```
@@ -61,44 +56,22 @@ public class PersonCouchDB
 
 ### CRUD
 
-```
-
-       EntityManagerFactory emf = Persistence.createEntityManagerFactory("couchdb_pu");
-        EntityManager em = emf.createEntityManager();
-     
-        //create object. 
-        final String originalName = "kunldeep";
-        PersonRedis object = new PersonCouchDB();
+````
+final String nodeId = "node1";
+        final String originalName = "vivek";
+        PersonCouchDB object = new PersonCouchDB();
         object.setAge(32);
         object.setPersonId(ROW_KEY);
         object.setPersonName(originalName);
+        object.setDay(Day.TUESDAY);
+        object.setMonth(Month.JAN);
 
-        em.persist(object); // persist object.
-        PersonRedis result = (PersonRedis) em.find(PersonRedis.class, ROW_KEY);
+        Node node = new Node(nodeId, PersonCouchDB.class, new TransientState(), null, ROW_KEY);
+        node.setData(object);
+        client.persist(node);
 
-```
-### Query
-* **Find by key**
-```
-       EntityManagerFactory emf = Persistence.createEntityManagerFactory("redis_pu");
-        EntityManager em = emf.createEntityManager();
+        PersonCouchDB result = (PersonCouchDB) client.find(PersonCouchDB.class, ROW_KEY);
 
-        // find by key.
-        String findById = "Select p from PersonRedis p where p.personId=:personId";
-        Query query = em.createQuery(findById);
-        query.setParameter("personId", ROW_KEY);
-        results = query.getResultList();
-```
-* **Find by key and now row key**
-```
- // Find by key and now row key
-       EntityManagerFactory emf = Persistence.createEntityManagerFactory("redis_pu");
-        EntityManager em = emf.createEntityManager();
-
-        String findByAge = "Select p from PersonRedis p where p.age=:age";
-        Query query = em.createQuery(findByAge);
-        query.setParameter("age", 32);
-        results = query.getResultList();
 ```
 
 * **Between clause**
@@ -111,9 +84,9 @@ public class PersonCouchDB
 
         results = query.getResultList();
 ```
-* Please refer [RedisQueryTest](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-redis/src/test/java/com/impetus/client/RedisQueryTest.java) for more details over JPA query support.
+* Please refer [CouchDBQueryTest](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-couchdb/src/test/java/com/impetus/client/couchdb/query)for more details over JPA query support.
 
-**_You may also refer [junits](https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-redis/src/test/java/com/impetus/client) for more examples._**
+**_You may also refer [junits](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-couchdb/src/test/java/com/impetus/client/couchdb) for more examples._**
 
 ### Under the hood
 Kundera relies on Hashset for storing entity and builds inverted indexes of non key fields and store them as sorted set to provide JPQL support over non key fields.
