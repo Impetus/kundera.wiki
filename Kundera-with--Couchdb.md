@@ -1,5 +1,7 @@
 ### Couchdb
 
+[Couchdb](http://couchdb.apache.org/) is an open source database that enables easy access data over web. CouchDB uses JavaScript Object Notation (JSON) for data storage, a lightweight format based on a subset of JavaScript syntax.
+
 ***
 
 
