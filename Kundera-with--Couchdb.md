@@ -73,16 +73,30 @@ final String nodeId = "node1";
         PersonCouchDB result = (PersonCouchDB) client.find(PersonCouchDB.class, ROW_KEY);
 
 ```
+```
+// Find by key and now row key
+        String findByIdAndAge = "Select p from PersonCouchDB p where p.personId=:personId AND p.age=:age";
+        query = em.createQuery(findByIdAndAge);
+        query.setParameter("personId", ROW_KEY);
+        query.setParameter("age", 32);
+```
+
+* **Range**
+```
+ // Find by greater than and less than clause over non row key
+        String findAgeByGTELTEClause = "Select p from PersonCouchDB p where p.age <=:max AND p.age>=:min";
+        query = em.createQuery(findAgeByGTELTEClause);
+        query.setParameter("min", 32);
+        query.setParameter("max", 35);
+```
 
 * **Between clause**
 ```
- // Between clause over rowkey
-        String findIdByBetween = "Select p from PersonRedis p where p.personId between :min AND :max";
-        query = em.createQuery(findIdByBetween);
-        query.setParameter("min", ROW_KEY);
-        query.setParameter("max", ROW_KEY + 1);
-
-        results = query.getResultList();
+ // find by between over non rowkey
+        String findAgeByBetween = "Select p from PersonCouchDB p where p.age between :min AND :max";
+        query = em.createQuery(findAgeByBetween);
+        query.setParameter("min", 32);
+        query.setParameter("max", 35);
 ```
 * Please refer [CouchDBQueryTest](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-couchdb/src/test/java/com/impetus/client/couchdb/query)for more details over JPA query support.
 
