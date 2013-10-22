@@ -1,6 +1,6 @@
 ### Couchdb
 
-[Couchdb](http://couchdb.apache.org/) is an open source database that enables easy access of data over web. CouchDB uses JavaScript Object Notation (JSON) for data storage, a lightweight format based on a subset of JavaScript syntax. Its download and installation instructions are available at its [site](http://couchdb.apache.org/).
+[Couchdb](http://couchdb.apache.org/) is an open source database that enables easy access of data over web. It uses JavaScript Object Notation (JSON) for data storage, a lightweight format based on a subset of JavaScript syntax. Couchdb can be easily downloaded and installed with help of instructions available at its [site](http://couchdb.apache.org/).
 
 ## Support
 Being a JPA provider, Kundera provides support for Couchdb. It allows to perform CRUD and query operation over Couchdb in jpa way. Let's look into how to use Kundera over Couchdb as database.
