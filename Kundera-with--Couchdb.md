@@ -101,3 +101,5 @@ query.setParameter("max", 35);
 **_You may also refer [junits](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-couchdb/src/test/java/com/impetus/client/couchdb) for more examples._**
 
 ### To-do
+* Enable SELECT query on a particular column
+* Nested AND clause support
