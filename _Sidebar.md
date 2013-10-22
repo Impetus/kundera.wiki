@@ -21,6 +21,8 @@
      * [[Geospatial Persistence and Queries]]
      * [[Graph Database Support]]
      * [Composite Keys](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera)<br/>
+     * [No hard annotation for schema](https://github.com/impetus-opensource/Kundera/wiki/No-Hard-Annotation-for-Schema-Required)<br/>
+     * [Support for Mapped superclass](https://github.com/impetus-opensource/Kundera/wiki/Mapped-SuperClass-Support)<br/>
 * **Configuration**
      * [[Common Configuration]]
      * [[Data store Specific Configuration]]
