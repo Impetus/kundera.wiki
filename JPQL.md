@@ -10,10 +10,12 @@ Below table lists different JPA query language constructs and whether they are s
 <td align="center"><b>Redis</b></td>
 <td align="center"><b>OracleNoSQL</b></td>
 <td align="center"><b>RDBMS</b></td>
+<td align="center"><b>Couchdb</b></td>
 </tr>
 
 <tr>
 <td align="center">SELECT</td>
+<td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
@@ -32,10 +34,12 @@ Below table lists different JPA query language constructs and whether they are s
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
 </tr>
 
 <tr>
 <td align="center">DELETE</td>
+<td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
@@ -54,10 +58,12 @@ Below table lists different JPA query language constructs and whether they are s
 <td align="center">X</td>
 <td align="center">X</td>
 <td align="center">&#10004;</td>
+<td align="center">X</td>
 </tr>
 
 <tr>
 <td align="center">AND</td>
+<td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
@@ -76,10 +82,12 @@ Below table lists different JPA query language constructs and whether they are s
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
+<td align="center">X</td>
 </tr>
 
 <tr>
 <td align="center">BETWEEN</td>
+<td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
@@ -98,11 +106,13 @@ Below table lists different JPA query language constructs and whether they are s
 <td align="center">X</td>
 <td align="center">X</td>
 <td align="center">&#10004;</td>
+<td align="center">X</td>
 </tr>
 
 
 <tr>
 <td align="center">IN</td>
+<td align="center">X</td>
 <td align="center">X</td>
 <td align="center">X</td>
 <td align="center">X</td>
@@ -121,10 +131,12 @@ Below table lists different JPA query language constructs and whether they are s
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
 </tr>
 
 <tr>
 <td align="center">&gt;</td>
+<td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
@@ -143,6 +155,7 @@ Below table lists different JPA query language constructs and whether they are s
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
+<td align="center">X</td>
 </tr>
 
 <tr>
@@ -154,10 +167,12 @@ Below table lists different JPA query language constructs and whether they are s
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
+<td align="center">&#10004;</td>
 </tr>
 
 <tr>
 <td align="center">&lt;=</td>
+<td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
 <td align="center">&#10004;</td>
