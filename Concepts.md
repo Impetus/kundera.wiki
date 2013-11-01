@@ -1,6 +1,5 @@
 ## Basic Rules
 * Entity classes must be annotated with  @Entity
-* Schema name should be in the format [Schema Name]@[Persistence Unit Name] if your entity is going to be stored in NoSQL datastores. However, for entities going to be stored in relational database you just specify schema name. 
 * Entity and embeddable classes must have a default no-argument constructor.
 * Each entity must have a field annotated with @Id. This will be persisted as row key.
 * There must be 1 and only 1 @Id per entity.
