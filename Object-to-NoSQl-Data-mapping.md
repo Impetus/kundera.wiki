@@ -42,6 +42,7 @@ public class User
 
 **Relation Mapping in Kundera and Cassandra :**
 
+An Employee entity to be persisted in cassandra using Kundera
 ```
 @Entity
 public class EmployeeInfo
@@ -63,22 +64,12 @@ Cassandra Equivalent :
 CREATE TABLE "EmployeeInfo" (
   key bigint PRIMARY KEY,
   address_id bigint
-) WITH COMPACT STORAGE AND
-  bloom_filter_fp_chance=0.010000 AND
-  caching='KEYS_ONLY' AND
-  comment='' AND
-  dclocal_read_repair_chance=0.000000 AND
-  gc_grace_seconds=864000 AND
-  read_repair_chance=0.100000 AND
-  replicate_on_write='true' AND
-  populate_io_cache_on_flush='false' AND
-  compaction={'class': 'SizeTieredCompactionStrategy'} AND
-  compression={'sstable_compression': 'SnappyCompressor'};
+) ;
 
 CREATE INDEX EmployeeInfo_address_id_idx ON "EmployeeInfo" (address_id);
 
 ```
-
+Employee's address entity to be persisted in cassandra using Kundera
 ```
 @Entity
 public class EmployeeAddress
@@ -99,29 +90,19 @@ Cassandra Equivalent :
 CREATE TABLE "EmployeeAddress" (
   key bigint PRIMARY KEY,
   street text
-) WITH COMPACT STORAGE AND
-  bloom_filter_fp_chance=0.010000 AND
-  caching='KEYS_ONLY' AND
-  comment='' AND
-  dclocal_read_repair_chance=0.000000 AND
-  gc_grace_seconds=864000 AND
-  read_repair_chance=0.100000 AND
-  replicate_on_write='true' AND
-  populate_io_cache_on_flush='false' AND
-  compaction={'class': 'SizeTieredCompactionStrategy'} AND
-  compression={'sstable_compression': 'SnappyCompressor'};
+) ;
 
 ```
 
-**Using Kundera :**
+**Persisting the data using Kundera :**
 
 ```
  EntityManager em = emf.createEntityManager();
-        EmployeeInfo emp_info = new EmployeeInfo();
-        EmployeeAddress address_info = new EmployeeAddress();
-        address_info.setStreet("street");
-        emp_info.setAddress(address_info);
-        em.persist(emp_info);
+ EmployeeInfo emp_info = new EmployeeInfo();
+ EmployeeAddress address_info = new EmployeeAddress();
+ address_info.setStreet("street");
+ emp_info.setAddress(address_info);
+ em.persist(emp_info);
 ```
 
 **Stored In Cassandra :**
