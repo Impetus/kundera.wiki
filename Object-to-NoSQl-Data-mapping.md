@@ -35,43 +35,6 @@ public class User
     
     @Column(name="city")
     private String city;    
-
-    public User()
-    {
-    }
-
-    public String getUserId()
-    {
-        return userId;
-    }
-    public void setUserId(String userId)
-    {
-        this.userId = userId;
-    }
-    public String getFirstName()
-    {
-        return firstName;
-    }
-    public void setFirstName(String firstName)
-    {
-        this.firstName = firstName;
-    }
-    public String getLastName()
-    {
-        return lastName;
-    }
-    public void setLastName(String lastName)
-    {
-        this.lastName = lastName;
-    }
-    public String getCity()
-    {
-        return city;
-    }
-    public void setCity(String city)
-    {
-        this.city = city;
-    } 
 }
 ```
 
@@ -79,3 +42,33 @@ public class User
 
 **Relation Mapping in Kundera and Cassandra :**
 
+```
+@Entity
+public class EmployeeInfo
+{
+    @Id
+    @Column(name = "UserID")
+    @TableGenerator(name = "id_gen", allocationSize = 1, initialValue = 1)
+    @GeneratedValue(generator = "id_gen", strategy = GenerationType.TABLE)
+    private Long userid;
+    
+    @ManyToOne(cascade = CascadeType.ALL, fetch = FetchType.LAZY)
+    @JoinColumn(name = "address_id")
+    private EmployeeAddress address;
+
+```
+
+```
+@Entity
+public class EmployeeAddress
+{
+
+    @Id
+    @Column(name = "RegionID")
+    @TableGenerator(name = "id_gen", allocationSize = 1, initialValue = 1)
+    @GeneratedValue(generator = "id_gen", strategy = GenerationType.TABLE)
+    private Long address;
+    
+    @Column(name="street")
+    private String street;
+```
