@@ -123,6 +123,7 @@ select * from "EmployeeAddress";
 ```
 
 **What goes behind?**
+
 When you call persist on an employee object :
 ```
 em.persist(emp_info);
