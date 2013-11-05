@@ -105,7 +105,7 @@ CREATE TABLE "EmployeeAddress" (
  em.persist(emp_info);
 ```
 
-**Stored In Cassandra :**
+**Objects stored in Cassandra :**
 
 select * from "EmployeeInfo";
 ```
@@ -123,3 +123,8 @@ select * from "EmployeeAddress";
 ```
 
 **What goes behind?**
+When you call persist on an employee object :
+```
+em.persist(emp_info);
+```
+![Flow Diagram](images/cassandra_kundera.png)
