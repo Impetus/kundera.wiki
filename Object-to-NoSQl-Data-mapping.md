@@ -112,3 +112,33 @@ CREATE TABLE "EmployeeAddress" (
   compression={'sstable_compression': 'SnappyCompressor'};
 
 ```
+
+**Using Kundera :**
+
+```
+ EntityManager em = emf.createEntityManager();
+        EmployeeInfo emp_info = new EmployeeInfo();
+        EmployeeAddress address_info = new EmployeeAddress();
+        address_info.setStreet("street");
+        emp_info.setAddress(address_info);
+        em.persist(emp_info);
+```
+
+**Stored In Cassandra :**
+
+select * from "EmployeeInfo";
+```
+ key | address_id
+-----+------------
+   1 |          1
+```
+
+select * from "EmployeeAddress";
+```
+ key | street
+-----+-----------
+   1 | newStreet
+
+```
+
+**What goes behind?**
