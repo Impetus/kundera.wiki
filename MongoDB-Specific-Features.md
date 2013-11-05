@@ -42,6 +42,9 @@ You can configure socket timeout (in millisecond) for time period in MongoDB XML
 </clientProperties>
 ```
 
+For a detailed list of property settings available with MongoDb (supported by Kundera ) please refer to :
+https://github.com/impetus-opensource/Kundera/blob/9f7cd186965704d50c01f9c84fc166ff295d9fd5/src/kundera-mongo/src/main/java/com/impetus/client/mongodb/MongoDBConstants.java
+
 [<<< Back to Datastore Specific Configuration](https://github.com/impetus-opensource/Kundera/wiki/Data-store-Specific-Configuration)
 
 [[Home]]

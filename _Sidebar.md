@@ -21,6 +21,8 @@
      * [[Geospatial Persistence and Queries]]
      * [[Graph Database Support]]
      * [Composite Keys](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera)<br/>
+     * [No hard annotation for schema](https://github.com/impetus-opensource/Kundera/wiki/No-Hard-Annotation-for-Schema-Required)<br/>
+     * [Support for Mapped superclass](https://github.com/impetus-opensource/Kundera/wiki/Mapped-SuperClass-Support)<br/>
 * **Configuration**
      * [[Common Configuration]]
      * [[Data store Specific Configuration]]
@@ -29,6 +31,7 @@
           * [MongoDB](https://github.com/impetus-opensource/Kundera/wiki/MongoDB-Specific-Features)
           * [Neo4j] (https://github.com/impetus-opensource/Kundera/wiki/Neo4J-Specific-Configuration)<br/>
 * [Kundera with OracleNoSQL] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL)<br/>
+* [Kundera with Couchdb] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-with--Couchdb)<br/>
 * [Extend Kundera](https://github.com/impetus-opensource/Kundera/wiki/Kundera%27s-Client-Extension-Framework)<br/>
 * [[Sample Codes and Examples]]<br/>
 * [Blogs and Articles] (https://github.com/impetus-opensource/Kundera/wiki/Blogs--and-Articles)<br/>
@@ -37,3 +40,4 @@
 * [[FAQ]]<br/>
 * [Production deployments](https://github.com/impetus-opensource/Kundera/wiki/Kundera-in-Production-Deployments)
 * [Feedback](https://github.com/impetus-opensource/Kundera/wiki/Feedback)
+
