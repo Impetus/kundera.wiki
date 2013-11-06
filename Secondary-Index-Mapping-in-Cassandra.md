@@ -67,26 +67,21 @@ These indexes can be used to query via Kundera. e.g.
 
 ```
  // Select query.
-        List<Property> entityWithClauses = em.createQuery(
+ List<Property> entityWithClauses = em.createQuery(
                 "select t from Property t where t.income=1233").getResultList();
        
-        entityWithClauses = em.createQuery("select t from Property t where t.likedBy=kk").getResultList();
+ entityWithClauses = em.createQuery("select t from Property t where t.likedBy=kk").getResultList();
        
-
-        entityWithClauses = em.createQuery("select t from Property t where t.dateSet=dateSet").getResultList();
+ entityWithClauses = em.createQuery("select t from Property t where t.dateSet=dateSet").getResultList();
        
-
-        entityWithClauses = em.createQuery("select t from Property t where t.settlementDate=12/12/12")
+ entityWithClauses = em.createQuery("select t from Property t where t.settlementDate=12/12/12")
                 .getResultList();
-       
 
-        entityWithClauses = em.createQuery("select t from Property t where t.or=or").getResultList();
+ entityWithClauses = em.createQuery("select t from Property t where t.or=or").getResultList();
       
-
-        entityWithClauses = em.createQuery("select t from Property t where t.between=between").getResultList();
+ entityWithClauses = em.createQuery("select t from Property t where t.between=between").getResultList();
       
-
-        entityWithClauses = em.createQuery("select t from Property t where t.and=and").getResultList();
+ entityWithClauses = em.createQuery("select t from Property t where t.and=and").getResultList();
       
 ```
 
