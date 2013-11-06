@@ -1,4 +1,3 @@
-
 Cassandra provides support of [composite key](http://www.datastax.com/docs/1.1/ddl/column_family#composite-columns) via CQL3.0. To use Kundera with composite key support over Cassandra, we need to make sure order of fields defined in embeddable entity(e.g. CompoundKey) should be same as while creating column family script. For example:
 ```
 CREATE TABLE users (
@@ -18,4 +17,34 @@ public class CassandraCompoundKey
     @Column private String user_id,;             ====> {partition key}
     @Column private String first_name;           ====> {cluster/remaining key}
 
+```
+
+```
+CREATE TABLE "CompositeUserAssociation" (
+  "userId" text,
+  "tweetId" int,
+  "timeLineId" uuid,
+  age int,
+  first_name text,
+  last_name text,
+  "tweetBody" text,
+  "tweetDate" timestamp,
+  "userInfo_id" text,
+  PRIMARY KEY ("userId", "tweetId", "timeLineId")
+) ;
+
+```
+```
+CREATE TABLE "UserInfo" (
+  key text PRIMARY KEY,
+  age int,
+  first_name text,
+  last_name text
+) ;
+
+CREATE INDEX UserInfo_age_idx ON "UserInfo" (age);
+
+CREATE INDEX UserInfo_first_name_idx ON "UserInfo" (first_name);
+
+CREATE INDEX UserInfo_last_name_idx ON "UserInfo" (last_name);
 ```
