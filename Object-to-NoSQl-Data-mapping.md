@@ -48,7 +48,7 @@ CREATE TABLE "User" (
 ```
 Kundera facilitates using some of the key features of Cassandra with utmost ease. A brief explanation for the same can be found at the respective links below.
 
-* [Composite/Compound key ](https://github.com/impetus-opensource/Kundera/wiki/Composite--Compound-key-in-Cassandra):
+* [Composite/Compound key ](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera):
 
 * [Secondary Indexes](https://github.com/impetus-opensource/Kundera/wiki/Secondary-Index-Mapping-in-Cassandra)
 
@@ -58,10 +58,10 @@ Kundera facilitates using some of the key features of Cassandra with utmost ease
 
 
 
-**What goes behind?**
+**Under the hood**
 
 When you call persist on an object :
 ```
 em.persist(object);
 ```
-![Flow Diagram](images/cassandra_kundera.png)
+For details of flow of how Kundera persist an object please see details here.[here](https://github.com/impetus-opensource/Kundera/wiki/Architecture)
