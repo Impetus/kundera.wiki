@@ -70,12 +70,7 @@ public class ProfessionalDetailCassandra
 Cassandra Equivalent :
 
 ```
-CREATE TABLE "USER" (
-  key text,
-  column1 text,
-  value blob,
-  PRIMARY KEY (key, column1)
-) ;
+create column family USER;
 ```
 
 **Persist an entity using Kundera :**
