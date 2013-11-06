@@ -94,12 +94,41 @@ user1.setProfessionalDetail(new ProfessionalDetailCassandra(1234567, "Labs", fal
                         .parseLong("13440790653333")).getTime()), new BigInteger("123456789"),
                 new BigDecimal(123456789), cal));
 
+
 em.persist(user1);
 ```
 
 **Data Stored in cassandra :**
 
 ```
+RowKey: 0001
+=> (super_column=PREFERENCE_ID,
+     (name=PREFERENCE_ID, value=5031, timestamp=1383739136764))
+
+=> (super_column=professionalDetail,
+     (name=ACCUMULATED_WEALTH, value=00000000075bcd15, timestamp=1383739136757)
+     (name=AGE, value=0000001f, timestamp=1383739136757)
+     (name=ANNIVERSARY, value=00000c396d8d6995, timestamp=1383739136757)
+     (name=BIRTH_DAY, value=00000138f15ae077, timestamp=1383739136757)
+     (name=BIRTH_TIME, value=00000138f15ae4ce, timestamp=1383739136757)
+     (name=COMPLIANCE, value=41200000, timestamp=1383739136757)
+     (name=DEPARTMENT_NAME, value=4c616273, timestamp=1383739136757)
+     (name=DIGITAL_SIGNATURE, value=0800000000000000, timestamp=1383739136757)
+     (name=ENROLMENT_DATE, value=00000138f15af2b5, timestamp=1383739136757)
+     (name=ENROLMENT_TIME, value=00000138f15af9e7, timestamp=1383739136757)
+     (name=GRADE, value=0043, timestamp=1383739136757)
+     (name=GRADUATION_DAY, value=00000138f15afa81, timestamp=1383739136757)
+     (name=HEIGHT, value=406463d70a3d70a4, timestamp=1383739136757)
+     (name=IS_EXCEPTIONAL, value=00, timestamp=1383739136757)
+     (name=JOB_ATTEMPTS, value=075bcd15, timestamp=1383739136757)
+     (name=JOINING_DATE_TIME, value=00000138f15affb1, timestamp=1383739136757)
+     (name=MONTHLY_SALARY, value=3fce04dd10e38f48, timestamp=1383739136757)
+     (name=PROFESSION_ID, value=000000000012d687, timestamp=1383739136757)
+     (name=RATING, value=0005, timestamp=1383739136757)
+     (name=UNIQUE_ID, value=0000034e3a5d44df, timestamp=1383739136757)
+     (name=YEARS_SPENT, value=00000002, timestamp=1383739136757))
+
+
 ```
 
 
