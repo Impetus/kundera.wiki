@@ -66,4 +66,4 @@ When you call persist on an object :
 ```
 em.persist(object);
 ```
-You may also refer [architecture](https://github.com/impetus-opensource/Kundera/wiki/Architecture) of Kundera for further details.
+You may refer [architecture](https://github.com/impetus-opensource/Kundera/wiki/Architecture) of Kundera for further details.
