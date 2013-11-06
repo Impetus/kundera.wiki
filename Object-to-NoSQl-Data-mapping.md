@@ -1,7 +1,7 @@
 ### Data Storage in different datastores :
 
-Different NoSQL datastores have different ways of storing data which may be in form of key-value pairs, columnfamilies, document objects or graphs. The main purpose of storing data in any of this manner is to achieve better performance ,scalability and simplicity in design.
-But in order to perform operations on data stored in any such fashion and leverage the benefits of a "NoSQL" database there has to be a solution which allows you to interact with that data in same old familiar way. Kundera enables you to play with such data by using specifications of JPA in same old way thus leveraging the features of these datastores with minimal learning.
+Different NoSQL datastores have different ways of storing data which may be in form of key-value pairs, columnfamilies, document objects or graphs. The main purpose of storing data in any of these datastores is to achieve simplicity in design, better performance and scalability.
+But in order to manipulate data stored in "NoSQL" fashion and leverage its benefits there has to be a solution which allows you to interact with that data in familiar way as was done with traditional databases. Kundera enables you to play with data  stored in NoSQL databases in same old way by using specifications of JPA and thus enabling you to use the features of these datastores with minimal learning.
 
 ### Objects in Kundera : 
 
@@ -52,7 +52,7 @@ Kundera facilitates using some of the key features of Cassandra with utmost ease
 
 * [Secondary Indexes](https://github.com/impetus-opensource/Kundera/wiki/Secondary-Index-Mapping-in-Cassandra)
 
-* [Embedding as Super Column](https://github.com/impetus-opensource/Kundera/wiki/Embedding-as-super-columns-in-Cassandra)
+* [Embed as Super Column](https://github.com/impetus-opensource/Kundera/wiki/Embed-as-super-columns-in-Cassandra)
 
 * [Native CQL3 to Object Mapping](https://github.com/impetus-opensource/Kundera/wiki/Native-CQL3-to-object-mapping)
 
