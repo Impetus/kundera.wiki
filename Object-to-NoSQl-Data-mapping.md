@@ -52,7 +52,7 @@ Kundera facilitates using some of the key features of Cassandra with utmost ease
 
 * [Secondary Indexes](https://github.com/impetus-opensource/Kundera/wiki/Secondary-Index-Mapping-in-Cassandra)
 
-* [Embedded as Super Column](https://github.com/impetus-opensource/Kundera/wiki/Embedded-as-super-columns-in-Cassandra)
+* [Embedded Super Columns](https://github.com/impetus-opensource/Kundera/wiki/Embedded-super-columns-in-Cassandra)
 
 * [Native CQL3 to Object Mapping](https://github.com/impetus-opensource/Kundera/wiki/Native-CQL3-to-object-mapping)
 
