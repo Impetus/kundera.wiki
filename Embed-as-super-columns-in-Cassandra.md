@@ -2,7 +2,7 @@
 
 In order to add more dimensions to traditional key value (row -column) model of Cassandra, you can create further sub-columns in a column. This can be done by embedding super columns and columns in Cassandra.
 
-A sample of how this can be achieved using Kundera.
+A of how this can be achieved using Kundera.
 
 ```
 @Entity
@@ -95,11 +95,3 @@ CREATE TABLE "USER" (
 ) ;
 ```
 
-```
-CREATE TABLE "USER_INVRTD_IDX" (
-  key text,
-  column1 blob,
-  value blob,
-  PRIMARY KEY (key, column1)
-) ;
-```
