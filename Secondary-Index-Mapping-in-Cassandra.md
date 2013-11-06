@@ -2,6 +2,12 @@
 
 Cassandra supports [secondary indexes](http://www.datastax.com/docs/0.7/data_model/secondary_indexes) of the type KEYS (similar to a hash index). Secondary indexes can be used for querying and applying filters on columns other than primary indexes.
 
+Secondary indexes can be created using Cassandra only if "ddl.auto.prepare" property is set to true.
+
+```
+<property name="kundera.ddl.auto.prepare" value="create" />
+```
+
 
 ```
 @Entity
@@ -63,7 +69,7 @@ CREATE INDEX property_settlementDate_idx ON property ("settlementDate");
 
 ```
 
-These indexes can be used to query via Kundera. e.g. 
+These indexes can be queried using Kundera in the following manner :
 
 ```
  // Select query.
