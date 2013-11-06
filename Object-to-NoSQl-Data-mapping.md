@@ -8,9 +8,9 @@ Kundera is a ORM tool for NoSQL databases. It is a JPA compliant object mapping 
 ### How Kundera Maps objects with data in Cassandra ?
 Kundera maps data in cassandra or any other datastore seamlessly.
 
-**Entity to Table Mapping :**
-Each table has an equivalent entity.
-Columns map to the attributes.
+**Entity to Table Mapping **:
+
+Each table has an equivalent entity and each column maps to an attribute of an entity.
 e.g.
 
 ```
