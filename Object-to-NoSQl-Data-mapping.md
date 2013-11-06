@@ -11,11 +11,11 @@ Kundera is a ORM tool for NoSQL databases. It is a JPA compliant object mapping 
 ### Kundera => Cassandra Data Model
 Kundera maps data in Cassandra or any other datastore seamlessly.
 
-Keyspace to be created in Cassandra is specified in persistence.xml
+* Keyspace to be created in Cassandra is specified in persistence.xml
 ```
 <property name="kundera.keyspace" value="KunderaExamples"/>
 ```
-As per JPA specifications,  Entity maps to a table and its attributes to columns.
+* As per JPA specifications,  Entity maps to a table and its attributes to columns.
 
 e.g.
 
@@ -51,7 +51,7 @@ CREATE TABLE "User" (
 ```
 Kundera facilitates using key features of Cassandra with utmost ease. A brief explanation for the same can be found at the respective links below:
 
-* Composite/Compound key - Please refer [here](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera)
+* Composite/Compound key (Please refer [here](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera))
 
 * [Secondary Indexes](https://github.com/impetus-opensource/Kundera/wiki/Secondary-Index-Mapping-in-Cassandra)
 
@@ -67,4 +67,4 @@ When you call persist on an object :
 ```
 em.persist(object);
 ```
-You may also refer architecture(https://github.com/impetus-opensource/Kundera/wiki/Architecture) of Kundera for further details.
+You may also refer [architecture](https://github.com/impetus-opensource/Kundera/wiki/Architecture) of Kundera for further details.
