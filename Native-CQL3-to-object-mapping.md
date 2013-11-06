@@ -1,7 +1,7 @@
 ### Introduction :
-CQL (Cassandra Query language) is a standard way of manipulation data stored in Cassandra  which is very much similar to that SQL with some basic differences and constraints of a non relational database.
+CQL (Cassandra Query language) is a standard way of manipulating data stored in Cassandra  which is very much similar to SQL with some basic differences and constraints of a non relational and relational database.
 
-With constant changes being made in Cassandra we are devising the better and more optimum ways to facilitate leveraging its features in best possible manner using Kundera. However , you can query data objects in Cassandra using CQL3 native queries via Kundera.
+With constant changes being made in Cassandra we are devising better and more optimum ways to facilitate leveraging its features in best possible manner using Kundera. However , you can query data objects in Cassandra using CQL3 native queries via Kundera.
 
 **Set CQL version 3:**
 ```
