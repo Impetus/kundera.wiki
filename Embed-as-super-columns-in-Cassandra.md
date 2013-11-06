@@ -1,6 +1,6 @@
 ### Introduction
 
-In order to add more dimensions to traditional key value (row -column) traditional model of Cassandra, you can create further sub-columns in a column. This can be done by embedding super columns and columns in Cassandra.
+In order to add more dimensions to traditional key value (row -column) model of Cassandra, you can create further sub-columns in a column. This can be done by embedding super columns and columns in Cassandra.
 
 A sample of how this can be achieved using Kundera.
 
