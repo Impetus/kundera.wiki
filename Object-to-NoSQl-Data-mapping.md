@@ -4,6 +4,9 @@ Kundera is a ORM tool for NoSQL databases. It is a JPA compliant object mapping 
 
 ### Data Storage in different datastores :
 
+Different NoSQL datastores have different ways of storing data which may be in form of key-value pairs, columnfamilies, document objects or graphs. The main purpose of storing data in any of this manner is to achieve better performance ,scalability and simplicity in design.
+But in order to perform operations on data stored in any such fashion and leverage the benefits of a "NoSQL" database there has to be a solution which allows you to interact with that data in same old familiar way. Kundera is a tool that enables you to play with such data by learning minimal about it and using same old specifications of JPA.
+
 ### Cassandra : 
 ### How Kundera Maps objects with data in Cassandra ?
 Kundera maps data in cassandra or any other datastore seamlessly.
@@ -31,15 +34,23 @@ public class User
     @Column(name="last_name")
     private String lastName;
     
-    @Column(name="city")
-    private String city;    
+   
 }
+```
+
+Equivalent in Cassandra :
+```
+CREATE TABLE "User" (
+  key text PRIMARY KEY,
+  first_name text,
+  last_name text
+) ;
 ```
 Kundera facilitates using some of the key features of Cassandra with utmost ease. A brief explanation for the same can be found at the respective links below.
 
-* [Composite/Compound key in Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Composite--Compound-key-in-Cassandra):
+* [Composite/Compound key ](https://github.com/impetus-opensource/Kundera/wiki/Composite--Compound-key-in-Cassandra):
 
-* [Secondary Indexes in Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Secondary-Index-Mapping-in-Cassandra)
+* [Secondary Indexes](https://github.com/impetus-opensource/Kundera/wiki/Secondary-Index-Mapping-in-Cassandra)
 
 * [Embedding as Super Column](https://github.com/impetus-opensource/Kundera/wiki/Embedding-as-super-columns-in-Cassandra)
 
@@ -49,8 +60,8 @@ Kundera facilitates using some of the key features of Cassandra with utmost ease
 
 **What goes behind?**
 
-When you call persist on an employee object :
+When you call persist on an object :
 ```
-em.persist(emp_info);
+em.persist(object);
 ```
 ![Flow Diagram](images/cassandra_kundera.png)
