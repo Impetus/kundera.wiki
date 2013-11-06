@@ -3,17 +3,20 @@
 Different NoSQL datastores have different ways of storing data which may be in form of key-value pairs, columnfamilies, document objects or graphs. The main purpose of storing data in any of these datastores is to achieve simplicity in design, better performance and scalability.
 But in order to manipulate data stored in "NoSQL" fashion and leverage its benefits there has to be a solution which allows you to interact with that data in familiar way as was done with traditional databases. Kundera enables you to play with data  stored in NoSQL databases in same old way by using specifications of JPA and thus enabling you to use the features of these datastores with minimal learning.
 
-### Objects in Kundera : 
+### Defining Objects in Kundera : 
 
 Kundera is a ORM tool for NoSQL databases. It is a JPA compliant object mapping solution for several NoSQL databases. Objects in Kundera are maintained in form of Entities and are recognized via JPA annotations.
 
 ### Cassandra : 
-### How Kundera Maps objects with data in Cassandra ?
-Kundera maps data in cassandra or any other datastore seamlessly.
+### Kundera => Cassandra Data Model
+Kundera maps data in Cassandra or any other datastore seamlessly.
 
-**Entity to Table Mapping :**
+Keyspace to be created in Cassandra is specified in persistence.xml
+```
+<property name="kundera.keyspace" value="KunderaExamples"/>
+```
+As per JPA specifications,  Entity maps to a table and its attributes to columns.
 
-Each table has an equivalent entity and each column maps to an attribute of an entity.
 e.g.
 
 ```
@@ -46,9 +49,9 @@ CREATE TABLE "User" (
   last_name text
 ) ;
 ```
-Kundera facilitates using some of the key features of Cassandra with utmost ease. A brief explanation for the same can be found at the respective links below.
+Kundera facilitates using key features of Cassandra with utmost ease. A brief explanation for the same can be found at the respective links below:
 
-* [Composite/Compound key ](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera):
+* Composite/Compound key - Please refer [here](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera)
 
 * [Secondary Indexes](https://github.com/impetus-opensource/Kundera/wiki/Secondary-Index-Mapping-in-Cassandra)
 
@@ -64,4 +67,4 @@ When you call persist on an object :
 ```
 em.persist(object);
 ```
-For further details on the mechanism of how Kundera persist an object please refer to details [here](https://github.com/impetus-opensource/Kundera/wiki/Architecture).
+You may also refer architecture(https://github.com/impetus-opensource/Kundera/wiki/Architecture) of Kundera for further details.
