@@ -1,11 +1,11 @@
-### Objects in Kundera : 
-
-Kundera is a ORM tool for NoSQL databases. It is a JPA compliant object mapping solution for several NoSQL databases. Objects in Kundera are maintained in form of Entities and are recognized via JPA annotations.
-
 ### Data Storage in different datastores :
 
 Different NoSQL datastores have different ways of storing data which may be in form of key-value pairs, columnfamilies, document objects or graphs. The main purpose of storing data in any of this manner is to achieve better performance ,scalability and simplicity in design.
-But in order to perform operations on data stored in any such fashion and leverage the benefits of a "NoSQL" database there has to be a solution which allows you to interact with that data in same old familiar way. Kundera is a tool that enables you to play with such data by learning minimal about it and using same old specifications of JPA.
+But in order to perform operations on data stored in any such fashion and leverage the benefits of a "NoSQL" database there has to be a solution which allows you to interact with that data in same old familiar way. Kundera enables you to play with such data by using specifications of JPA in same old way thus leveraging the features of these datastores with minimal learning.
+
+### Objects in Kundera : 
+
+Kundera is a ORM tool for NoSQL databases. It is a JPA compliant object mapping solution for several NoSQL databases. Objects in Kundera are maintained in form of Entities and are recognized via JPA annotations.
 
 ### Cassandra : 
 ### How Kundera Maps objects with data in Cassandra ?
