@@ -1,3 +1,4 @@
+
 ```
 @Entity
 @Table(name = "USER", schema = "KunderaExamples@twissandraTest")
