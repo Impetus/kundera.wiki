@@ -16,30 +16,7 @@ public class UserCassandra
     @Embedded
     private ProfessionalDetailCassandra professionalDetail;
 
-    // Element collection, will persist co-located
-    @ElementCollection
-    @CollectionTable(name = "tweeted")
-    private List<TweetCassandra> tweets;
-
-    // One to many, will be persisted separately
-    @OneToMany(cascade = { CascadeType.ALL }, fetch = FetchType.EAGER)
-    @JoinColumn(name = "FRIEND_ID")
-    private List<UserCassandra> friends; // List of users whom I follow
-
-    // One to many, will be persisted separately
-    @OneToMany(cascade = { CascadeType.ALL }, fetch = FetchType.EAGER)
-    @JoinColumn(name = "FOLLOWER_ID")
-    private List<UserCassandra> followers; // List of users who are following me
-
-    // One-to-one, will be persisted separately
-    @OneToOne(cascade = { CascadeType.ALL }, fetch = FetchType.LAZY)
-    @JoinColumn(name = "PREFERENCE_ID")
-    private PreferenceCassandra preference;
-
-    // One to many, will be persisted separately
-    @OneToMany(cascade = { CascadeType.ALL }, fetch = FetchType.LAZY)
-    @JoinColumn(name = "USER_ID")
-    private Set<ExternalLinkCassandra> externalLinks;
+ 
 ```
 
 ```
@@ -99,4 +76,24 @@ public class ProfessionalDetailCassandra
 
     @Column(name = "HEIGHT")
     private double height;
+```
+
+Cassandra Equivalent :
+
+```
+CREATE TABLE "USER" (
+  key text,
+  column1 text,
+  value blob,
+  PRIMARY KEY (key, column1)
+) ;
+```
+
+```
+CREATE TABLE "USER_INVRTD_IDX" (
+  key text,
+  column1 blob,
+  value blob,
+  PRIMARY KEY (key, column1)
+) ;
 ```
