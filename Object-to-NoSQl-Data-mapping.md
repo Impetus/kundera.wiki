@@ -7,7 +7,6 @@ But in order to manipulate data stored in "NoSQL" fashion and leverage its benef
 
 Kundera is a ORM tool for NoSQL databases. It is a JPA compliant object mapping solution for several NoSQL databases. Objects in Kundera are maintained in form of Entities and are recognized via JPA annotations.
 
-### Cassandra : 
 ### Kundera => Cassandra Data Model
 Kundera maps data in Cassandra or any other datastore seamlessly.
 
