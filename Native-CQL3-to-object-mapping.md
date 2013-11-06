@@ -13,8 +13,6 @@ public class EmployeeInfo
 {
     @Id
     @Column(name = "UserID")
-    @TableGenerator(name = "id_gen", allocationSize = 1, initialValue = 1)
-    @GeneratedValue(generator = "id_gen", strategy = GenerationType.TABLE)
     private Long userid;
     
     @ManyToOne(cascade = CascadeType.ALL, fetch = FetchType.LAZY)
@@ -41,8 +39,6 @@ public class EmployeeAddress
 
     @Id
     @Column(name = "RegionID")
-    @TableGenerator(name = "id_gen", allocationSize = 1, initialValue = 1)
-    @GeneratedValue(generator = "id_gen", strategy = GenerationType.TABLE)
     private Long address;
     
     @Column(name="street")
