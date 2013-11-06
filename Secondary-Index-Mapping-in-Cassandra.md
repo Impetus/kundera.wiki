@@ -1,6 +1,11 @@
+### Introduction :
+
+Cassandra supports [secondary indexes](http://www.datastax.com/docs/0.7/data_model/secondary_indexes) of the type KEYS (similar to a hash index). Secondary indexes can be used for querying and applying filters on columns other than primary indexes.
+
+
 ```
 @Entity
-@Table
+@Table(name="property")
 @IndexCollection(columns = { @Index(name = "likedBy"), @Index(name = "income"), @Index(name = "settlementDate"),
         @Index(name = "dateSet"), @Index(name = "and"), @Index(name = "between"), @Index(name = "or") })
 public class Property
@@ -32,8 +37,11 @@ public class Property
     @Column
     private String set;
 ```
+
+An equivalent created in Cassandra for secondary the given object :
+
 ```
-CREATE TABLE tests (
+CREATE TABLE property (
   key text PRIMARY KEY,
   "and" text,
   between text,
@@ -45,12 +53,45 @@ CREATE TABLE tests (
   "settlementDate" text
 );
 
-CREATE INDEX Property_and_idx ON tests ("and");
-CREATE INDEX Property_between_idx ON tests (between);
-CREATE INDEX Property_dateSet_idx ON tests ("dateSet");
-CREATE INDEX Property_income_idx ON tests (income);
-CREATE INDEX Property_likedBy_idx ON tests ("likedBy");
-CREATE INDEX Property_or_idx ON tests (or);
-CREATE INDEX Property_settlementDate_idx ON tests ("settlementDate");
+CREATE INDEX property_and_idx ON property ("and");
+CREATE INDEX property_between_idx ON property (between);
+CREATE INDEX property_dateSet_idx ON property ("dateSet");
+CREATE INDEX property_income_idx ON property (income);
+CREATE INDEX property_likedBy_idx ON property ("likedBy");
+CREATE INDEX property_or_idx ON property (or);
+CREATE INDEX property_settlementDate_idx ON property ("settlementDate");
 
 ```
+
+These indexes can be used to query via Kundera. e.g. 
+
+```
+ // Select query.
+        List<Property> entityWithClauses = em.createQuery(
+                "select t from Property t where t.income=1233").getResultList();
+       
+        entityWithClauses = em.createQuery("select t from Property t where t.likedBy=kk").getResultList();
+       
+
+        entityWithClauses = em.createQuery("select t from Property t where t.dateSet=dateSet").getResultList();
+       
+
+        entityWithClauses = em.createQuery("select t from Property t where t.settlementDate=12/12/12")
+                .getResultList();
+       
+
+        entityWithClauses = em.createQuery("select t from Property t where t.or=or").getResultList();
+      
+
+        entityWithClauses = em.createQuery("select t from Property t where t.between=between").getResultList();
+      
+
+        entityWithClauses = em.createQuery("select t from Property t where t.and=and").getResultList();
+      
+```
+
+
+
+
+
+
