@@ -43,7 +43,7 @@ public class EmployeeAddress
 {
 
     @Id
-    @Column(name = "RegionID")
+    @Column(name = "key")
     private Long address;
     
     @Column(name="street")
