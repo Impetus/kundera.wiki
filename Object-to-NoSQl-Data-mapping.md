@@ -58,7 +58,8 @@ Kundera facilitates using key features of Cassandra with utmost ease. A brief ex
 
 * [Native CQL3 to Object Mapping](https://github.com/impetus-opensource/Kundera/wiki/Native-CQL3-to-object-mapping)
 
-
+### JPA Association modelling
+As a JPA solution, Kundera maps each associated entity in JPA way, (e.g., each associated entity in separate table). However keeping recent development around Cassandra,MongoDB etc in mind,Kundera team is analyzing and working on alternative path on dealing with association handling.
 
 **Under the hood**
 
