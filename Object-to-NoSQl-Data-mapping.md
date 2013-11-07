@@ -10,7 +10,7 @@ Kundera is a ORM tool for NoSQL databases. It is a JPA compliant object mapping 
 ### Kundera => Cassandra Data Model
 Kundera maps data in Cassandra or any other datastore seamlessly.
 
-* Keyspace to be created in Cassandra is specified in persistence.xml
+* Cassandra Keyspace can be specified in persistence.xml as
 ```
 <property name="kundera.keyspace" value="KunderaExamples"/>
 ```
