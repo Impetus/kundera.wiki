@@ -50,7 +50,7 @@ CREATE TABLE "User" (
 ```
 Kundera facilitates using key features of Cassandra with utmost ease. A brief explanation for the same can be found at the respective links below:
 
-* Composite/Compound key (Please refer [here](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera))
+* Composite/Compound key (Please refer [here](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera#compositecompound-key-in-cassandra))
 
 * [Secondary Indexes](https://github.com/impetus-opensource/Kundera/wiki/Secondary-Index-Mapping-in-Cassandra)
 
