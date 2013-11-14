@@ -1,16 +1,48 @@
-Kundera currently supports following datastores:
 
-* [Cassandra] (http://cassandra.apache.org/)
-* [HBase] (http://hbase.apache.org/)
-* [MongoDB] (http://www.mongodb.org/)
-* [Redis] (http://redis.io/)
-* [Oracle NoSQL] (http://www.oracle.com/technetwork/products/nosqldb/overview/index.html)
-* [Neo4j] (http://www.neo4j.org/)
-* [Couchdb] (http://couchdb.apache.org/)
-* [Elastic Search] (http://www.elasticsearch.org/)
-* Relational databases 
-
+Kundera (along with Relational databases) currently supports following NoSQL datastores (tested on the versions mentioned along):
+<table>
+<tr>
+<th>Database</th>
+<th>Tested on Version</th>
+</tr>
+<tr>
+<td><a href ="http://cassandra.apache.org/" target="_blank">Cassandra</a></td>
+<td>1.2.9</td>
+</tr>
+<tr>
+<td><a href ="http://hbase.apache.org/" target="_blank">HBase</a> </td>
+<td>0.94.3</td>
+</tr>
+<tr>
+<td><a href ="http://www.mongodb.org/" target="_blank">MongoDB</a></td>
+<td>2.9.1</td>
+</tr>
+<tr>
+<td><a href ="http://redis.io/" target="_blank">Redis</a></td>
+<td>2.6.6</td>
+</tr>
+<tr>
+<td><a href ="http://www.oracle.com/technetwork/products/nosqldb/overview/index.html" target="_blank">Oracle NoSQL</a> </td>
+<td>2.0.26</td>
+</tr>
+<tr>
+<td><a href ="http://www.neo4j.org/" target="_blank">Neo4j</a></td>
+<td>1.8.1</td>
+</tr>
+<tr>
+<td><a href ="http://couchdb.apache.org/" target="_blank">Couchdb</a> </td>
+<td>1.0.4</td>
+</tr>
+<tr>
+<td><a href ="http://www.elasticsearch.org/" target="_blank">Elastic Search</a></td>
+<td>0.90.3</td>
+</tr>
+</table>
 ***
+
+ 
+
+
 
 
 [[Home]]
