@@ -1,9 +1,8 @@
-
 Kundera (along with Relational databases) currently supports following NoSQL datastores (tested on the versions mentioned along):
 <table>
 <tr>
 <th>Database</th>
-<th>Tested on Version</th>
+<th>Supported Version</th>
 </tr>
 <tr>
 <td><a href ="http://cassandra.apache.org/" target="_blank">Cassandra</a></td>
