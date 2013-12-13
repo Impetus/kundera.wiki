@@ -136,6 +136,8 @@ To build a specific module, you need to execute mvn clean install -P{moduleName}
 * redis
 * oracle-nosql
 * neo4j
+* couchdb
+*elastic-search
 
 For example to build hbase, you need to execute:
 
