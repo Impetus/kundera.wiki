@@ -36,52 +36,57 @@ Add dependency for Kundera (as given below) under dependencies section. (Include
  <dependency>
    <groupId>com.impetus.core</groupId>
    <artifactId>kundera-core</artifactId>
-   <version>2.7</version>
+   <version>2.9</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-cassandra</artifactId>
-   <version>2.7</version>
+   <version>2.9</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-hbase</artifactId>
-   <version>2.7</version>
+   <version>2.9</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-mongo</artifactId>
-   <version>2.7</version>
+   <version>2.9</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-rdbms</artifactId>
-   <version>2.7</version>
+   <version>2.9</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.rest</groupId>
    <artifactId>kundera-rest</artifactId>
-   <version>2.7</version>
+   <version>2.9</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-redis</artifactId>
-   <version>2.7</version>
+   <version>2.9</version>
  </dependency>
   <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-oracle-nosql</artifactId>
-   <version>2.7</version>
+   <version>2.9</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-neo4j</artifactId>
-   <version>2.7</version>
+   <version>2.9</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.client</groupId>
    <artifactId>kundera-elastic-search</artifactId>
-   <version>2.7</version>
+   <version>2.9</version>
+ </dependency>
+ <dependency>
+   <groupId>com.impetus.client</groupId>
+   <artifactId>kundera-couchdb</artifactId>
+   <version>2.9</version>
  </dependency>
 ```
 
@@ -98,6 +103,8 @@ Kundera is maven based project and it contains following modules:
 * Kundera-redis
 * Kundera-oracle-nosql
 * Kundera-neo4j
+* Kundera-elastic-search
+* Kundera-couchdb
 
 ### Setup Git
 
