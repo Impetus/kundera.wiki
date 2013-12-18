@@ -3,7 +3,7 @@ The support is not enabled over trunk as of now, however the specific supporting
 
 An example of same 
 
-``
+`
 <repository>
     <id>kundera-missing</id>
      <name>Kundera Public Missing Resources Repository</name>
@@ -15,12 +15,12 @@ An example of same
      <enabled>true</enabled>
    </snapshots>
 </repository>
- ``
-
-``
+ `
+And add it as a dependency (e.g. for Cassandra)
+`
 <dependency>
   <groupId>com.impetus.client</groupId>
   <artifactId>kundera-cassandra-jpa2.1</artifactId>
   <version>0.1</version>
 </dependency>
-``
+`
