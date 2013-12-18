@@ -13,14 +13,15 @@ An example of same
 <url>http://kundera.googlecode.com/svn/maven2/maven-repo-release</url>
 
 <releases>
+<enabled>true</enabled>
 
-		<enabled>true</enabled>
-	</releases>
-	<snapshots>
-		<enabled>true</enabled>
-	</snapshots>
+</releases>
+
+<snapshots>
+<enabled>true</enabled>
+</snapshots>
 </repository>
- `
+ ``
 And add it as a dependency (e.g. for Cassandra)
 `
 <dependency>
