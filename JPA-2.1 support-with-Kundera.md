@@ -1,0 +1,2 @@
+Kundera can now be used with [JPA2.1](https://java.net/projects/jpa-spec/).
+The corresponding release for the same can be found at [Kundera's repository](http://kundera.googlecode.com/svn/maven2/maven-repo-release)
