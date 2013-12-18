@@ -21,7 +21,7 @@ An example of same
 <enabled>true</enabled>
 </snapshots>
 </repository>
- ``
+ `
 And add it as a dependency (e.g. for Cassandra)
 `
 <dependency>
