@@ -1,26 +1,29 @@
 Kundera can now be used with [JPA2.1](https://java.net/projects/jpa-spec/).
-The support is not enabled over trunk as of now, however the specific supporting code can be accessed over  [Kundera's repository](http://kundera.googlecode.com/svn/maven2/maven-repo-release).
+The support is not enabled over trunk as of now, however the supporting jars can be downloaded from [Kundera's repository](http://kundera.googlecode.com/svn/maven2/maven-repo-release).
 
-An example of same 
+This can be done using maven by adding it as a repository in your project : 
 
-`
+```
 <repository>
-<id>kundera-missing</id>
-<name>Kundera Public Missing Resources Repository</name>
-<url>http://kundera.googlecode.com/svn/maven2/maven-repo-release</url>
-<releases>
-<enabled>true</enabled>
-</releases>
-<snapshots>
-<enabled>true</enabled>
-</snapshots>
+  <id>kundera-missing</id>
+  <name>Kundera Public Missing Resources Repository</name>
+  <url>http://kundera.googlecode.com/svn/maven2/maven-repo-release</url>
+  <releases>
+    <enabled>true</enabled>
+  </releases>
+  <snapshots>
+   <enabled>true</enabled>
+  </snapshots>
 </repository>
-`
-And add it as a dependency (e.g. for Cassandra)
-`
+```
+And later add the required dependency (e.g. for Cassandra) to your project that uses JPA2.1 :
+```
 <dependency>
   <groupId>com.impetus.client</groupId>
   <artifactId>kundera-cassandra-jpa2.1</artifactId>
   <version>0.1</version>
 </dependency>
-`
+```
+
+### Limitations :
+- Not all the specifications of JPA2.1 are currently supported  over Kundera
