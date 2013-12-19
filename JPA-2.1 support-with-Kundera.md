@@ -1,5 +1,5 @@
-Kundera can now be used with [JPA2.1](https://java.net/projects/jpa-spec/).
-The support is not enabled over trunk as of now, however the supporting jars can be downloaded from [Kundera's repository](http://kundera.googlecode.com/svn/maven2/maven-repo-release).
+Kundera can now be used with Java EE 7 based application which brings along new [JPA2.1](https://java.net/projects/jpa-spec/) specifications.
+The support for JPA2.1 is not enabled over trunk as of now, however the supporting jars can be downloaded from [Kundera's repository](http://kundera.googlecode.com/svn/maven2/maven-repo-release).
 
 This can be done using maven by adding it as a repository in your project : 
 
