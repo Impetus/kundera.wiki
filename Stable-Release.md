@@ -121,7 +121,7 @@ git clone git@github.com:impetus-opensource/Kundera.git
 (OR using https: git clone https://github.com/impetus-opensource/Kundera)
 cd Kundera
 git checkout trunk (Change "trunk" to other branch,in case want to build any tag version)
-mvn clean install/mvn clean install -Dmaven.test.skip=true (For skipping test cases because they will fail if server is not running)
+mvn clean install/mvn clean install -DskipTests (For skipping test cases because they will fail if server is not running)
 mvn eclipse:clean eclipse:eclipse (generate eclipse project)
 ```
 
