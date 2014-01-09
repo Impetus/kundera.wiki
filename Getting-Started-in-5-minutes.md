@@ -73,7 +73,7 @@ With 2.10 release artifact group id has been changed from
 
 ```
 		<dependency>
-			<groupId>com.impetus.client</groupId>
+			<groupId>com.impetus.kundera.client</groupId>
 			<artifactId>kundera-cassandra</artifactId>
 			<version>2.9</version>
 		</dependency>
