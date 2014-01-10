@@ -73,18 +73,20 @@ With 2.10 release artifact group id has been changed from
 
 ```
 		<dependency>
-			<groupId>com.impetus.kundera.client</groupId>
+			<groupId>com.impetus.client</groupId>
 			<artifactId>kundera-cassandra</artifactId>
 			<version>2.9</version>
 		</dependency>
 
 ```
 TO
+```
 		<dependency>
 			<groupId>com.impetus.kundera.client</groupId>
 			<artifactId>kundera-cassandra</artifactId>
 			<version>${kundera.version}</version>
 		</dependency>
+```
 
 
 ## Write persistence.xml file
