@@ -69,7 +69,7 @@ mvn eclipse:clean eclipse:eclipse
 </project>
 ```
 # Note
-With 2.10 release artifact group id has been changed from
+With 2.9.1 release onwards artifact group id has been changed from
 
 ```
 		<dependency>
