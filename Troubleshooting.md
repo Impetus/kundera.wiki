@@ -55,4 +55,14 @@ schemaName and persistenceUnit must match with the one specified in persistence.
 
 Also you can refer [Here](https://github.com/impetus-opensource/Kundera/issues/90) for past discussions. Sample project (https://github.com/downloads/impetus-opensource/Kundera-Examples/CassandraIssues_neil.tar.gz) is also available on how to use with "jar-with-dependencies"
 
+**3. com.impetus.kundera.cache.CacheException: Could not find class com.impetus.kundera.cache.ehcache.EhCacheProvider. Check whether you spelled it correctly in persistence.xml:**
+
+
+Comment out these two properties from persistence.xml:
+```
+<property name="kundera.cache.provider.class" value="com.impetus.kundera.cache.ehcache.EhCacheProvider" />			
+<property name="kundera.cache.config.resource" value="/ehcache-test.xml" />
+```
+
+
 [[Home]]
