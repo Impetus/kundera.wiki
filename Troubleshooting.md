@@ -57,12 +57,23 @@ Also you can refer [Here](https://github.com/impetus-opensource/Kundera/issues/9
 
 **3. com.impetus.kundera.cache.CacheException: Could not find class com.impetus.kundera.cache.ehcache.EhCacheProvider. Check whether you spelled it correctly in persistence.xml:**
 
+Ehcache dependency has been decoupled from kundera-core onward 2.9.1 release please refer [here](https://github.com/impetus-opensource/Kundera/issues/450).
 
-Comment out these two properties from persistence.xml:
+To use default Ehcache implementation add following dependency in pom.xml
+```
+               <dependency>
+                        <groupId>com.impetus.kundera.core</groupId>
+                        <artifactId>fallback-impl</artifactId>
+                        <version>${project.version}</version>
+                        <scope>test</scope>
+                </dependency>
+```
+ ** OR **
+
+ Comment out these two properties from persistence.xml:
 ```
 <property name="kundera.cache.provider.class" value="com.impetus.kundera.cache.ehcache.EhCacheProvider" />			
 <property name="kundera.cache.config.resource" value="/ehcache-test.xml" />
 ```
-
 
 [[Home]]
