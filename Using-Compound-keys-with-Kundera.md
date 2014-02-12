@@ -88,7 +88,7 @@ Performing any CRUD operation is similar the way, for single primary key.
 
 You can refer here for examples:
 * [MongoDB](https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-mongo/src/test/java/com/impetus/client/crud/compositeType).
-* [Cassandra](https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-cassandra/src/test/java/com/impetus/client/crud/compositeType).
+* [Cassandra](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-cassandra/src/test/java/com/impetus/client/crud/compositeType).
 
 **Note:**Current trunk branch supports it for MongoDB and cassandra. Feature is available with release 2.2 onwards.
 
