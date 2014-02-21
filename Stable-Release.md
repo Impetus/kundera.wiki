@@ -34,57 +34,57 @@ All you need to do is to point to kundera maven repository as given below (under
 Add dependency for Kundera (as given below) under dependencies section. (Include dependency related to datastore you are using. kundera-core is required in all cases.)
 ```
  <dependency>
-   <groupId>com.impetus.core</groupId>
+   <groupId>com.impetus.kundera.core</groupId>
    <artifactId>kundera-core</artifactId>
    <version>2.10</version>
  </dependency>
  <dependency>
-   <groupId>com.impetus.client</groupId>
+   <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-cassandra</artifactId>
    <version>2.10</version>
  </dependency>
  <dependency>
-   <groupId>com.impetus.client</groupId>
+   <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-hbase</artifactId>
    <version>2.10</version>
  </dependency>
  <dependency>
-   <groupId>com.impetus.client</groupId>
+   <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-mongo</artifactId>
    <version>2.10</version>
  </dependency>
  <dependency>
-   <groupId>com.impetus.client</groupId>
+   <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-rdbms</artifactId>
    <version>2.10</version>
  </dependency>
  <dependency>
-   <groupId>com.impetus.kundera.rest</groupId>
+   <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-rest</artifactId>
    <version>2.10</version>
  </dependency>
  <dependency>
-   <groupId>com.impetus.client</groupId>
+   <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-redis</artifactId>
    <version>2.10</version>
  </dependency>
   <dependency>
-   <groupId>com.impetus.client</groupId>
+   <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-oracle-nosql</artifactId>
    <version>2.10</version>
  </dependency>
  <dependency>
-   <groupId>com.impetus.client</groupId>
+   <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-neo4j</artifactId>
    <version>2.10</version>
  </dependency>
  <dependency>
-   <groupId>com.impetus.client</groupId>
+   <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-elastic-search</artifactId>
    <version>2.10</version>
  </dependency>
  <dependency>
-   <groupId>com.impetus.client</groupId>
+   <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-couchdb</artifactId>
    <version>2.10</version>
  </dependency>
