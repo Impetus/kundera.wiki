@@ -28,6 +28,16 @@ Egencia®,eLong™, Venere.com®, trivago®,Classic Vacations®, Expedia® Cruis
 **Use case :**  
   Expedia® Partner Central is an online resource that simplifies the way hotels interact with Expedia, helping them get more value from Expedia’s global marketplace.Expedia central uses an internal tool for the users to upload content about the hotels and manage them. This application uses Kundera in its backend to interact with it database.
 
+### Ubiwhere
+
+**Organization :** ANACOM
+
+ANACOM is the entity that regulates and supervises the sectors of electronic communications and postal services in Portugal , ensuring national representation in international affairs relevant.
+
+**Use case :**  
+  Digital Terrestrial Televison (DTT) signal monitoring platform :
+This platform has the ability to measure, at all times and in realtime, the DVB-T (soon DVB-T2, as well) signal quality from thousands of probes scattered in a territory, and process the collected data, in order to provide statistical information about the service metrics.Simultaneously, it allows the management and monitoring of each probe, and groups of probes. This application uses Kundera to perform operations on its data stored in Cassandra.
+
 
 ##More...
 
