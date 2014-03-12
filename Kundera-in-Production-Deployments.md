@@ -28,16 +28,25 @@ Egencia®,eLong™, Venere.com®, trivago®,Classic Vacations®, Expedia® Cruis
 **Use case :**  
   Expedia® Partner Central is an online resource that simplifies the way hotels interact with Expedia, helping them get more value from Expedia’s global marketplace.Expedia central uses an internal tool for the users to upload content about the hotels and manage them. This application uses Kundera in its backend to interact with it database.
 
-### Ubiwhere
+### uMeter DTT
 
-**Organization :** ANACOM
+**Organization :** Ubiwhere
 
-ANACOM is the entity that regulates and supervises the sectors of electronic communications and postal services in Portugal , ensuring national representation in international affairs relevant.
+Ubiwhere is a company which creates smart solutions for smart cities in areas such as mobility, tourism, energy and efficient resource management. 
 
 **Use case :**  
-  Digital Terrestrial Televison (DTT) signal monitoring platform :
-This platform has the ability to measure, at all times and in realtime, the DVB-T (soon DVB-T2, as well) signal quality from thousands of probes scattered in a territory, and process the collected data, in order to provide statistical information about the service metrics.Simultaneously, it allows the management and monitoring of each probe, and groups of probes. This application uses Kundera to perform operations on its data stored in Cassandra.
+  uMeter DTT is an application that works on Digital Terrestrial Televison (DTT) signal monitoring platform : This platform has the ability to measure, at all times and in realtime, the DVB-T (soon DVB-T2, as well) signal quality from thousands of probes scattered in a territory, and process the collected data, in order to provide statistical information about the service metrics.Simultaneously, it allows the management and monitoring of each probe, and groups of probes. The application uses Kundera in its backend to interact with the collected data stored in Cassandra to perform various operations .
 
+
+### TalkMap
+
+**Organization :** TalkMap/zhushou
+
+TalkMap is a small but fast-growing company in China which creates real time mobile applications etc.
+
+**Use case :**  
+   Currently we have a mobile product "TalkMap" on line since December, 2013.  This product enables Chinese people with mobile device to chat in real time with people around on the map. This chat application uses  Kundera over Cassandra for its various data operations. The team is happy using Kundera and say : 
+ "Kundera JPA and Cassandra is powering our J2EE backend and is very stable. The JPA capabilities of Kundera are very attractive which helped us in migrating from postgresql to cassandra without any pain.  Kundera's support team is very responsive. Whenever we have problem, it replies immediately and sometimes within even minutes. All support is totally free. This helps us a lot in solving our problems.  We believe if you know JPA and you want to use nosql database, the learning curve by using kundera will be very short.  That's our situation. We tried kundera and learned and succeeded".
 
 ##More...
 
