@@ -1,8 +1,9 @@
 ### Introduction :
-Initially when CQL was introduced , it used Thrift as a network transport which had certain limitations owing to its restriction of using RPC mechanism and synchronous support etc. Thus in order to overcome those limitations a Cassandra specific  binary protocol was introduced which has its advantages over thrift of being asynchronous, providing server notifications and others. 
-With the introduction of the Cassandra's binary protocol its support is now available using Kundera via datastax java driver [#385](https://github.com/impetus-opensource/Kundera/issues/385).Datastax java driver is client driver for Apache Cassandra  that enables using (CQL3) via Cassandra's binary protocol. 
+When CQL was introduced initially, it used Thrift as a network transport which had its own set of [limitations](http://www.datastax.com/dev/blog/binary-protocol) and in order to overcome these limitations a Cassandra specific  binary protocol was introduced later. 
 
-In order to use it using Kundera :
+With the introduction of the Cassandra's binary protocol and based on user requests :[#385](https://github.com/impetus-opensource/Kundera/issues/385),[#467](https://github.com/impetus-opensource/Kundera/issues/467),[#544](https://github.com/impetus-opensource/Kundera/issues/544) ; its support has been enabled in Kundera from 2.11 release via [datastax java driver](https://github.com/datastax/java-driver). Datastax java driver is client driver for Apache Cassandra  that enables using (CQL3) via Cassandra's binary protocol. 
+
+In order to use it via Kundera :
 
 ### Persistence unit configuration :
 
@@ -24,7 +25,6 @@ In order to use it using Kundera :
 
 ###Examples:
 **CRUD :**
-
 * Select
 ```
  Query findQuery = entityManager.createQuery("Select p from PersonCassandra p", PersonCassandra.class);
@@ -43,6 +43,7 @@ q.executeUpdate();
  String deleteQuery = "DELETE from PersonCassandra";
  q = entityManager.createQuery(deleteQuery);
 ```
+
 **External Properties Configuration :**
 DS specific properties can be set externally via property map as well :
 ```
@@ -64,7 +65,6 @@ HostDistance distance = HostDistance.LOCAL;
 Configuration configuration = cluster.getConfiguration();
 ```
 
-
 **Pagination :**
 You can paginate the query results fetched from Cassandra using Datastax driver via ResultIterator :
 
@@ -80,3 +80,9 @@ while(tokens.hasNext())
   ...
  }
 ```
+
+**Example References :**
+*  https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-cassandra/cassandra-ds-driver/src/test/java/com/impetus/kundera/client/cassandra/dsdriver/DSClientExternalPropertyTest.java
+* https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-cassandra/cassandra-ds-driver/src/test/java/com/impetus/kundera/client/cassandra/crud/CriteriaQueryTest.java
+* https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-cassandra/cassandra-ds-driver/src/test/java/com/impetus/kundera/client/cassandra/crud/ResultIteratorTest.java
+* https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-cassandra/cassandra-ds-driver/src/test/java/com/impetus/kundera/client/cassandra/crud/PersonEntityTest.java
