@@ -36,6 +36,7 @@
 * [Kundera with Redis] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-over-Redis)<br/>
 * [Extend Kundera](https://github.com/impetus-opensource/Kundera/wiki/Kundera%27s-Client-Extension-Framework)<br/>
 * [[Sample Codes and Examples]]<br/>
+   * [Datastax Java Driver Support](https://github.com/impetus-opensource/Kundera/wiki/Datastax-java-driver-support-for-Cassandra-using-Kundera)
 * [Blogs and Articles] (https://github.com/impetus-opensource/Kundera/wiki/Blogs--and-Articles)<br/>
 * [[Performance]]<br/>
 * [[Troubleshooting]]<br/>
