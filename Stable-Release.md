@@ -36,57 +36,57 @@ Add dependency for Kundera (as given below) under dependencies section. (Include
  <dependency>
    <groupId>com.impetus.kundera.core</groupId>
    <artifactId>kundera-core</artifactId>
-   <version>2.10</version>
+   <version>2.11</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-cassandra</artifactId>
-   <version>2.10</version>
+   <version>2.11</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-hbase</artifactId>
-   <version>2.10</version>
+   <version>2.11</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-mongo</artifactId>
-   <version>2.10</version>
+   <version>2.11</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-rdbms</artifactId>
-   <version>2.10</version>
+   <version>2.11</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-rest</artifactId>
-   <version>2.10</version>
+   <version>2.11</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-redis</artifactId>
-   <version>2.10</version>
+   <version>2.11</version>
  </dependency>
   <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-oracle-nosql</artifactId>
-   <version>2.10</version>
+   <version>2.11</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-neo4j</artifactId>
-   <version>2.10</version>
+   <version>2.11</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-elastic-search</artifactId>
-   <version>2.10</version>
+   <version>2.11</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-couchdb</artifactId>
-   <version>2.10</version>
+   <version>2.11</version>
  </dependency>
 ```
 
@@ -94,8 +94,13 @@ Add dependency for Kundera (as given below) under dependencies section. (Include
 
 Kundera is maven based project and it contains following modules:
 
-* Kundera-core
+* jpa-engine
+   *  core
+   *  fallback-impl
 * Kundera-cassandra
+   *  cassandra-core
+   *  cassandra-pelops
+   *  cassandra-ds-driver  
 * Kundera-hbase
 * Kundera-mongo
 * Kundera-rest
