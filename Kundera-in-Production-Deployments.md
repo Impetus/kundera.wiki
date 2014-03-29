@@ -5,7 +5,7 @@ Kundera has been gaining a lot of traction lately, and we have been constantly w
 ### Aimy _(multiplayer Online game application)_    
 
 **Organization :**                                               
-[i-Free](http://www.i-free.com/en) is a Russian innovation company operating which develops and implements cutting-edge solutions in mobile and NFC technology, electronic finance, digital content distribution, electronic payments and micropayments, applications for smartphones and new network devices, digital products for the B2C market, and B2B projects in mobile marketing.
+[i-Free](http://www.i-free.com/en) is a Russian innovation company which develops and implements cutting-edge solutions in mobile and NFC technology, electronic finance, digital content distribution, electronic payments and micropayments, applications for smartphones and new network devices, digital products for the B2C market, and B2B projects in mobile marketing.
 
 **Use case :**                                                
 Aimy is a multiplayer online game by i-free. Aimy's server side is based on Smartfox game server and application server side code uses Spring, Hibernate and Kundera in its backend. Its mobile clients for Android and iOS are developed with Unity3D. 
