@@ -5,7 +5,7 @@ With the introduction of the Cassandra's binary protocol and based on user reque
 
 In order to use it via Kundera :
 
-### Add dependency
+### Maven dependency
 In order to use kundera-cassandra-ds-driver with maven based project, need to add:
 ```
 <dependency>
