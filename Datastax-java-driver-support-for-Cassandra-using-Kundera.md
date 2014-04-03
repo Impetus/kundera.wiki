@@ -5,6 +5,16 @@ With the introduction of the Cassandra's binary protocol and based on user reque
 
 In order to use it via Kundera :
 
+### Add dependency
+In order to use kundera-cassandra-ds-driver with maven based project, need to add:
+```
+<dependency>
+            <groupId>com.impetus.kundera.client</groupId>
+            <artifactId>kundera-cassandra-ds-driver</artifactId>
+            <version>2.11</version>
+</dependancy>
+```
+
 ### Persistence unit configuration :
 
 ````
