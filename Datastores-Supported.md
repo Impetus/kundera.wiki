@@ -22,7 +22,7 @@ Kundera (along with Relational databases) currently supports following NoSQL dat
 </tr>
 <tr>
 <td><a href ="http://www.oracle.com/technetwork/products/nosqldb/overview/index.html" target="_blank">Oracle NoSQL</a> </td>
-<td>2.0.26</td>
+<td>2.0.26 & 3.0.5</td>
 </tr>
 <tr>
 <td><a href ="http://www.neo4j.org/" target="_blank">Neo4j</a></td>
