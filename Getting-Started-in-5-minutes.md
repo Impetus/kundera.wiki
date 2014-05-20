@@ -68,8 +68,12 @@ mvn eclipse:clean eclipse:eclipse
 	</build>
 </project>
 ```
-# Note
-With 2.9.1 release onwards artifact group id has been changed from
+# Note :
+ 
+* Kundera from 2.12 release onwards has become JPA2.1 compliant whose one of the per-requisite is JDK1.7.
+  Support over JPA 2.0 can be found in older branches (kundera-{project-version}-1.x)
+
+* With 2.9.1 release onwards artifact group id has been changed from
 
 ```
 		<dependency>
