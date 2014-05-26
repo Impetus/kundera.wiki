@@ -37,7 +37,7 @@ We’re now ready to build our polyglot application involving two entities, User
 5. Push your code to Git repository created on OpenShift. (Artifacts are deployed to servers automatically).
 6. Test your application.
  
-# Signup and Login
+### Signup and Login
 1. Visit: https://www.openshift.com/
 2. Click on SignUp and enter details. Verify and Login.
  
@@ -63,7 +63,7 @@ We’re now ready to build our polyglot application involving two entities, User
  
  
  
-## Write NoSQL application
+### Write NoSQL application
 We’ll demonstrate writing a simple cross-datastore read+write application on MySQL and MongoDB.
 1. Add dependencies in pom.xml
 Add Kundera repositories under repositories tag inside pom.xml:
