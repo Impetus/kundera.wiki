@@ -1,17 +1,21 @@
-GWT with Kundera	
+## GWT with Kundera	
 What is GWT?
 Google Web Toolkit (GWT /ˈɡwɪt/), or GWT Web Toolkit[1], is an open source set of tools that allows web developers to create and maintain complex JavaScript front-end applications in Java. Other than a few native libraries, everything is Java source that can be built on any supported platform with the included GWT Ant build files. It is licensed under the Apache License version 2.0.[2]
 
-Setting up a GWT project :
+## Setting up a GWT project :  
+
 1) Download and Install: 
  Got to http://www.gwtproject.org/download.html and download the Download Plugin and Web toolkit .
 In order to set up the plugin for exlipse : http://www.gwtproject.org/usingeclipse.html
+
 2) Create a web project  using GWT : 
-3) Mavenize the project :
+   ![create project](images/GWT_create.png)
+
  
 GWT with Kundera :
-1) In order to use  it with Kundera create a maven project using following command : 
-or mavenize the existing project :
+1) Mavenize the project :
+![mavenize](images/GWT_maven.png)
+
 2) Modify the pom.xml :
 ```      
 <dependencies>
@@ -146,7 +150,7 @@ or mavenize the existing project :
   mvn clean install  and then
   mvn eclipse:clean eclipse:eclipse
  After refreshing and building the project in eclipse reset the Google's web tool kit settings for project.
- 
+![web toolkit settings](images/GWT_web.png) 
 
 4) In order to start using Kundera 
 add the following lines to   file  DataKeeper.gwt.xml 
@@ -267,7 +271,6 @@ Response :
 ```
 {book:{"author":"KK","isbn":"123","publication":"first lc"},{"author":"chhavi","isbn":"1111111122"}}
 ```
-
 
 
 
