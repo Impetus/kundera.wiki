@@ -1,39 +1,55 @@
-# Introduction
+## Introduction
 Platform as a Service (PaaS) takes care of infrastructure, middleware, configuration and other platform related worries from developers and allows them to focus on their key competence, i.e. designing and developing their domain applications. In this article I am going to demonstrate how to build a “Polyglot Application” involving data storage and retrieval in RDBMS and a NoSQL with minimal effort.
-What is a Polyglot Application?
+
+
+##What is a Polyglot Application?
 In the context of database applications, a polyglot application involves persistence is multiple databases.  This is no difficult when business objects involved are stored in RDBMS databases. Things get complex when these databases are heterogeneous in nature (e.g. combination of different NoSQLs and possibly RDBMS too). Take for instance a case of Users who has many addresses. User is required to be stored in MongoDB, while addresses need to be stored in RDBMS.
+
+```
              (1-M)              
  User       --------->    Address
 (MongoDB)                 (MySQL)
+
+```
 This kind of use case poses some really tough challenges like:
-1. Learning Curve
+# 1. Learning Curve
 NoSQL databases have their own API (and there are high level clients too). They have a long learning curve and working on them would usually require developers who already have a prior experience with them.
-2. Development Complexity
+# 2. Development Complexity
 Managing different business entities that are going to be saved in heterogeneous systems poses a challenge with development at data access layer. Your code will be using different APIs, which will make it difficult to develop, test and maintain your code.
-3. Deployment Complexity
+# 3. Deployment Complexity
 Different NoSQL databases have their own setup, structure and deployment mechanism. They need to be tuned for best performance and application needs. Managing these varied infrastructure on our own is challenging in terms of costs and complexity. A solution provider should be spending time on solving business problems in the best possible way, rather than dealing and struggling with challenges that these technologies pose.
 So, What do we do?
+
 First two of these problems could be solved by using Kundera as an object-datastore mapping library. Kundera supports Polyglot Persistence and as we’ll see, it requires almost NO effort in managing different entities for different databases. Third problem is solved by using a PaaS provider. Your PaaS provider would be responsible for managing databases, hardware resources, application servers etc as you develop your application. OpenShift from RedHat is an application platform in the cloud where application developers and teams can build, test, deploy, and run their applications. OpenShift provides different “cartridges” that you can add to your application to suit your needs. MongoDB and MySQL are among them. We shall build an application that reads and writes business entities into MySQL and MongoDB using Kundera.
-Let’s get Ready
+
+# Let’s get Ready
 We’re now ready to build our polyglot application involving two entities, User and Address. User will be stored in MongoDB while Address in MySQL. Here are the steps you need to follow:
+
 1. Signup and Login to OpenShift.
+
 2. Add a Java Application based on Tomcat 7 (JBoss EWS 2.0 Cartridge)
+
 3. Add Cartridges – MongoDB Nosql Database 2.2 and MySQL database 5.1
+
+![add cartridge](images/paasmongoaddcartridge.png)
+
 4. Write your NoSQL application.
 5. Push your code to Git repository created on OpenShift. (Artifacts are deployed to servers automatically).
 6. Test your application.
  
-Signup and Login
+# Signup and Login
 1. Visit: https://www.openshift.com/
 2. Click on SignUp and enter details. Verify and Login.
  
-Create Application
+# Create Application
 1. Click on My Applications -> Add Application
 2. Select Java in Drop down box.
 3. Click on Tomcat (JBoss EWS 2.0)
 4. Give your Application a name and click “Create Application”.
  
- 
+ ![create](images/paasmongo_add_application.png)
+
+![create](images/paasmongo_create_application_2.png)
  
  
 Add Cartridges
@@ -44,7 +60,7 @@ Add Cartridges
  
  
  
-Write NoSQL application
+## Write NoSQL application
 We’ll demonstrate writing a simple cross-datastore read+write application on MySQL and MongoDB.
 1. Add dependencies in pom.xml
 Add Kundera repositories under repositories tag inside pom.xml:
@@ -400,11 +416,14 @@ User user2 = handler.findUserById(User.class, userId2);
 }
 ```
 
-Push code and test Application
+# Push code and test Application
 1. Copy your public keys in operating system to My Account -> Public Keys
+
 2. Clone your git repository.
+
 3. Commit code and push.
+
 4. Test data written into database from MySQL and MongoDB console and check output printed in Tomcat logs.
  
-Conclusion
+## Conclusion
 As we see, Kundera + Openshift bring a lot of ease in terms of development and deployment. All we needed was a few clicks on Openshift web page and a simple configuration in persistence.xml. The thing we actually focused on was writing entities and CRUD code. Kundera also supports REST Based Access for data stored in multiple datastores. This requires adding a JAX-RS servlet entry in web-application deployment descriptor. This opens a brand new avenue for you to expose your data to different applications.
