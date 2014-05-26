@@ -11,6 +11,7 @@
 
 <br/>
 <br/>
+**[[Totorials]]**
 
 **[Kundera Wiki Home] (https://github.com/impetus-opensource/Kundera/wiki)**
 
