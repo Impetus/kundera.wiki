@@ -5,8 +5,10 @@ Google Web Toolkit is an open source set of tools that allows web developers to 
 ## Setting up a GWT project :  
 
 1) Download and Install: 
- Got to http://www.gwtproject.org/download.html and download the GWT Plugin and Web toolkit .
-In order to set up the plugin for exlipse : http://www.gwtproject.org/usingeclipse.html
+   Got to http://www.gwtproject.org/download.html and download the GWT Plugin and Web toolkit .
+
+   In order to set up the plugin for eclipse please use the following link: 
+      http://www.gwtproject.org/usingeclipse.html
 
 2) Create a web project  using GWT : 
    ![create project](images/GWT_create.png)
