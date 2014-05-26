@@ -4,15 +4,15 @@ Before we get into detail on how to configure Kundera with Jboss let's understan
 
 Entities are managed by the entity manager. Each entiity manager is associated with a persistence context. Persistence context includes a set of managed entity instances.
 
-When using container managed entity manager, entity manager's persistence context is managed by the container and is propagated to all the application components using that entity manger.
-To obtain an EntityManager instance, inject the entity manager into the application component:
+When using container managed entity manager, entity manager's persistence context is managed by the container and is propagated to all the application components using that uses it.
+To obtain an EntityManager instance, inject it into the application component:
 
 ```
 @PersistenceContext
 EntityManager em;
 ```
-Instead of depending on a container to provide persistence context for the application we can manage the persistence context own our own at the application level,which is known as application managed persistence context.In this case the lifecycle of entity manger is managed by the application.
-Applications create EntityManager instances in this case by using the createEntityManager method of javax.persistence.EntityManagerFactory.
+Instead of depending on a container to provide persistence context for the application we can manage the persistence context on our own at the application level,which is known as Application Managed Persistence Context.In this case the lifecycle of entity manger is managed by the application where
+applications create EntityManager instances by using the createEntityManager method of javax.persistence.EntityManagerFactory.
 
 To obtain an EntityManager instance, you must first obtain an EntityManagerFactory instance by injecting it into the application component by using the javax.persistence.PersistenceUnit annotation:
 
@@ -61,8 +61,8 @@ which states that the entities are to application managed and not to be managed 
 
 Spring mvc can manage your entities like a jboss container does. For that when you create entity manager, you need to use the following syntax
 ```
-@PersistenceContext(unitName="cassandra-pu,mongo-pu", type=PersistenceContextType.EXTENDED)
-   private EntityManager em;
+ @PersistenceContext(unitName="cassandra-pu,mongo-pu", type=PersistenceContextType.EXTENDED)
+ private EntityManager em;
 ```
 When the persistence context is managed by spring then you need to include some properties in application-context.xml. Following are the properties that needs to be part of your application.
 
@@ -98,8 +98,10 @@ In case of polyglot persistence you need to define two persistence units, like s
 	<bean class="org.springframework.instrument.classloading.InstrumentationLoadTimeWeaver" />
 	</property>
 </bean>
-
+```
 Finally you need to give the location of your persistence.xml like shown below.
+
+```
 <bean class="org.springframework.orm.jpa.support.PersistenceAnnotationBeanPostProcessor">
 </bean>
 <bean id="pum"
@@ -122,7 +124,7 @@ A sample project for same is available at
 
 https://github.com/impetus-opensource/Kundera/tree/trunk/examples
 
-It is a jsf project which uses Kundera as its object data mapper and spring to manage its persistence context and uses cassandra and mongodb for persisting data. Below are some snapshots from the application.
+It is a jsf project which uses Kundera as its object data mapper and spring to manage its persistence context and uses cassandra and mongodb for persisting data. Below are some snapshots from the application which you should be able to view once your application is deployed successfully.
 
 1. Home Page
 
@@ -149,7 +151,6 @@ It is a jsf project which uses Kundera as its object data mapper and spring to m
 ![uploaded files](images/uploaded_files.png)
 
 
-6.Logged Out
+6.Log Out
 
 ![signed out](images/logged_out.png)
-For further queries you can write to me at :shaheed.hussain@impetus.co.in
