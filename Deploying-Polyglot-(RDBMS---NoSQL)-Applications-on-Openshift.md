@@ -14,7 +14,7 @@ In the context of database applications, a polyglot application involves persist
 This kind of use case poses some really tough challenges like:
 ### 1. Learning Curve
 NoSQL databases have their own API (and there are high level clients too). They have a long learning curve and working on them would usually require developers who already have a prior experience with them.
-# 2. Development Complexity
+### 2. Development Complexity
 Managing different business entities that are going to be saved in heterogeneous systems poses a challenge with development at data access layer. Your code will be using different APIs, which will make it difficult to develop, test and maintain your code.
 ### 3. Deployment Complexity
 Different NoSQL databases have their own setup, structure and deployment mechanism. They need to be tuned for best performance and application needs. Managing these varied infrastructure on our own is challenging in terms of costs and complexity. A solution provider should be spending time on solving business problems in the best possible way, rather than dealing and struggling with challenges that these technologies pose.
