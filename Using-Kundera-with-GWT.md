@@ -354,7 +354,7 @@ private static void getApplicationToken(String persistentUnit) {
 	}
 
  ```
-9) To start accessing data operations using Kundera via GWT you must first create a session token by invoking getApplicationToken Method which initializes EMF and then you can invoke the rest calls using the session token.
+9) To start performing data operations using Kundera via GWT you must first create a session token by invoking getApplicationToken Method which initializes EMF and then you can invoke the rest calls using the session token.
 
 10) The request objects should be json encoded objects and and response retrieved will also be same :
 
