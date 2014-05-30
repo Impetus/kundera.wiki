@@ -2,15 +2,15 @@
 Spring framework is an open source enterprise application framework for java platform. It is a very popular framework to build web application on the top of j2ee platform.
 
 ###  Spring with Kundera
-Being an object mapper, Kundera can be used at DAO layer to persist and retrieve data from NoSQL as well as RDBMS datastores. Kundera also supports polyglot persistence to store data across NoSQL as well as RDBMS datastores.
+Being an object mapper, Kundera can be used at DAO layer to persist and retrieve data from NoSQL as well as RDBMS datastores. Kundera also supports polyglot persistence to store data across NoSQL as well as RDBMS datastores using Spring.
 
 ###  Configuration 
-In order to configure Spring application with Kudnera you only need to create one xml file named appContext.xml for spring.  is a bean configuration file for spring. 
-
+In order to configure Spring application with Kudnera you only need to create appContext.xml for spring. 
+It is a XML file for spring configuration. All bean specific configurations can be specified here. 
 
  **appContext.xml** :
 
-It is a XML file for spring configuration. All bean creation configurations can be specified here. Create a bean called emf-p for Local Entity Manager Factory for persistence-unit “cassandra-pu”.
+Create a bean called emf-p for Local Entity Manager Factory for persistence-unit “cassandra-pu”.
 
 ```
 <bean id="emf-p"
@@ -46,7 +46,7 @@ For container managed Entity Manager, use a annotation called persistence contex
 private EntityManager em;
 ```
 
-For Application managed EntityManager use a annotation called called persistence unit annotation and provide persistence-unit name to that annotation at field level for creating entity manager factory. After that you can create entity manager form entity manager factory by calling createEntityManager method.
+For Application managed EntityManager use a annotation called called persistence unit annotation and provide persistence-unit name to that annotation at field level for creating entity manager factory. After that you can create entity manager from entity manager factory by calling createEntityManager method.
 
 ```
 @PersistenceUnit (unitName="pu-name")
@@ -60,13 +60,13 @@ private EntityManagerFactory emf;
 private EntityManager em = emf.createEntityManager ();
 ```
 
-### Example
-Take an example to implement polyglot persistence using Spring with Kundera.
+### Polyglot persistence using Spring + Kundera
+Follow the given steps to implement polyglot persistence using Spring with Kundera.
 
 A sample project for same is available at
 https://github.com/impetus-opensource/Kundera/tree/trunk/examples
 
- **applicationContext.xml**:
+Configure **applicationContext.xml**:
 ```	
 	<bean id="emf-p"
 	class="org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean">
