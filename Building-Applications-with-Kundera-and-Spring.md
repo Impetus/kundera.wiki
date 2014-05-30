@@ -2,20 +2,20 @@
 Spring framework is an open source enterprise application framework for java platform. It is a very popular framework to build web application on the top of j2ee platform.
 
 ###  Spring with Kundera
-Being an object mapper, Kundera can be used at DAO layer to persist and retrieve data from NoSQL as well as RDBMS datastores. Kundera also supports polyglot persistence to store data across NoSQL as well as RDBMS datastores.
+Being an object mapper, Kundera can be used at DAO layer to persist and retrieve data from NoSQL as well as RDBMS datastores. Kundera also supports polyglot persistence to store data across NoSQL as well as RDBMS datastores using Spring.
 
 ###  Configuration 
-In order to configure Spring application with Kudnera you only need to create one xml file named appContext.xml for spring.  is a bean configuration file for spring. 
-
+In order to configure Spring application with Kundera you only need to create appContext.xml for spring. 
+It is a XML file for spring configuration. All bean specific configurations can be specified here. 
 
  **appContext.xml** :
 
-It is a XML file for spring configuration. All bean creation configurations can be specified here. Create a bean called emf-p for Local Entity Manager Factory for persistence-unit “cassandra-pu”.
+Create a bean called emf-p for Local Entity Manager Factory for persistence-unit “cassandra-pu”.
 
 ```
 <bean id="emf-p"
 class="org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean">
-	<property name="persistenceUnitName" value="cassandra-pu" />
+	<property name="persistenceUnitName" value="pu-name" />
 	<property name="loadTimeWeaver">
 		<bean class="org.springframework.instrument.classloading.InstrumentationLoadTimeWeaver" />
 	</property>
@@ -39,17 +39,17 @@ class="org.springframework.orm.jpa.persistenceunit.DefaultPersistenceUnitManager
 
 **Creating/Injecting EntityManager/EntityManagerFactory** :
 
-For container managed Entity Manager, use persistence context annotation, and provide persistence-unit name and type of persistence context at field level annotation for creating entity manager.
+For container managed Entity Manager, use a annotation called persistence context annotation. And provide persistence-unit name and type of persistence context to that annotation at field for creating entity manager.
 
 ```
-@PersistenceContext (unitName="cassandra-pu", type=PersistenceContextType.EXTENDED)
+@PersistenceContext (unitName="pu-name", type=PersistenceContextType.EXTENDED)
 private EntityManager em;
 ```
 
-For Application managed EntityManager use persistence context annotation, and provide persistence-unit name and type of persistence context at field level annotation for creating entity manager factory and after that you can create entity manager form entity manager factory..
+For Application managed EntityManager use a annotation called called persistence unit annotation and provide persistence-unit name to that annotation at field level for creating entity manager factory. After that you can create entity manager from entity manager factory by calling createEntityManager method.
 
 ```
-@PersistenceUnit (unitName="cassandra-pu")
+@PersistenceUnit (unitName="pu-name")
 private EntityManagerFactory emf;
 ```
 
@@ -60,13 +60,13 @@ private EntityManagerFactory emf;
 private EntityManager em = emf.createEntityManager ();
 ```
 
-### Example
-Take an example to implement polyglot persistence using Spring with Kundera.
+### Polyglot persistence using Spring + Kundera
+Follow the given steps to implement polyglot persistence using Spring with Kundera.
 
 A sample project for same is available at
 https://github.com/impetus-opensource/Kundera/tree/trunk/examples
 
- **applicationContext.xml**:
+Configure **applicationContext.xml**:
 ```	
 	<bean id="emf-p"
 	class="org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean">
@@ -162,13 +162,16 @@ http://localhost:8080/datakeeper/xhtml/login/login.jsf
 You should be able to see following screens if your project is deployed properly on tomcat.
 
 1) Registration page :
+   Provide all Employee details to register.
        ![Register](images/register.png)
+
 2) Login page
+   After success full registeration you will be able to login and following page will appear. 
        ![Login](images/login.png)
 
 
 ### Validate database:
 
-Check the data of Employee which is stored in Cassandra via Cassandra's command line utility.
+Now validate that Employee data which is stored in Cassandra via Cassandra's command line utility.
 
       ![Output](images/cassandra_cli_output.png)
