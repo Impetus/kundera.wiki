@@ -172,7 +172,7 @@ You should be able to see following screens if your project is deployed properly
        ![Login](images/login.png)
 
 
-### Validate database:
+### Validate from database:
 
 Now validate that Employee data which is stored in Cassandra via Cassandra's command line utility.
 
