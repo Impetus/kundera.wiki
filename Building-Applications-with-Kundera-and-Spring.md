@@ -1,14 +1,14 @@
-## Introduction
+### Introduction
 Spring framework is an open source enterprise application framework for java platform. It is a very popular framework to build web application on the top of j2ee platform.
 
-## Spring with Kundera
+###  Spring with Kundera
 Being an object mapper, Kundera can be used at DAO layer to persist and retrieve data from NoSQL as well as RDBMS datastores. Kundera also supports polyglot persistence to store data across NoSQL as well as RDBMS datastores.
 
-## Configuration 
+###  Configuration 
 In order to configure Spring application with Kudnera you only need to create one xml file named appContext.xml for spring.  is a bean configuration file for spring. 
 
 
-## appContext.xml
+###  appContext.xml
 It is a XML file for spring configuration. All bean creation configurations can be specified here. Create a bean called emf-p for Local Entity Manager Factory for persistence-unit “cassandra-pu”.
 
 ```
@@ -59,7 +59,7 @@ private EntityManagerFactory emf;
 private EntityManager em = emf.createEntityManager ();
 ```
 
-## Example
+### Example
 Take an example to implement polyglot persistence using Spring with Kundera.
 
 A sample project for same is available at
