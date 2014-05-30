@@ -162,10 +162,12 @@ http://localhost:8080/datakeeper/xhtml/login/login.jsf
 You should be able to see following screens if your project is deployed properly on tomcat.
 
 1) Registration page :
+
    Provide all Employee details to register.
        ![Register](images/register.png)
 
-2) Login page
+2) Login page :
+
    After success full registeration you will be able to login and following page will appear. 
        ![Login](images/login.png)
 
@@ -174,4 +176,4 @@ You should be able to see following screens if your project is deployed properly
 
 Now validate that Employee data which is stored in Cassandra via Cassandra's command line utility.
 
-      ![Output](images/cassandra_cli_output.png)
+       ![Output](images/cassandra_cli_output.png)
