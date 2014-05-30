@@ -5,7 +5,7 @@ Spring framework is an open source enterprise application framework for java pla
 Being an object mapper, Kundera can be used at DAO layer to persist and retrieve data from NoSQL as well as RDBMS datastores. Kundera also supports polyglot persistence to store data across NoSQL as well as RDBMS datastores using Spring.
 
 ###  Configuration 
-In order to configure Spring application with Kudnera you only need to create appContext.xml for spring. 
+In order to configure Spring application with Kundera you only need to create appContext.xml for spring. 
 It is a XML file for spring configuration. All bean specific configurations can be specified here. 
 
  **appContext.xml** :
@@ -164,9 +164,9 @@ You should be able to see following screens if your project is deployed properly
 1) Registration page :
    Provide all Employee details to register.
        ![Register](images/register.png)
+
 2) Login page
    After success full registeration you will be able to login and following page will appear. 
-
        ![Login](images/login.png)
 
 
