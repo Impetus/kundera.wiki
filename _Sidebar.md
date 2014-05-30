@@ -43,6 +43,7 @@
           * [Kundera with Play Framework](https://github.com/impetus-opensource/Kundera/wiki/Using-Kundera-with-Play!-Framework)<br/>
           * [Kundera with GWT](https://github.com/impetus-opensource/Kundera/wiki/Using-Kundera-with-GWT)<br/>
           * [Kundera with JBoss](https://github.com/impetus-opensource/Kundera/wiki/Using-Kundera-with-Jboss)<br/>
+          * [Kundera with Spring](https://github.com/impetus-opensource/Kundera/wiki/Building-Applications-with-Kundera-and-Spring)<br/>
 * [[Performance]]<br/>
 * [[Troubleshooting]]<br/>
 * [[FAQ]]<br/>
