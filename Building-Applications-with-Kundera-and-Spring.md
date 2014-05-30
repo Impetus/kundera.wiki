@@ -15,7 +15,7 @@ It is a XML file for spring configuration. All bean creation configurations can 
 ```
 <bean id="emf-p"
 class="org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean">
-	<property name="persistenceUnitName" value="cassandra-pu" />
+	<property name="persistenceUnitName" value="pu-name" />
 	<property name="loadTimeWeaver">
 		<bean class="org.springframework.instrument.classloading.InstrumentationLoadTimeWeaver" />
 	</property>
@@ -39,17 +39,17 @@ class="org.springframework.orm.jpa.persistenceunit.DefaultPersistenceUnitManager
 
 **Creating/Injecting EntityManager/EntityManagerFactory** :
 
-For container managed Entity Manager, use persistence context annotation, and provide persistence-unit name and type of persistence context at field level annotation for creating entity manager.
+For container managed Entity Manager, use a annotation called persistence context annotation. And provide persistence-unit name and type of persistence context to that annotation at field for creating entity manager.
 
 ```
-@PersistenceContext (unitName="cassandra-pu", type=PersistenceContextType.EXTENDED)
+@PersistenceContext (unitName="pu-name", type=PersistenceContextType.EXTENDED)
 private EntityManager em;
 ```
 
-For Application managed EntityManager use persistence context annotation, and provide persistence-unit name and type of persistence context at field level annotation for creating entity manager factory and after that you can create entity manager form entity manager factory..
+For Application managed EntityManager use a annotation called called persistence unit annotation and provide persistence-unit name to that annotation at field level for creating entity manager factory. After that you can create entity manager form entity manager factory by calling createEntityManager method.
 
 ```
-@PersistenceUnit (unitName="cassandra-pu")
+@PersistenceUnit (unitName="pu-name")
 private EntityManagerFactory emf;
 ```
 
@@ -162,13 +162,16 @@ http://localhost:8080/datakeeper/xhtml/login/login.jsf
 You should be able to see following screens if your project is deployed properly on tomcat.
 
 1) Registration page :
+   Provide all Employee details to register.
        ![Register](images/register.png)
 2) Login page
+   After success full registeration you will be able to login and following page will appear. 
+
        ![Login](images/login.png)
 
 
 ### Validate database:
 
-Check the data of Employee which is stored in Cassandra via Cassandra's command line utility.
+Now validate that Employee data which is stored in Cassandra via Cassandra's command line utility.
 
       ![Output](images/cassandra_cli_output.png)
