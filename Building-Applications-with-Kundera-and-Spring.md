@@ -8,7 +8,8 @@ Being an object mapper, Kundera can be used at DAO layer to persist and retrieve
 In order to configure Spring application with Kudnera you only need to create one xml file named appContext.xml for spring.  is a bean configuration file for spring. 
 
 
- **appContext.xml**
+ **appContext.xml** :
+
 It is a XML file for spring configuration. All bean creation configurations can be specified here. Create a bean called emf-p for Local Entity Manager Factory for persistence-unit “cassandra-pu”.
 
 ```
@@ -36,7 +37,7 @@ class="org.springframework.orm.jpa.persistenceunit.DefaultPersistenceUnitManager
 ```
 
 
-### Creating/Injecting EntityManager/EntityManagerFactory
+**Creating/Injecting EntityManager/EntityManagerFactory** :
 
 For container managed Entity Manager, use persistence context annotation, and provide persistence-unit name and type of persistence context at field level annotation for creating entity manager.
 
@@ -53,7 +54,7 @@ private EntityManagerFactory emf;
 ```
 
 
-**Create Entity Manager **
+**Create Entity Manager**
 
 ```
 private EntityManager em = emf.createEntityManager ();
@@ -65,7 +66,7 @@ Take an example to implement polyglot persistence using Spring with Kundera.
 A sample project for same is available at
 https://github.com/impetus-opensource/Kundera/tree/trunk/examples
 
- **applicationContext.xml **:
+ **applicationContext.xml**:
 ```	
 	<bean id="emf-p"
 	class="org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean">
@@ -106,7 +107,7 @@ class="org.springframework.orm.jpa.persistenceunit.DefaultPersistenceUnitManager
 
 ```
 
- **Persistence.xml **:
+ **Persistence.xml** :
 Create three persistence-unit one for cassandra-pu one for mongo-pu and last one for polyglot persistence i.e. cassandra-pu,mongo-pu.
 
 ```
