@@ -176,4 +176,4 @@ You should be able to see following screens if your project is deployed properly
 
 Now validate that Employee data which is stored in Cassandra via Cassandra's command line utility.
 
-       ![Output](images/cassandra_cli_output.png)
+       ![Cli output](images/cassandra_cli_output.png)
