@@ -14,7 +14,7 @@ Kundera (along with Relational databases) currently supports following NoSQL dat
 </tr>
 <tr>
 <td><a href ="http://www.mongodb.org/" target="_blank">MongoDB</a></td>
-<td>2.9.1</td>
+<td>2.0.4</td>
 </tr>
 <tr>
 <td><a href ="http://redis.io/" target="_blank">Redis</a></td>
