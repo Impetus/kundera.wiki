@@ -10,7 +10,7 @@ Kundera (along with Relational databases) currently supports following NoSQL dat
 </tr>
 <tr>
 <td><a href ="http://hbase.apache.org/" target="_blank">HBase</a> </td>
-<td>0.94.3</td>
+<td>0.96</td>
 </tr>
 <tr>
 <td><a href ="http://www.mongodb.org/" target="_blank">MongoDB</a></td>
