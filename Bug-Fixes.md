@@ -1,3 +1,27 @@
+## Release 2.13
+### Github Bug Fixes:
+https://github.com/impetus-opensource/Kundera/issues/614
+https://github.com/impetus-opensource/Kundera/issues/613
+https://github.com/impetus-opensource/Kundera/issues/612
+https://github.com/impetus-opensource/Kundera/issues/611
+https://github.com/impetus-opensource/Kundera/issues/610
+https://github.com/impetus-opensource/Kundera/issues/607
+https://github.com/impetus-opensource/Kundera/issues/605
+https://github.com/impetus-opensource/Kundera/issues/603
+https://github.com/impetus-opensource/Kundera/issues/599
+https://github.com/impetus-opensource/Kundera/issues/598
+https://github.com/impetus-opensource/Kundera/issues/597
+https://github.com/impetus-opensource/Kundera/issues/581
+https://github.com/impetus-opensource/Kundera/issues/565
+https://github.com/impetus-opensource/Kundera/issues/527
+https://github.com/impetus-opensource/Kundera/issues/491
+https://github.com/impetus-opensource/Kundera/issues/487
+https://github.com/impetus-opensource/Kundera/issues/452
+https://github.com/impetus-opensource/Kundera/issues/431
+https://github.com/impetus-opensource/Kundera/issues/195
+
+
+
 ## Release 2.12
 ### Github Bug Fixes:
 1. https://github.com/impetus-opensource/Kundera/issues/596
