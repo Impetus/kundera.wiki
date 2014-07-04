@@ -11,6 +11,7 @@
 1. https://github.com/impetus-opensource/Kundera/issues/599
 1. https://github.com/impetus-opensource/Kundera/issues/598
 1. https://github.com/impetus-opensource/Kundera/issues/597
+1. https://github.com/impetus-opensource/Kundera/issues/589
 1. https://github.com/impetus-opensource/Kundera/issues/581
 1. https://github.com/impetus-opensource/Kundera/issues/565
 1. https://github.com/impetus-opensource/Kundera/issues/527
