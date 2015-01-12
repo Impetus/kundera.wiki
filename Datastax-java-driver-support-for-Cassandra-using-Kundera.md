@@ -12,7 +12,7 @@ In order to use kundera-cassandra-ds-driver with maven based project, need to ad
             <groupId>com.impetus.kundera.client</groupId>
             <artifactId>kundera-cassandra-ds-driver</artifactId>
             <version>2.11</version>
-</dependancy>
+</dependency>
 ```
 
 ### Persistence unit configuration :
