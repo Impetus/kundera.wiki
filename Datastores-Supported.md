@@ -14,11 +14,11 @@ Kundera (along with Relational databases) currently supports following NoSQL dat
 </tr>
 <tr>
 <td><a href ="http://www.mongodb.org/" target="_blank">MongoDB</a></td>
-<td>2.0.4</td>
+<td>2.6.3</td>
 </tr>
 <tr>
 <td><a href ="http://redis.io/" target="_blank">Redis</a></td>
-<td>2.6.6</td>
+<td>2.8.5</td>
 </tr>
 <tr>
 <td><a href ="http://www.oracle.com/technetwork/products/nosqldb/overview/index.html" target="_blank">Oracle NoSQL</a> </td>
@@ -34,7 +34,7 @@ Kundera (along with Relational databases) currently supports following NoSQL dat
 </tr>
 <tr>
 <td><a href ="http://www.elasticsearch.org/" target="_blank">Elastic Search</a></td>
-<td>0.90.3</td>
+<td>1.4.2</td>
 </tr>
 </table>
 ***
