@@ -32,10 +32,10 @@ All you have to do is to put a property named "kundera.ddl.auto.prepare" under <
 <property name="kundera.ddl.auto.prepare" value="validate" />
 ```
 
-**Note:** In case you want to generate secondary indexes on entity columns, you have to specify this using annotation @Index at entity class like this:
+**Note:** In case you want to generate secondary indexes on entity columns, you have to specify this using annotation @IndexCollection at entity class like this:
 
 
-_@Index(index = true, columns = {name of columns})_
+_@IndexCollection(columns = { @Index(name = "") })_
 
 
 ## How to use
@@ -72,7 +72,7 @@ _@Index(index = true, columns = {name of columns})_
 ```
 @Entity
 @Table(name = "PERSONNEL", schema = "KunderaExamples@cassandra")
-@Index(index = true, columns = { "PERSON_NAME", "AGE" })
+@IndexCollection(columns = { @Index(name = "PERSON_NAME"), @Index(name = "AGE") })
 public class Personnel
 {
     @Id
@@ -159,6 +159,6 @@ Keyspace: KunderaExamples:
       Compaction Strategy: org.apache.cassandra.db.compaction.SizeTieredCompactionStrategy
 ```
 
-Since we specified only two columns(AGE and PERSON_NAME) in columns attribute of @Index annotation, indexes are created on only these two columns.
+Since we specified only two columns(AGE and PERSON_NAME) in columns attribute of @IndexCollection annotation, indexes are created on only these two columns.
 
 [[Home]]
