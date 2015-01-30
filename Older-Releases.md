@@ -1,5 +1,10 @@
 **Note:** From release 2.3 onwards, we've stopped uploading Jars with dependencies due to space constraints. You are advised either to download artifacts using maven or build from source. 
-
+## Kundera 2.2.1 :
+## Kundera 2.2.1 :
+## Kundera 2.2.1 :
+## Kundera 2.2.1 :
+## Kundera 2.2.1 :
+## Kundera 2.2.1 :
 ## Kundera 2.2.1 :
 
 [kundera-cassandra-2.2.1](https://github.com/downloads/impetus-opensource/Kundera/kundera-cassandra-2.2.1-jar-with-dependencies.jar)
