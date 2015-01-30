@@ -1,5 +1,16 @@
 **Note:** From release 2.3 onwards, we've stopped uploading Jars with dependencies due to space constraints. You are advised either to download artifacts using maven or build from source. 
 
+## Kundera 2.2.1 :
+
+[kundera-cassandra-2.2.1](https://github.com/downloads/impetus-opensource/Kundera/kundera-cassandra-2.2.1-jar-with-dependencies.jar)
+
+[kundera-hbase-2.2.1](https://github.com/downloads/impetus-opensource/Kundera/kundera-hbase-2.2.1-jar-with-dependencies.jar)
+
+[kundera-mongo-2.2.1](https://github.com/downloads/impetus-opensource/Kundera/kundera-mongo-2.2.1-jar-with-dependencies.jar)
+
+[kundera-rdbms-2.2.1](https://github.com/downloads/impetus-opensource/Kundera/kundera-rdbms-2.2.1-jar-with-dependencies.jar)
+
+[kundera-rest-2.2.1](https://github.com/downloads/impetus-opensource/Kundera/kundera-rest-2.2.1-jar-with-dependencies.jar)
 
 ## Kundera 2.2:
 
