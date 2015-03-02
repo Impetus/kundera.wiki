@@ -1,4 +1,4 @@
-Kundera is upgraded to be compatible with Cassandra 2.1+ from 2.15.1 onwards. Cassandra 2.1+ came with a new feature of User Defined Types and support on creating indexes on collections. From 2.15.1 these features are now enabled in Kundera.
+Kundera is upgraded to be compatible with Cassandra 2.1+ from 2.15.1 onwards. Cassandra 2.1+ came with a number of new features and improvements which include support for User Defined Types and creating indexes on collections. From 2.15.1 these features are now enabled in Kundera.
 
 ## Why support it?
 Using User-Defined Types, one can store small group of related data together with the main data, instead of using another columnfamlily, etc. For example, we can have a single field of custom type _address_ with fields _street_, _city_ and _pin_ in it.
