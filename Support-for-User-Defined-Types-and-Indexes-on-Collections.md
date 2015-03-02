@@ -91,7 +91,7 @@ To enable querying on elements in a collection, you have to declare the collecti
 
     @Entity
     @Table(name="collection_example", schema="keyspace@PU")
-    @IndexCollection{@Index(“phoneNums”)} //index on collection
+    @IndexCollection(columns = { @Index(“phoneNums”) }) //index on collection
     public class CollectionExample
     {
 
