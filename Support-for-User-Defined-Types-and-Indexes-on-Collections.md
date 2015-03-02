@@ -1,0 +1,112 @@
+Kundera is upgraded to be compatible with Cassandra 2.1+ from 2.15.1 onwards and its main features like UDT support and creating indexes on collections are now enabled in Kundera.
+
+## Why support it?
+Using User-Defined Types, one can store small group of related data together with the main data, instead of using another columnfamlily, etc. For example, we can have a single field of custom type _address_ with fields _street_, _city_ and _pin_ in it.
+
+## Set CQL version 3:
+UDTs are supported only on CQL3. So, make sure you set CQL to version 3 as shown below.
+
+    EntityManagerFactory emf = Persistence.createEntityManagerFactory("cassandra_pu");
+    EntityManager em = emf.createEntityManager();
+    em.setProperty("cql.version", "3.0.0");
+
+## How to use UDTs?
+In Kundera, you can register an UDT by creating a class annotated with `@Embeddable` annotation and defining the desired fields in it.
+
+**Example:**
+
+    @Embeddable
+    public class Address
+    {
+    	@Column 
+       	private String street;
+    	@Column 
+       	private String city;
+    	@Column
+       	private String pin;
+	
+      //Setters and Getters
+    }
+
+This will create the defined type in the database, equivalent to:
+
+    CREATE TYPE "keyspace"."Address" (
+    street text,
+    city text,
+    pin text
+    );
+
+Now, to use this type in your entity, define a field of this type and annotate it with `@Embedded `annotation.
+**Example:**
+
+    @Entity
+    @Table(name="user", schema="keyspace@PU")
+    public class User
+    {
+
+        @Id
+        @Column
+        private int userid;
+        @Column  
+        private String firstname; 
+        @Embedded
+        private Address address;
+	
+        //Setters and Getters
+    }
+
+Equivalent columnfamily in cassandra:
+
+    CREATE TABLE "UdtTest".person_udt (
+        "userid" int PRIMARY KEY,
+        firstname text,
+        address frozen<Address>
+    );
+
+## Handling data:
+You can now store, retrieve data by using setters and getters of that type.
+
+**Example:**
+
+    //set fields of UDT
+    Address address = new Address();
+    address.setStreet(“mystreet”);
+    address.setCity(“mycity”);
+    address.setPin(“mypin”);
+
+    User user = new User();
+    user.setUserid(1);
+    user.setFirstname(“myname”);
+    user.setAddress(address); //set UDT in entity
+    enityManager.persist(user); //persist
+
+    //similar retrieving
+    User user = entityManager.find(User.class, 1);
+    String city = user.getAddress().getCity().
+
+## Indexes on Collections:
+To enable querying on elements in a collection, you have to declare the collection field in `@IndexCollection`.
+
+**Example:**
+
+    @Entity
+    @Table(name="collection_example", schema="keyspace@PU")
+    @IndexCollection{@Index(“phoneNums”)} //index on collection
+    public class CollectionExample
+    {
+
+        @Id
+        @Column
+        private int userid;
+        @Column  
+        private String firstname; 
+        @Column  
+        private List<String> phoneNums; 
+	
+        //Setters and Getters
+    }
+
+
+## Limitations:
+*  Support for list of UDTs (on our road map)
+*  Querying on fields inside UDTs
