@@ -112,4 +112,5 @@ To enable querying on elements in a collection, you have to declare the collecti
 *  Support for list of UDTs (on our road map)
 *  Querying on fields inside UDTs
 
+
 PS:- Kundera, also supports Embeddables on CQL version 2 implemented using super columns. [Here](https://github.com/impetus-opensource/Kundera/wiki/Embedded-super-columns-in-Cassandra) is the reference for more information on this.
