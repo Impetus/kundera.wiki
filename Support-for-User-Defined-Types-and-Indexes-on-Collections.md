@@ -1,4 +1,4 @@
-Kundera is upgraded to be compatible with Cassandra 2.1+ from 2.15.1 onwards and its main features like UDT support and creating indexes on collections are now enabled in Kundera.
+Kundera is upgraded to be compatible with Cassandra 2.1+ from 2.15.1 onwards. Cassandra 2.1+ came with a new feature of User Defined Types and support on creating indexes on collections. From 2.15.1 these features are now enabled in Kundera.
 
 ## Why support it?
 Using User-Defined Types, one can store small group of related data together with the main data, instead of using another columnfamlily, etc. For example, we can have a single field of custom type _address_ with fields _street_, _city_ and _pin_ in it.
@@ -11,7 +11,15 @@ UDTs are supported only on CQL3. So, make sure you set CQL to version 3 as shown
     em.setProperty("cql.version", "3.0.0");
 
 ## How to use UDTs?
-In Kundera, you can register an UDT by creating a class annotated with `@Embeddable` annotation and defining the desired fields in it.
+If you have a defined type in the database, which is equivalent to:
+
+    CREATE TYPE "keyspace"."Address" (
+    street text,
+    city text,
+    pin text
+    );
+
+In Kundera, you can register this UDT by creating a class annotated with `@Embeddable` annotation and defining the desired fields in it.
 
 **Example:**
 
@@ -28,15 +36,8 @@ In Kundera, you can register an UDT by creating a class annotated with `@Embedda
       //Setters and Getters
     }
 
-This will create the defined type in the database, equivalent to:
-
-    CREATE TYPE "keyspace"."Address" (
-    street text,
-    city text,
-    pin text
-    );
-
 Now, to use this type in your entity, define a field of this type and annotate it with `@Embedded `annotation.
+
 **Example:**
 
     @Entity
@@ -110,3 +111,5 @@ To enable querying on elements in a collection, you have to declare the collecti
 ## Limitations:
 *  Support for list of UDTs (on our road map)
 *  Querying on fields inside UDTs
+
+PS:- Kundera, also supports Embeddables on CQL version 2 implemented using super columns. [Here](https://github.com/impetus-opensource/Kundera/wiki/Embedded-super-columns-in-Cassandra) is the reference for more information on this.
