@@ -15,7 +15,7 @@ Aggregations enable basic numerical operations to be directly performed over the
 ## How to execute aggregated query? 
 Following are the steps to perform aggregations over data stored in NoSQL.
 
-1.  Specify the indexer in the persistence unit:
+* Specify the indexer in the persistence unit:
 
 ```
 <persistence-unit name="esIndexerTest">
@@ -33,7 +33,7 @@ Following are the steps to perform aggregations over data stored in NoSQL.
 	</persistence-unit>
 ```
 
-1. Specify the fields in  @IndexCollection on which aggregation need to be performed.
+*  Specify the fields in  @IndexCollection on which aggregation need to be performed.
  
 ```
 @IndexCollection(columns = { @com.impetus.kundera.index.Index(name = "price") })
@@ -43,7 +43,7 @@ public class Product
      private int price;
 }
 ```
-1. Now aggregations can be performed on the price field, below are the query examples. 
+*  Now aggregations can be performed on the price field, below are the query examples. 
 
 ## Examples: 
  
@@ -54,8 +54,10 @@ String minQuery = "Select min(p.price) from Product p";
 
 Query query = em.createQuery(minQuery);
 Double output = query.getResultList().get(0);
+
+//output is the minimum value of price.
 ```
-output is the minimum value of price.
+
 
 To find the maximum value of Price
 
