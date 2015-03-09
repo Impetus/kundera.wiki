@@ -13,7 +13,7 @@ Aggregations enable basic numerical operations to be directly performed over the
 4. Average
  
 ## How to execute aggregated query? 
-Following are the steps to perform aggregations over data stored in NoSQL.
+Following are the steps to start aggregations over data stored in NoSQL.
 
 * Specify the indexer in the persistence unit:
 
@@ -66,8 +66,9 @@ String maxQuery = "Select max(p.price) from Product p";
 
 Query query = em.createQuery(maxQuery);
 Double output = query.getResultList().get(0);
+
+//output is the maximum value of price.
 ```
-output is the maximum value of price.
 
 Similarly, to find average and sum below mentioned queries can be used.
 
@@ -84,6 +85,7 @@ For more details, please refer this test case:
 https://github.com/impetus-opensource/Kundera/blob/9a1d5d9a6692803d97c2de41a1fe88cca16139d5/src/kundera-elastic-search/src/test/java/com/impetus/client/es/ESAggregationTest.java#L119
 
 
-## Limitation
+### TODO
 
-With 2.15.1, support is enabled with Cassandra only.
+* With 2.15.1, support is enabled with Cassandra only and will be extended to other clients also.
+* Support for operations like Group by, having, order by, etc. (which can also be implemented using aggregations) will be added in subsequent release. 
