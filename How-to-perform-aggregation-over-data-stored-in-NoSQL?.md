@@ -15,7 +15,7 @@ Aggregations enable basic numerical operations to be directly performed over the
 ## How to execute aggregated query? 
 Following are the steps to perform aggregations over data stored in NoSQL.
 
-1. Specify the indexer in the persistence unit:
+Specify the indexer in the persistence unit:
 
     ```
 <persistence-unit name="esIndexerTest">
