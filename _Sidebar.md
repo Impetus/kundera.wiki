@@ -25,6 +25,7 @@
      * [Support for Mapped superclass](https://github.com/impetus-opensource/Kundera/wiki/Mapped-SuperClass-Support)<br/>
      * [Object to NoSQL Data Mapping](https://github.com/impetus-opensource/Kundera/wiki/Object-to-NoSQl-Data-mapping)<br/>
      * [Support for Cassandra's User Defined Types and Indexes on Collections](https://github.com/impetus-opensource/Kundera/wiki/Support-for-User-Defined-Types-and-Indexes-on-Collections)<br/>
+     * [Support for aggregation](https://github.com/impetus-opensource/Kundera/wiki/How-to-perform-aggregation-over-data-stored-in-NoSQL%3F)<br/>
 * **Configuration**
      * [[Common Configuration]]
      * [[Data store Specific Configuration]]
@@ -50,4 +51,3 @@
 * [[FAQ]]<br/>
 * [Production deployments](https://github.com/impetus-opensource/Kundera/wiki/Kundera-in-Production-Deployments)
 * [Feedback](https://github.com/impetus-opensource/Kundera/wiki/Feedback)
-
