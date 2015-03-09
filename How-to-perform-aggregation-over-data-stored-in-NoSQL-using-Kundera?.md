@@ -1,9 +1,9 @@
-From Kundera 2.15.1 onwards, aggregation query can also be executed over the data stored in different NoSQL datastores (_For now this support is enabled in Cassandra_) 
+From Kundera 2.15.1 onwards, aggregation query can also be executed over the data stored in different NoSQL data stores
 
 
 ## Why aggregations are needed?
 
-Aggregations enables basic numerical operations to be directly performed over the field values. However, most of the NoSQL datastores do not provide this support. By using Kundera along with Elasticsearch as indexing data store you can perform these operations.
+Aggregations enable basic numerical operations to be directly performed over the field values. However, most of the NoSQL data stores do not provide this support. By using Kundera along with Elasticsearch as indexing data store you can perform these operations.
 
 ## Supported operations
 
@@ -47,30 +47,41 @@ public class Product
 
 ## Examples: 
  
-To find minimum value in Price column 
+To find the minimum value of Price
 
 ```
 String minQuery = "Select min(p.price) from Product p";
 
 Query query = em.createQuery(minQuery);
-List resultList = query.getResultList();
+Double output = query.getResultList().get(0);
 ```
-resultList contains the minimum value of price 
+output is the minimum value of price.
 
-To find maximum value in Price column
+To find the maximum value of Price
 
 ```
 String maxQuery = "Select max(p.price) from Product p";
 
 Query query = em.createQuery(maxQuery);
-List resultList = query.getResultList();
+Double output = query.getResultList().get(0);
 ```
-resultList contains the maximum value of price
+output is the maximum value of price.
 
-Similarly, to find average and sum below query can be used.
+Similarly, to find average and sum below mentioned queries can be used.
 
 ```
 String sumQuery = "Select sum(p.price) from Product p";
 
 String avgQuery = "Select avg(p.price) from Product p";
 ```
+
+
+
+For more details, please refer this test case:
+
+https://github.com/impetus-opensource/Kundera/blob/9a1d5d9a6692803d97c2de41a1fe88cca16139d5/src/kundera-elastic-search/src/test/java/com/impetus/client/es/ESAggregationTest.java#L119
+
+
+## Limitation
+
+With 2.15.1, support is enabled with Cassandra only.
