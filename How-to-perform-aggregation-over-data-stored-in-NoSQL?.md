@@ -15,9 +15,9 @@ Aggregations enable basic numerical operations to be directly performed over the
 ## How to execute aggregated query? 
 Following are the steps to perform aggregations over data stored in NoSQL.
 
-Specify the indexer in the persistence unit:
+1.  Specify the indexer in the persistence unit:
 
-    ```
+```
 <persistence-unit name="esIndexerTest">
         <provider>com.impetus.kundera.KunderaPersistence</provider>
         <properties>
@@ -33,7 +33,7 @@ Specify the indexer in the persistence unit:
 	</persistence-unit>
 ```
 
-2. Specify the fields in  @IndexCollection on which aggregation need to be performed.
+1. Specify the fields in  @IndexCollection on which aggregation need to be performed.
  
 ```
 @IndexCollection(columns = { @com.impetus.kundera.index.Index(name = "price") })
@@ -43,7 +43,7 @@ public class Product
      private int price;
 }
 ```
-3. Now aggregations can be performed on the price field, below are the query examples. 
+1. Now aggregations can be performed on the price field, below are the query examples. 
 
 ## Examples: 
  
