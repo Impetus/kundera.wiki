@@ -85,7 +85,7 @@ For more details, please refer this test case:
 https://github.com/impetus-opensource/Kundera/blob/9a1d5d9a6692803d97c2de41a1fe88cca16139d5/src/kundera-elastic-search/src/test/java/com/impetus/client/es/ESAggregationTest.java#L119
 
 
-### TODO
+### TO-DO
 
-* With 2.15.1, support is enabled with Cassandra only and will be extended to other clients also.
-* Support for operations like Group by, having, order by, etc. (which can also be implemented using aggregations) will be added in subsequent release. 
+* Currently aggregate query support is enabled only with Cassandra which need to be extended for other clients as well.
+* Support for clauses like Group by, having, order by, etc. will also be added in subsequent releases. 
