@@ -5,10 +5,12 @@ Using User-Defined Types, one can store small group of related data together wit
 
 ## Set CQL version 3:
 UDTs are supported only on CQL3. So, make sure you set CQL to version 3 as shown below.
-
-    EntityManagerFactory emf = Persistence.createEntityManagerFactory("cassandra_pu");
+```
+    Map<String, Object> puProperties = new HashMap<String, Object>();
+    puProperties.put(CassandraConstants.CQL_VERSION, CassandraConstants.CQL_VERSION_3_0);
+    EntityManagerFactory emf = Persistence.createEntityManagerFactory("cassandra_pu", puProperties);
     EntityManager em = emf.createEntityManager();
-    em.setProperty("cql.version", "3.0.0");
+```
 
 ## How to use UDTs?
 If you have a defined type in the database, which is equivalent to:
