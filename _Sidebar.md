@@ -29,10 +29,10 @@
 * **Configuration**
      * [[Common Configuration]]
      * [[Data store Specific Configuration]]
-          * [Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Cassandra-Specific-Features)
-          * [HBase](https://github.com/impetus-opensource/Kundera/wiki/HBase-Specific-Features)
+          * [Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Cassandra-Specific-Features)        
           * [MongoDB](https://github.com/impetus-opensource/Kundera/wiki/MongoDB-Specific-Features)
           * [Neo4j] (https://github.com/impetus-opensource/Kundera/wiki/Neo4J-Specific-Configuration)<br/>
+* [Kundera with HBase] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-HBase)<br/>
 * [Kundera with OracleNoSQL] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL)<br/>
 * [Kundera with Couchdb] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-with--Couchdb)<br/>
 * [Kundera with Redis] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-over-Redis)<br/>

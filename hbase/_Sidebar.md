@@ -1,4 +1,4 @@
-**[[Kundera HBase]]**
+**[[Kundera with HBase]]**
 
 * [[HBase Specific Features]]<br/>
 
