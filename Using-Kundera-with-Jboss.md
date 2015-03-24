@@ -34,7 +34,7 @@ To begin a transaction, call the UserTransaction.begin method. When all the enti
 
 The code below shows an example of application managed persistence context:
 ```
-@PersistenceContext
+@PersistenceUnit
 EntityManagerFactory emf;
 EntityManager em;
 @Resource
