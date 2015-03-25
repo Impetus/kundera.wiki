@@ -5,7 +5,7 @@ Google Web Toolkit is an open source set of tools that allows web developers to 
 ## Setting up a GWT project :  
 
 1) Download and Install: 
-   Got to http://www.gwtproject.org/download.html and download the GWT Plugin and Web toolkit .
+   Go to http://www.gwtproject.org/download.html and download the GWT Plugin and Web toolkit .
 
    In order to set up the plugin for eclipse please use the following link: 
       http://www.gwtproject.org/usingeclipse.html
@@ -358,7 +358,7 @@ private static void getApplicationToken(String persistentUnit) {
  ```
 9) To start performing data operations using Kundera via GWT you must first create a session token by invoking getApplicationToken Method which initializes EMF and then you can invoke the rest calls using the session token.
 
-10) The request objects should be json encoded objects and and response retrieved will also be same :
+10) The request objects should be json encoded objects and response retrieved will also be same :
 
 Sample Encoded response and objects sent across :
 Request for persisting a sample User entity object:
