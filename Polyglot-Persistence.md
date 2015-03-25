@@ -4,7 +4,6 @@ Kundera is a powerful JPA based object-datastore mapping library (ORM equivalent
 
 Polyglot Persistence (or Cross-datastore persistence as many call it) is the latest additions to its feather. If your business objects are distributed across multiple databases, all you have to do is create entity classes, their relationship and specify which database you want them to be stored into. You perform CRUD operations on them using JPA API and rest is taken care of by Kundera. It automatically stores/ searches different entities into/ from their intended datastores.
 
-Kundera doesn't support JoinByPrimaryKeyColumn as of now, It's a proposed feature that we are planning to take up in next releases.
 
 You can [get started with Kundera in 5 minutes](http://github.com/impetus-opensource/Kundera/wiki/Getting-Started-in-5-minutes) if you are new. You can download latest release of Kundera [from here](https://github.com/impetus-opensource/Kundera/wiki/Stable-Release).
 
