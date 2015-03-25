@@ -50,13 +50,15 @@ CREATE TABLE "User" (
 ```
 Kundera facilitates using key features of Cassandra with utmost ease. A brief explanation for the same can be found at the respective links below:
 
-* Composite/Compound key (Please refer [here](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera#compositecompound-key-in-cassandra))
+* [Composite/Compound key](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera#compositecompound-key-in-cassandra)
 
 * [Secondary Indexes](https://github.com/impetus-opensource/Kundera/wiki/Secondary-Index-Mapping-in-Cassandra)
 
 * [Embedded Super Columns](https://github.com/impetus-opensource/Kundera/wiki/Embedded-super-columns-in-Cassandra)
 
 * [Native CQL3 to Object Mapping](https://github.com/impetus-opensource/Kundera/wiki/Native-CQL3-to-object-mapping)
+
+* [User Defined Types](https://github.com/impetus-opensource/Kundera/wiki/Support-for-User-Defined-Types-and-Indexes-on-Collections)
 
 ### JPA Association modelling
 As a JPA solution, Kundera maps each associated entity in JPA way, (e.g., each associated entity in separate table). However keeping recent development around Cassandra,MongoDB etc in mind,Kundera team is analyzing and working on alternative path on dealing with association handling.
