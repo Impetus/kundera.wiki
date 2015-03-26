@@ -6,11 +6,11 @@ Kundera (along with Relational databases) currently supports following NoSQL dat
 </tr>
 <tr>
 <td><a href ="http://cassandra.apache.org/" target="_blank">Cassandra</a></td>
-<td>1.2.9 & 2.0.4 & 2.1+</td>
+<td>2.1+ & 2.0.4 & 1.2.9</td>
 </tr>
 <tr>
 <td><a href ="http://hbase.apache.org/" target="_blank">HBase</a> </td>
-<td>0.96 & 1.0</td>
+<td>1.0 & 0.96</td>
 </tr>
 <tr>
 <td><a href ="http://www.mongodb.org/" target="_blank">MongoDB</a></td>
@@ -22,7 +22,7 @@ Kundera (along with Relational databases) currently supports following NoSQL dat
 </tr>
 <tr>
 <td><a href ="http://www.oracle.com/technetwork/products/nosqldb/overview/index.html" target="_blank">Oracle NoSQL</a> </td>
-<td>2.0.26 & 3.0.5</td>
+<td>3.0.5 & 2.0.26</td>
 </tr>
 <tr>
 <td><a href ="http://www.neo4j.org/" target="_blank">Neo4j</a></td>
