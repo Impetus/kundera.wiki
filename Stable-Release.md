@@ -107,6 +107,8 @@ Kundera is maven based project and it contains following modules:
    *  cassandra-pelops
    *  cassandra-ds-driver  
 * Kundera-hbase
+   *  kundera-hbase
+   *  kundera-hbase-v2
 * Kundera-mongo
 * Kundera-rest
 * Kundera-tests
