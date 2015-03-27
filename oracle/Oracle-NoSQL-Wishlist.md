@@ -1,11 +1,10 @@
 Here is a compilation of what is not supported currently, but we would like to see them in our kitty for Kundera-OracleNoSQL soon:
 
 1. Element Collections
-2. [Composite Keys](https://github.com/impetus-opensource/Kundera/wiki/Using-Compound-keys-with-Kundera)
-3. [[Primary Key Auto generation]]
-4. [[Schema Generation]]
-5. Native Queries
-6. [[Geospatial Persistence and Queries]]
+2. [[Primary Key Auto generation]]
+3. [[Schema Generation]]
+4. Native Queries
+5. [[Geospatial Persistence and Queries]]
 
 **Also Note:**
 
