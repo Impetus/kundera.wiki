@@ -83,15 +83,13 @@ Caution: javaJdbc app dependency downloads hibernate-entitymanager jar file that
 We are now ready to build our persistence code. First step towards that is writing persistence.xml file, which should be put under conf/META-INF folder:
 
 ```
-xmlns="http://java.sun.com/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
- xsi:schemaLocation="http://java.sun.com/xml/ns/persistence
- 
-<a href="http://java.sun.com/xml/ns/persistence/persistence_2_0.xsd">http://java.sun.com/xml/ns/persistence/persistence_2_0.xsd"</a>
- 
- version="2.0">
+<persistence version="2.0" xmlns="http://java.sun.com/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="http://java.sun.com/xml/ns/persistence http://java.sun.com/xml/ns/persistence/persistence_2_0.xsd">
  <persistence-unit name="cassandra_pu">
  <provider>com.impetus.kundera.KunderaPersistence</provider>
  <class>model.User</class>
+<exclude-unlisted-classes>true</exclude-unlisted-classes>
  <properties>
  <property name="kundera.nodes" value="localhost"/>
  <property name="kundera.port" value="9160"/>
