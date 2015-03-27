@@ -1,5 +1,5 @@
 Unstructured Data? Scalability is not an issue, use NOSQL! 
-Compound keys is one way to achieve faster search over denormalized data. Kundera(2.2 release on-wards) supports compound key.
+Compound keys is one way to achieve faster search over denormalized data. Kundera(2.2 release onwards) supports compound key.
 
 ### How to use:
 You can define compound key with entity definition using **@EmbeddedId** annotation, like:
@@ -25,7 +25,7 @@ public class CompoundKey
     @Column private int tweetId;
     @Column private UUID timeLineId;
 ```
-Here CompoundKey is essentially holding definition for **composite/compound key** for Cassandra or other NOSQls. And we need to define other non row key columns with Primary entity(holding reference of CompoundKey with @EmbeddedId). 
+Here CompoundKey is essentially holding definition for **composite/compound key** for Cassandra or other NOSQls. And we need to define other non-row key columns with Primary entity(holding reference of CompoundKey with @EmbeddedId). 
 
 ### Composite/Compound Key in Cassandra
 Cassandra provides support of [composite key](http://www.datastax.com/docs/1.1/ddl/column_family#composite-columns) via CQL3.0. To use Kundera with composite key support over Cassandra, we need to make sure order of fields defined in embeddable entity(e.g. CompoundKey) should be same as while creating column family script. For example:
@@ -90,7 +90,7 @@ You can refer here for examples:
 * [MongoDB](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-mongo/src/test/java/com/impetus/client/crud/compositeType).
 * [Cassandra](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-cassandra/src/test/java/com/impetus/client/crud/compositeType).
 
-**Note:**Current trunk branch supports it for MongoDB and cassandra. Feature is available with release 2.2 onwards.
+**Note:** Current trunk branch supports it for MongoDB and cassandra. Feature is available with release 2.2 onwards.
 
 
 ***
