@@ -1,1 +1,1 @@
-<iframe src="http://webchat.freenode.net?channels=Kundera&uio=d4" width="647" height="400"></iframe>
+Join`<iframe src="http://webchat.freenode.net?channels=Kundera&uio=d4" width="647" height="400"></iframe>`
