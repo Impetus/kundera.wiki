@@ -51,3 +51,4 @@ Refer this [test case] (https://github.com/impetus-opensource/Kundera/blob/trunk
 
 ## To-Do
 * Enable support for `java.io.File` type field as Large Object. 
+* Enable support for multiple large objects in a single entity. 
