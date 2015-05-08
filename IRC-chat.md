@@ -1,1 +1,1 @@
-Join`<iframe src="http://webchat.freenode.net?channels=Kundera&uio=d4" width="647" height="400"></iframe>`
+[![Demo CountPages alpha](http://share.gifyoutube.com/KzB6Gb.gif)](https://www.youtube.com/watch?v=ek1j272iAmc)
