@@ -1,4 +1,6 @@
 **Note:** From release 2.3 onwards, we've stopped uploading Jars with dependencies due to space constraints. You are advised either to download artifacts using maven or build from source. 
+* [Kundera 2.16] (https://github.com/impetus-opensource/Kundera/archive/kundera-2.16.tar.gz)
+* [Kundera 2.15.1] (https://github.com/impetus-opensource/Kundera/archive/kundera-2.15.1.tar.gz)
 * [Kundera 2.15] (https://github.com/impetus-opensource/Kundera/archive/kundera-2.15.tar.gz)
 * [Kundera 2.14] (https://github.com/impetus-opensource/Kundera/archive/kundera-2.14.tar.gz)
 * [Kundera 2.13.1] (https://github.com/impetus-opensource/Kundera/archive/kundera-2.13.1.tar.gz)
