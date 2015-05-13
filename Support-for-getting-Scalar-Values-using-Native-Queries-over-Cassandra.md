@@ -55,9 +55,9 @@ Thus, retrieving scalar values using native queries over Cassandra has been faci
 * Sample metadata queries:
 
 ```
-      String useNativeSql = "SELECT * FROM system.schema_keyspaces WHERE keyspace_name = 'KunderaExamples'";
-      Query q = entityManager.createNativeQuery(useNativeSql);
-      results = q.getResultList();
+  String useNativeSql = "SELECT * FROM system.schema_keyspaces WHERE keyspace_name = 'KunderaExamples'";
+  Query q = entityManager.createNativeQuery(useNativeSql);
+  results = q.getResultList();
 ```
   
 Refer to test case [CassandraScalarQueriesTest](https://github.com/impetus-opensource/Kundera/blob/3e3c34304aac7ebe6f57893ae3281a75c09f5426/src/kundera-cassandra/cassandra-core/src/test/java/com/impetus/client/crud/CassandraScalarQueriesTest.java) for more on this.
