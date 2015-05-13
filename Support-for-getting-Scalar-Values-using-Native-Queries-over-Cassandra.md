@@ -47,6 +47,9 @@ Keeping this in mind, retrieving scalar values via native queries over Cassandra
       String selectQuery = "SELECT key, state FROM users";
       Query q = entityManager.createNativeQuery(selectQuery);
       List results = q.getResultList();
+
+      Sample Output:
+      results = [{state=UT, key=lorem}, {state=CN, key=ipsum}, {state=IO, key=conneture}]
 ```
 
 `results` is an `ArrayList` of records from the database. Each record is a `Map<String, Object>` where key contains name of the column and value contains corresponding value of the column.
