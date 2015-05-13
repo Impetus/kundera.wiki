@@ -1,5 +1,3 @@
-Retrieving scalar values using native queries over Cassandra has been facilitated from Kundera-2.17. No entity definition is required for retrieving the values.
-
 ### What are Scalar Values?
 
 >Basically, a scalar value is one unit of data. This unit of data can be either a number or a chunk of text.
@@ -11,6 +9,9 @@ In relational database, a scalar value can also refer to a column.
 Column values are always wrapped in an entity. This makes it difficult for getting values that does not have an entity defined (like COUNT, metadata queries, etc). 
 
 Using Scalar Querying, one can overcome this constraint.
+
+Thus, retrieving scalar values using native queries over Cassandra has been facilitated from **Kundera-2.17**. No entity definition is required for retrieving the values.
+
 
 ### Example:
 
@@ -50,6 +51,14 @@ Using Scalar Querying, one can overcome this constraint.
 ```
 
 `results` is an `ArrayList` of records from the database. Each record is a `Map<String, Object>` where key contains name of the column and value contains corresponding value of the column.
+
+* Sample metadata queries:
+
+```
+      String useNativeSql = "SELECT * FROM system.schema_keyspaces WHERE keyspace_name = 'KunderaExamples'";
+      Query q = entityManager.createNativeQuery(useNativeSql);
+      results = q.getResultList();
+```
   
 Refer to test case [CassandraScalarQueriesTest](https://github.com/impetus-opensource/Kundera/blob/3e3c34304aac7ebe6f57893ae3281a75c09f5426/src/kundera-cassandra/cassandra-core/src/test/java/com/impetus/client/crud/CassandraScalarQueriesTest.java) for more on this.
 
