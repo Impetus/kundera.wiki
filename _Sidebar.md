@@ -24,9 +24,10 @@
      * [No hard annotation for schema](https://github.com/impetus-opensource/Kundera/wiki/No-Hard-Annotation-for-Schema-Required)<br/>
      * [Support for Mapped superclass](https://github.com/impetus-opensource/Kundera/wiki/Mapped-SuperClass-Support)<br/>
      * [Object to NoSQL Data Mapping](https://github.com/impetus-opensource/Kundera/wiki/Object-to-NoSQl-Data-mapping)<br/>
-     * [Support for Cassandra's User Defined Types and Indexes on Collections](https://github.com/impetus-opensource/Kundera/wiki/Support-for-User-Defined-Types-and-Indexes-on-Collections)<br/>
+     * [Cassandra's User Defined Types and Indexes on Collections](https://github.com/impetus-opensource/Kundera/wiki/Support-for-User-Defined-Types-and-Indexes-on-Collections)<br/>
      * [Support for aggregation](https://github.com/impetus-opensource/Kundera/wiki/How-to-perform-aggregation-over-data-stored-in-NoSQL%3F)<br/>
      * [GridFS support] (https://github.com/impetus-opensource/Kundera/wiki/GridFS-support-with-Kundera-MongoDB)
+     * [Scalar Queries over Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Support-for-getting-Scalar-Values-using-Native-Queries-over-Cassandra)
 * **Configuration**
      * [[Common Configuration]]
      * [[Data store Specific Configuration]]
