@@ -1,16 +1,15 @@
 ### What are Scalar Values?
 
->Basically, a scalar value is one unit of data. This unit of data can be either a number or a chunk of text.
+> A scalar value is one unit of data. This unit of data can be either a number or a chunk of text.
 
 In relational database, a scalar value can also refer to a column.
 
 ### Why support them?
 
-Column values are always wrapped in an entity. This makes it difficult for getting values that does not have an entity defined (like COUNT, metadata queries, etc). 
+In an object mapper, column values are always wrapped in an entity which makes it difficult for retrieving values that does not have a mapping object defined (e.g. COUNT, metadata queries, etc). 
 
-Using Scalar Querying, one can overcome this constraint.
-
-Thus, retrieving scalar values using native queries over Cassandra has been facilitated from **Kundera-2.17**. No entity definition is required for retrieving the values.
+This issue can be addressed by enabling scalar queries for which no entity definition is required.
+Keeping this in mind, retrieving scalar values via native queries over Cassandra has been facilitated from **Kundera-2.17** onwards. 
 
 
 ### Example:
