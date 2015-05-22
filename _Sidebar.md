@@ -34,6 +34,7 @@
           * [Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Cassandra-Specific-Features)        
           * [MongoDB](https://github.com/impetus-opensource/Kundera/wiki/MongoDB-Specific-Features)
           * [Neo4j] (https://github.com/impetus-opensource/Kundera/wiki/Neo4J-Specific-Configuration)<br/>
+* [Kundera with Mongo] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-MongoDB)<br/>
 * [Kundera with HBase] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-HBase)<br/>
 * [Kundera with OracleNoSQL] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL)<br/>
 * [Kundera with Couchdb] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-with--Couchdb)<br/>
