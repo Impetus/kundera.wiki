@@ -16,6 +16,8 @@ You can configure value as required batch size.
 
 ####Order of Bulk Operation
 
+Bulk operations can be of two types in MongoDB: 
+
 **ORDERED:** Requests included in the bulk operations will be executed in order and will halt on the first failure.
 
 **UNORDERED:** Requests included in the bulk operation will be executed in an undefined order, and all requests will be executed even if some fail.
@@ -26,7 +28,7 @@ By default, Bulk Operation is _UNORDERED_ in Kundera-MongoDB. But you can set th
      em = emf.createEntityManager();
      em.setProperty(MongoDBClientProperties.ORDERED_BULK_OPERATION, true);
 
-By default, WriteConcern is ACKNOWLEDGED. Additionally, you can also change write concern for a particular entityManager instance using: 
+By default, data is saved with ACKNOWLEDGED WriteConcern. Additionally, you can also change write concern for a particular entityManager instance using: 
 
     em.setProperty(MongoDBClientProperties.WRITE_CONCERN, WriteConcern.UNACKNOWLEDGED);
 
@@ -37,8 +39,8 @@ By default, WriteConcern is ACKNOWLEDGED. Additionally, you can also change writ
 
 **Explicit flush:** You can flush explicitly, simply by invoking `entitymanger.flush()` method.
 
-##Under the Hood 
-Kundera uses methods of `BulkWriteOperation` from `Mongo Java Driver` to perform this bulk insert & update.
-
 ##Sample Example
 [MongoBatchProcessorTest](https://github.com/impetus-opensource/Kundera/blob/b5c61bb727993d13085c8474019ba67e822185f2/src/kundera-mongo/src/test/java/com/impetus/client/crud/MongoBatchProcessorTest.java). 
+
+##Under the Hood 
+Kundera uses methods of `BulkWriteOperation` from `Mongo Java Driver` to perform this bulk insert & update.
