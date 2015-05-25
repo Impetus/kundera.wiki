@@ -1,5 +1,5 @@
 ## HBase
-[Apache HBase](hbase.apache.org) is an open-source column-oriented, non-relational, distributed database that supports data versioning and is written in Java. It is developed as part of Apache Software Foundation's Apache Hadoop project and runs on the top of HDFS, providing BigTable-like capabilities for Hadoop. HBase can host very large tables consisting of billions of rows and millions of columns.
+[Apache HBase](http://hbase.apache.org) is an open-source column-oriented, non-relational, distributed database that supports data versioning and is written in Java. It is developed as part of Apache Software Foundation's Apache Hadoop project and runs on the top of HDFS, providing BigTable-like capabilities for Hadoop. HBase can host very large tables consisting of billions of rows and millions of columns.
 
 ## Support
 Being a JPA provider, Kundera provides support for HBase. It allows to perform CRUD and query operation over HBase using JPA specifications. There are two implementations of Kundera for HBase.
@@ -7,7 +7,7 @@ Being a JPA provider, Kundera provides support for HBase. It allows to perform C
 - kundera-hbase-v2
 
 ## kundera-hbase
-To use it, you need to have the following dependecy in your pom.xml.
+To use it, you need to have the following dependency in your pom.xml.
 ```
 <dependency>
      <groupId>com.impetus.kundera.client</groupId>
@@ -16,12 +16,12 @@ To use it, you need to have the following dependecy in your pom.xml.
 </dependency>
 
 ```
-In this implementation a single hTable with multiple column families is used. 
+In this implementation, a single hTable with multiple column families is used. 
 - keyspace ==> hTable
 - entity   ==> column family (a column family for each entity class)
 
 ## kundera-hbase-v2
-To use it, you need to have the following dependecy in your pom.xml.
+To use it, you need to have the following dependency in your pom.xml.
 ```
 <dependency>
      <groupId>com.impetus.kundera.client</groupId>
@@ -30,7 +30,7 @@ To use it, you need to have the following dependecy in your pom.xml.
 </dependency>
 
 ```
-In this implementation multiple hTables are used.
+In this implementation, multiple hTables are used.
 - keyspace ==> namespace 
 - entity   ==> hTable (one hTable for each entity)
 
@@ -62,5 +62,5 @@ For kundera-hbase, refer this [test case](https://github.com/impetus-opensource/
 For kundera-hbase-v2, view this test case for [CRUD](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-hbase/kundera-hbase-v2/src/test/java/com/impetus/client/hbase/crud) and for [Query](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-hbase/kundera-hbase-v2/src/test/java/com/impetus/client/query) 
 
 ## To-Do
-- Enable support for inheritence in kundera-hbase-v2
+- Enable support for inheritance in kundera-hbase-v2
 - Enable support for 'BETWEEN' queries
