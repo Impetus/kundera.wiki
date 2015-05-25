@@ -26,7 +26,6 @@
      * [Object to NoSQL Data Mapping](https://github.com/impetus-opensource/Kundera/wiki/Object-to-NoSQl-Data-mapping)<br/>
      * [Cassandra's User Defined Types and Indexes on Collections](https://github.com/impetus-opensource/Kundera/wiki/Support-for-User-Defined-Types-and-Indexes-on-Collections)<br/>
      * [Support for aggregation](https://github.com/impetus-opensource/Kundera/wiki/How-to-perform-aggregation-over-data-stored-in-NoSQL%3F)<br/>
-     * [GridFS support] (https://github.com/impetus-opensource/Kundera/wiki/GridFS-support-with-Kundera-MongoDB)
      * [Scalar Queries over Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Support-for-getting-Scalar-Values-using-Native-Queries-over-Cassandra)
 * **Configuration**
      * [[Common Configuration]]
@@ -34,9 +33,10 @@
           * [Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Cassandra-Specific-Features)        
           * [MongoDB](https://github.com/impetus-opensource/Kundera/wiki/MongoDB-Specific-Features)
           * [Neo4j] (https://github.com/impetus-opensource/Kundera/wiki/Neo4J-Specific-Configuration)<br/>
-* [Kundera with HBase] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-HBase)<br/>
-* [Kundera with OracleNoSQL] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL)<br/>
 * [Kundera with Couchdb] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-with--Couchdb)<br/>
+* [Kundera with HBase] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-HBase)<br/>
+* [Kundera with MongoDB] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-MongoDB)<br/>
+* [Kundera with OracleNoSQL] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL)<br/>
 * [Kundera with Redis] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-over-Redis)<br/>
 * [Extend Kundera](https://github.com/impetus-opensource/Kundera/wiki/Kundera%27s-Client-Extension-Framework)<br/>
 * [[Sample Codes and Examples]]

@@ -2,6 +2,8 @@
 
 * [[MongoDB Specific Features]]<br/>
 * [[GridFS support with Kundera MongoDB]]<br/>
+* [[Mongo Batch Insert Update]]<br/>
+
 <br/>
 <br/>
 
