@@ -5,8 +5,6 @@ Batch insert/update is an important feature keeping NOSQL and performance in min
 Along with MongoDB, this feature is also available for Cassandra and HBase from 2.1 onwards.
 
 ##How to use 
-In case want to know how to use Kundera, please [refer](https://github.com/impetus-opensource/Kundera/wiki/Getting-Started-in-5-minutes).
-
 **Persistence.xml**: Modify persistence.xml to add a property:
 
 `<property name="kundera.batch.size" value="5000" />`
