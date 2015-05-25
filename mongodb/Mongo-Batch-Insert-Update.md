@@ -7,7 +7,7 @@ Along with MongoDB, this feature is also available for Cassandra and HBase from 
 ##How to use 
 In case want to know how to use Kundera, please [refer](https://github.com/impetus-opensource/Kundera/wiki/Getting-Started-in-5-minutes).
 
-**Persistence.xml**: Modifiy persistence.xml to add a property:
+**Persistence.xml**: Modify persistence.xml to add a property:
 
 `<property name="kundera.batch.size" value="5000" />`
 
