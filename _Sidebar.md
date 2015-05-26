@@ -27,6 +27,7 @@
      * [Cassandra's User Defined Types and Indexes on Collections](https://github.com/impetus-opensource/Kundera/wiki/Support-for-User-Defined-Types-and-Indexes-on-Collections)<br/>
      * [Support for aggregation](https://github.com/impetus-opensource/Kundera/wiki/How-to-perform-aggregation-over-data-stored-in-NoSQL%3F)<br/>
      * [Scalar Queries over Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Support-for-getting-Scalar-Values-using-Native-Queries-over-Cassandra)
+     * [Connection pooling using Kundera Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Using-multiple-node-support-and-load-balancing-policy-in-Kundera)
 * **Configuration**
      * [[Common Configuration]]
      * [[Data store Specific Configuration]]
