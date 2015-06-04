@@ -96,10 +96,28 @@ query = em.createQuery(findAgeByBetween);
 query.setParameter("min", 32);
 query.setParameter("max", 35);
 ```
+* **Select specific field (without where clause)**
+```
+ // select specific field AGE
+String findAge = "Select p.age from PersonCouchDB p";
+query = em.createQuery(findAge);
+```
+* **Perform aggregations (without where clause)**
+
+Kundera supports COUNT MAX MIN SUM and AVG aggregation queries with CouchDB. Currently the support is enabled for queries without WHERE clause only.
+```
+ // run aggregation like MIN SUM COUNT etc
+String findMinAge = "Select MIN(p.age) from PersonCouchDB p";
+query = em.createQuery(findMinAge);
+String findSumAge = "Select SUM(p.age) from PersonCouchDB p";
+query = em.createQuery(findSumAge);
+String findCountAge = "Select COUNT(p.age) from PersonCouchDB p";
+query = em.createQuery(findCountAge);
+```
 * Please refer [CouchDBQueryTest](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-couchdb/src/test/java/com/impetus/client/couchdb/query)for more details over JPA query support.
 
 **_You may also refer [junits](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-couchdb/src/test/java/com/impetus/client/couchdb) for more examples._**
 
 ### To-do
-* Enable SELECT query on a particular column
+* Enable SELECT query on a particular column with WHERE clause
 * Nested AND clause support
