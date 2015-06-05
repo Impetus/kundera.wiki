@@ -114,7 +114,7 @@ query = em.createQuery(findSumAge);
 String findCountAge = "Select COUNT(p.age) from PersonCouchDB p";
 query = em.createQuery(findCountAge);
 ```
-* Please refer [CouchDBQueryTest](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-couchdb/src/test/java/com/impetus/client/couchdb/query)for more details over JPA query support.
+* Please refer [CouchDBQueryTest](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-couchdb/src/test/java/com/impetus/client/couchdb/query) for more details over JPA query support.
 
 **_You may also refer [junits](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-couchdb/src/test/java/com/impetus/client/couchdb) for more examples._**
 
