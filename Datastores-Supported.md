@@ -30,7 +30,7 @@ Kundera (along with Relational databases) currently supports following NoSQL dat
 </tr>
 <tr>
 <td><a href ="http://couchdb.apache.org/" target="_blank">Couchdb</a> </td>
-<td>1.0.4</td>
+<td>1.5.0+</td>
 </tr>
 <tr>
 <td><a href ="http://www.elasticsearch.org/" target="_blank">Elastic Search</a></td>
