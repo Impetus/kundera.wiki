@@ -38,6 +38,9 @@ Person pp1 = em.find(Person.class, "1");    //Not null
 Person pp2 = em.find(Person.class, "2");    //Not null
 Person pp3 = em.find(Person.class, "3");    //Not null
 
+
+em.getTransaction().begin();  //begin new transaction
+
 p2.setPersonName("Junk value");
 em.merge(p2);
 em.getTransaction().rollback();
