@@ -44,7 +44,7 @@ em.getTransaction().rollback();
 pp2 = em.find(Person.class, "2");    //Not null, and person name still "Vivek"
 ```
 
-Refer to test case [EntityTransactionTest](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-cassandra/src/test/java/com/impetus/client/crud/EntityTransactionTest.java) for more on this.
+Refer to test case [EntityTransactionTest](https://github.com/impetus-opensource/Kundera/blob/443126f5011059499e25096d6a56c42b06a22ddf/src/kundera-cassandra/cassandra-core/src/test/java/com/impetus/client/crud/EntityTransactionTest.java) for more on this.
 
 ## Java Transaction API (JTA)
 
