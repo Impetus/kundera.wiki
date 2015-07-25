@@ -1,6 +1,6 @@
 **Note:** _From release 2.3 onwards, we've stopped uploading Jars with dependencies due to space constraints. You are advised either to download artifacts using maven or build from source._
 
-**Latest stable release is: Kundera 2.17**
+**Latest stable release is: Kundera 3.0**
 
 Kundera uses maven as build tool, so build process is not at all difficult. You can either use Kundera in your maven project or build it from source.
 
@@ -41,57 +41,62 @@ Add dependency for Kundera (as given below) under dependencies section. (Include
  <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-cassandra</artifactId>
-   <version>2.17</version>
+   <version>3.0</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-hbase</artifactId>
-   <version>2.17</version>
+   <version>3.0</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-hbase-v2</artifactId>
-   <version>2.17</version>
+   <version>3.0</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-mongo</artifactId>
-   <version>2.17</version>
+   <version>3.0</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-rdbms</artifactId>
-   <version>2.17</version>
+   <version>3.0</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-rest</artifactId>
-   <version>2.17</version>
+   <version>3.0</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-redis</artifactId>
-   <version>2.17</version>
+   <version>3.0</version>
  </dependency>
   <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-oracle-nosql</artifactId>
-   <version>2.17</version>
+   <version>3.0</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-neo4j</artifactId>
-   <version>2.17</version>
+   <version>3.0</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-elastic-search</artifactId>
-   <version>2.17</version>
+   <version>3.0</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.client</groupId>
    <artifactId>kundera-couchdb</artifactId>
-   <version>2.17</version>
+   <version>3.0</version>
+ </dependency>
+ <dependency>
+   <groupId>com.impetus.kundera.client</groupId>
+   <artifactId>kundera-spark</artifactId>
+   <version>3.0</version>
  </dependency>
 ```
 
@@ -117,6 +122,9 @@ Kundera is maven based project and it contains following modules:
 * Kundera-neo4j
 * Kundera-elastic-search
 * Kundera-couchdb
+* Kundera-spark
+   *  kundera-spark-cassandra
+   *  kundera-spark-mongo
 
 ### Setup Git
 
@@ -150,6 +158,7 @@ To build a specific module, you need to execute mvn clean install -P{moduleName}
 * neo4j
 * couchdb
 * elastic-search
+* spark
 
 For example to build hbase, you need to execute:
 
