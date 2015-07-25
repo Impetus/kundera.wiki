@@ -36,7 +36,7 @@ Add dependency for Kundera (as given below) under dependencies section. (Include
  <dependency>
    <groupId>com.impetus.kundera.core</groupId>
    <artifactId>kundera-core</artifactId>
-   <version>2.17</version>
+   <version>3.0</version>
  </dependency>
  <dependency>
    <groupId>com.impetus.kundera.client</groupId>
