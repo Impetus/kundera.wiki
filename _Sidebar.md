@@ -39,6 +39,7 @@
 * [Kundera with MongoDB] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-MongoDB)<br/>
 * [Kundera with OracleNoSQL] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL)<br/>
 * [Kundera with Redis] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-over-Redis)<br/>
+* [Kundera with Spark] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-Spark)<br/>
 * [Extend Kundera](https://github.com/impetus-opensource/Kundera/wiki/Kundera%27s-Client-Extension-Framework)<br/>
 * [[Sample Codes and Examples]]
    * [Datastax Java Driver Support](https://github.com/impetus-opensource/Kundera/wiki/Datastax-java-driver-support-for-Cassandra-using-Kundera)
