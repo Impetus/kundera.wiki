@@ -154,11 +154,15 @@ General Format:
 
 * _SQL query:_ Result of this SQL Query is saved according the above mentioned other parameters
 
- Example: 
+Examples: 
+
+To save in FS as CSV:
 
         String query = "INSERT INTO fs.[src/test/resources/testspark_csv] AS CSV FROM (select * from spark_person)";
         Query q = em.createNativeQuery(query, Person.class);
         q.executeUpdate();
+
+To save in FS as JSON:
 
         query = "INSERT INTO fs.[src/test/resources/testspark_json] AS JSON FROM (select * from spark_person)";
         q = em.createNativeQuery(query, Person.class);
@@ -167,6 +171,5 @@ General Format:
 
 
 For more details find this [testcase](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-spark/spark-core/src/test/java/com/impetus/client/spark/tests).
-
 
 
