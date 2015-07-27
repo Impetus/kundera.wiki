@@ -1,7 +1,7 @@
-This module includes support for HDFS and FS(CSV & JSON). User can write data to a file at HDFS or in your file system as CSV or JSON. Also, this data can be read from there. SQL queries can also be performed over data.
+This module includes support for HDFS and FS(CSV & JSON). User can write data to a file at HDFS or in  file system as CSV or JSON. Also, this data can be read from there. SQL queries can also be performed over data.
 
 ## Support
-To use it, you need to have the following dependency in your pom.xml.
+To use it, you need to have the following dependency in your `pom.xml`.
 
     <dependency>
          <groupId>com.impetus.kundera.client</groupId>
@@ -118,14 +118,43 @@ _Note: currently CSV & JSON formats are supported._
 
 ### Query Operation
 
+**Select all :**
+
     String query = "select * from spark_person"; 
-    List<Person> results = em.createNativeQuery(query).getResultList();
+    List results = em.createNativeQuery(query).getResultList();
+
+**Select with WHERE :**
+
+    String query = "select * from spark_person where salary > 35000";
+    List results = em.createNativeQuery(query).getResultList();
+
+**Select with LIKE :**
+
+    String query = "select * from spark_person where personName like 'kp%'";
+    List results = em.createNativeQuery(query).getResultList();
+
+**Sum (Aggregation) :**
+
+    String query = "select sum(salary) from spark_person";
+    List results = em.createNativeQuery(query).getResultList();
 
 ### Saving data after Querying 
 
-User can save the results of the query in HDFS/FS as CSV or JSON. 
+User can save the results of the query in HDFS/FS or Cassandra as CSV or JSON. 
 
-User needs to mention `INSERT INTO fs` to save in File System or `INSERT INTO hdfs` to save in HDFS. User will provide SQL query in `FROM` clause and format is chosen with `AS` clause. Example: 
+General Format:
+
+**`INSERT INTO <source>.<path to table/file> [AS <fileType>] FROM <SQL query>`**
+
+* _source:_ If user wants to save in file system, its value can be `FS` or `HDFS` and if wants to save in database,  its value is cassandra (currently cassandra is supported)
+
+* _path to table/file:_ For FS/HDFS, its path to directory and for database, its _dbnname.tablename_
+
+* _fileType:_ It is required only for FS/HDFS. It's value casn be CSV or JSON
+
+* _SQL query:_ Result of this SQL Query is saved according the above mentioned other parameters
+
+ Example: 
 
         String query = "INSERT INTO fs.[src/test/resources/testspark_csv] AS CSV FROM (select * from spark_person)";
         Query q = em.createNativeQuery(query, Person.class);
@@ -138,8 +167,6 @@ User needs to mention `INSERT INTO fs` to save in File System or `INSERT INTO hd
 
 
 For more details find this [testcase](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-spark/spark-core/src/test/java/com/impetus/client/spark/tests).
-
-
 
 
 
