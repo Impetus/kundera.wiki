@@ -77,15 +77,25 @@ Here **"spark.master"** and **"spark.app.name"** properties are _mendatory_. Use
 
 ### Basic Configuration 
 
-User need to set the path for hdfs file where he/she wants to save, read or write data and format of data.  User will set these parameters using entity manager level property as shown below:
+User need to set the path for FS/HDFS file where he/she wants to save, read or write data and format of data.  User will set these parameters using entity manager level property as shown below:
+
+For HDFS: 
 
         em.setProperty("kundera.hdfs.inputfile.path", "hdfs://localhost:9000/sparkInputTest/input");
         em.setProperty("kundera.hdfs.outputfile.path", "hdfs://localhost:9000/sparkOutputTest/output");
+
+For FS:
+
+        em.setProperty("kundera.fs.inputfile.path", "src/test/resources/csv_input/")
+        em.setProperty("kundera.fs.outputfile.path", "src/test/resources/csv_output/")
+
+Format:
+
         em.setProperty("format", "json");
 
 _Note: currently CSV & JSON formats are supported._
 
-#### Write- Read Operation
+#### Read-Write Operation
 
         EntityManagerFactory emf = Persistence.createEntityManagerFactory("spark_hdfs_pu");
         EntityManager em = emf.createEntityManager();
@@ -128,7 +138,6 @@ User needs to mention `INSERT INTO fs` to save in File System or `INSERT INTO hd
 
 
 For more details find this [testcase](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-spark/spark-core/src/test/java/com/impetus/client/spark/tests).
-
 
 
 
