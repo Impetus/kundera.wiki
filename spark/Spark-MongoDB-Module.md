@@ -117,7 +117,7 @@ Here **"spark.master"** and **"spark.app.name"** properties are _mendatory_. Use
 
 **Select with LIKE :**
 
-    String query = "select * from spark_person where personName like 'kp%'";
+    String query = "select * from spark_person where personName like 'De%'";
     List results = em.createNativeQuery(query).getResultList();
 
 **Sum (Aggregation) :**
