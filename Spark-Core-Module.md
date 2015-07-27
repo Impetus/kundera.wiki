@@ -1,4 +1,4 @@
-This module includes support for HDFS and FS(CSV & JSON). You can write data to a file at HDFS or in your file system as CSV or JSON. Also, this data can be read from there. Query can also be performed by data via JPQL. 
+This module includes support for HDFS and FS(CSV & JSON). User can write data to a file at HDFS or in your file system as CSV or JSON. Also, this data can be read from there. Query can also be performed by data via JPQL. 
 
 
 ## Support
@@ -12,18 +12,18 @@ To use it, you need to have the following dependency in your pom.xml.
 
 ### Persistence unit configuration
 
- <persistence-unit name="spark_hdfs_pu">
-		<provider>com.impetus.kundera.KunderaPersistence</provider>
-		<properties>
-			<property name="kundera.nodes" value="localhost" />
-			<property name="kundera.port" value="7077" />
-			<property name="kundera.keyspace" value="sparktest" />
-			<property name="kundera.dialect" value="spark" />
-			<property name="kundera.client" value="hdfs" />
-			<property name="kundera.client.lookup.class" value="com.impetus.spark.client.SparkClientFactory" />
-			<property name="kundera.client.property" value="KunderaSparkTest.xml" />
-		</properties>
-	</persistence-unit>
+     <persistence-unit name="spark_hdfs_pu">
+       <provider>com.impetus.kundera.KunderaPersistence</provider>
+       <properties>
+          <property name="kundera.nodes" value="localhost" />
+          <property name="kundera.port" value="7077" />
+          <property name="kundera.keyspace" value="sparktest" />
+          <property name="kundera.dialect" value="spark" />
+          <property name="kundera.client" value="hdfs" />
+          <property name="kundera.client.lookup.class" value="com.impetus.spark.client.SparkClientFactory" />
+          <property name="kundera.client.property" value="KunderaSparkTest.xml" />
+       </properties>
+    </persistence-unit>
 
 ### Spark Related Properties
 
@@ -48,7 +48,7 @@ Sample Property File:
        </datastores>
     </clientProperties>
 
-Here **"spark.master"** and **"spark.app.name"** properties are _mendatory_. You can add more [spark related properties] (http://spark.apache.org/docs/latest/configuration.html#available-properties) as per your need.
+Here **"spark.master"** and **"spark.app.name"** properties are _mendatory_. User can add more [spark related properties] (http://spark.apache.org/docs/latest/configuration.html#available-properties) as per their need.
 
 ### Entity
 
@@ -78,11 +78,12 @@ Here **"spark.master"** and **"spark.app.name"** properties are _mendatory_. You
 
 ### Basic Configuration 
 
-User need to set path for hdfs file where he/she wants to save, read or write data and format of data.  User will set these parameters using entity manager level property as shown below:
+User need to set the path for hdfs file where he/she wants to save, read or write data and format of data.  User will set these parameters using entity manager level property as shown below:
 
         em.setProperty("kundera.hdfs.inputfile.path", "hdfs://localhost:9000/sparkInputTest/input");
         em.setProperty("kundera.hdfs.outputfile.path", "hdfs://localhost:9000/sparkOutputTest/output");
         em.setProperty("format", "json");
+
 _Note: currently CSV & JSON formats are supported._
 
 #### Write- Read Operation
@@ -110,6 +111,22 @@ _Note: currently CSV & JSON formats are supported._
 
     String query = "select * from spark_person"; 
     List<Person> results = em.createNativeQuery(query).getResultList();
+
+### Saving data after Querying 
+
+User can save the results of the query in HDFS/FS as CSV or JSON. 
+
+User needs to mention `INSERT INTO fs` to save in File System or `INSERT INTO hdfs` to save in HDFS. User will provide SQL query in `FROM` clause and format is chosen with `AS` clause. Example: 
+
+        String query = "INSERT INTO fs.[src/test/resources/testspark_csv] AS CSV FROM (select * from spark_person)";
+        Query q = em.createNativeQuery(query, Person.class);
+        q.executeUpdate();
+
+        query = "INSERT INTO fs.[src/test/resources/testspark_json] AS JSON FROM (select * from spark_person)";
+        q = em.createNativeQuery(query, Person.class);
+        q.executeUpdate();
+
+
 
 For more details find this [testcase](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-spark/spark-core/src/test/java/com/impetus/client/spark/tests).
 
