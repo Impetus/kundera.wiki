@@ -130,7 +130,7 @@ _Note: currently CSV & JSON formats are supported._
 
 **Select with LIKE :**
 
-    String query = "select * from spark_person where personName like 'kp%'";
+    String query = "select * from spark_person where personName like 'De%'";
     List results = em.createNativeQuery(query).getResultList();
 
 **Sum (Aggregation) :**
