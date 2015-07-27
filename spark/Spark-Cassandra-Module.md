@@ -134,9 +134,7 @@ Here **"spark.master"** and **"spark.app.name"** properties are _mendatory_. Use
 
 ### Saving data after Querying 
 
-User can save the results of the query in HDFS/FS as CSV or JSON. 
-
-User needs to mention `INSERT INTO fs` to save in File System or `INSERT INTO hdfs` to save in HDFS. User will provide SQL query in `FROM` clause and format is chosen with `AS` clause. Example: 
+Details of syntax can be found [here](https://github.com/impetus-opensource/Kundera/wiki/Spark-Core-Module#saving-data-after-querying).
 
 
 To save in Cassandra: 
