@@ -69,7 +69,7 @@ Insert, Find, Update and Remove operations are straightforward
         em.clear();   //Clear cache before finding record
 
         //Search for data
-        Person peronFound = em.find(PersonMongo.class, "1");        
+        Person personFound = em.find(PersonMongo.class, "1");        
 
         //Update data
         person.setAge(33);
