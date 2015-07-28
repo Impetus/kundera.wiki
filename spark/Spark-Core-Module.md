@@ -144,15 +144,15 @@ User can save the results of the query in HDFS/FS or Cassandra as CSV or JSON.
 
 General Format:
 
-**`INSERT INTO <source>.<path to table/file> [AS <fileType>] FROM <SQL query>`**
+**`INSERT INTO <source>.<path-to-table/file> [AS <file-type>] FROM <sql-query>`**
 
 * _source:_ If user wants to save in file system, its value can be `FS` or `HDFS` and if wants to save in database,  its value is cassandra (currently cassandra is supported)
 
-* _path to table/file:_ For FS/HDFS, its path to directory and for database, its _dbnname.tablename_
+* _path-to-table/file:_ For FS/HDFS, its path to directory and for database, its _dbname.tablename_
 
-* _fileType:_ It is required only for FS/HDFS. It's value can be CSV or JSON
+* _file-type:_ It is required only for FS/HDFS. It's value can be CSV or JSON
 
-* _SQL query:_ Result of this SQL Query is saved according the above mentioned other parameters
+* _sql-query:_ Result of this SQL Query is saved according the above mentioned other parameters
 
 Examples: 
 
