@@ -150,7 +150,7 @@ General Format:
 
 * _path to table/file:_ For FS/HDFS, its path to directory and for database, its _dbnname.tablename_
 
-* _fileType:_ It is required only for FS/HDFS. It's value casn be CSV or JSON
+* _fileType:_ It is required only for FS/HDFS. It's value can be CSV or JSON
 
 * _SQL query:_ Result of this SQL Query is saved according the above mentioned other parameters
 
