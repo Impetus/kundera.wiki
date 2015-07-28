@@ -54,7 +54,7 @@ Sample Property File:
        </datastores>
     </clientProperties>
 
-Here **"spark.master"** and **"spark.app.name"** properties are _mendatory_. User can add more [spark related properties] (http://spark.apache.org/docs/latest/configuration.html#available-properties) as per their need.
+Here **"spark.master"** and **"spark.app.name"** properties are _mandatory_. User can add more [spark related properties] (http://spark.apache.org/docs/latest/configuration.html#available-properties) as per their need.
 
 ### Entity
 
