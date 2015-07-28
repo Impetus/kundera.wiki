@@ -47,7 +47,7 @@ Sample Property File:
        </datastores>
     </clientProperties>
 
-Here **"spark.master"** and **"spark.app.name"** properties are _mendatory_. User can add more [spark related properties] (http://spark.apache.org/docs/latest/configuration.html#available-properties) as per their need.
+Here **"spark.master"** and **"spark.app.name"** properties are _mandatory_. User can add more [spark related properties] (http://spark.apache.org/docs/latest/configuration.html#available-properties) as per their need.
 
 ### Entity
 
@@ -171,5 +171,4 @@ To save in FS as JSON:
 
 
 For more details find this [testcase](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-spark/spark-core/src/test/java/com/impetus/client/spark/tests).
-
 
