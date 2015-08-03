@@ -1,7 +1,7 @@
-This module includes support for HDFS and FS(CSV & JSON). User can write data to a file at HDFS or in  file system as CSV or JSON. Also, this data can be read from there. SQL queries can also be performed over data.
+This module includes support for HDFS and FS(CSV & JSON). A user can write data to a file at HDFS or in  the file system as CSV or JSON. Also, the data can be read from there. SQL queries can also be performed over data.
 
 ## Support
-To use it, you need to have the following dependency in your `pom.xml`.
+To use it, user needs to add the following dependency in `pom.xml`.
 
     <dependency>
          <groupId>com.impetus.kundera.client</groupId>
@@ -77,7 +77,7 @@ Here **"spark.master"** and **"spark.app.name"** properties are _mandatory_. Use
 
 ### Basic Configuration 
 
-User need to set the path for FS/HDFS file where he/she wants to save, read or write data and format of data.  User will set these parameters using entity manager level property as shown below:
+User need to set the path & format of data for FS/HDFS file where he/she wants to save, read or write data.  User will set these parameters using entity manager level properties as shown below:
 
 For HDFS: 
 
@@ -146,7 +146,7 @@ General Format:
 
 **`INSERT INTO <source>.<path-to-table/file> [AS <file-type>] FROM <sql-query>`**
 
-* _source:_ If user wants to save in file system, its value can be `FS` or `HDFS` and if wants to save in database,  its value is cassandra (currently cassandra is supported)
+* _source:_ If user wants to save in file system, its value can be `FS` or `HDFS` and if wants to save in database,  its value is `cassandra` (currently cassandra is supported)
 
 * _path-to-table/file:_ For FS/HDFS, its path to directory and for database, its _dbname.tablename_
 
@@ -172,3 +172,8 @@ To save in FS as JSON:
 
 For more details find this [testcase](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-spark/spark-core/src/test/java/com/impetus/client/spark/tests).
 
+### Limitations
+* SQL queries are supported not JPA queries (like in other modules of Kundera).
+* Currently supported Databases are `MongoDB` & `Cassandra`.
+* Currently CSV & JSON fomats are supported for FS & HDFS.
+* Query output can be saved in the CSV & JSON formats for FS & HDFS and only in `Cassandra` database. It can't be saved in `MongoDB`.  
