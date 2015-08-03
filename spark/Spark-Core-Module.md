@@ -176,4 +176,4 @@ For more details find this [testcase](https://github.com/impetus-opensource/Kund
 * SQL queries are supported not JPA queries (like in other modules of Kundera).
 * Currently supported Databases are `MongoDB` & `Cassandra`.
 * Currently CSV & JSON fomats are supported for FS & HDFS.
-* Query output can be saved in the CSV & JSON formats for FS & HDFS and only in `Cassandra` database. It can't be saved in `MongoDB`.  
+* Query output can be saved in the CSV & JSON formats for FS & HDFS. If the user wants to save it in `Cassandra`, then dependency for `kundera-spark-cassandra` is needed and can be found [here](https://github.com/impetus-opensource/Kundera/wiki/Spark-Cassandra-Module#support). It can't be saved in `MongoDB`.  
