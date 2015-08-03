@@ -146,4 +146,6 @@ To save in FS as JSON:
 
 For more details find the [testcase](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-spark/spark-mongodb/src/test/java/com/impetus/spark/client/SparkMongoClientTest.java).
 
+### Limitations
 
+Please [check](https://github.com/impetus-opensource/Kundera/wiki/Spark-Core-Module#limitations) for limitations.
