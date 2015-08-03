@@ -148,4 +148,4 @@ For more details find the [testcase](https://github.com/impetus-opensource/Kunde
 
 ### Limitations
 
-Please [check](https://github.com/impetus-opensource/Kundera/wiki/Spark-Core-Module#limitations) for limitations.
+Please refer [this](https://github.com/impetus-opensource/Kundera/wiki/Spark-Core-Module#limitations) for limitations.
