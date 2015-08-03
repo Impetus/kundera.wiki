@@ -2,7 +2,7 @@ This module includes support for Cassandra. User can perform Read-Write & Query 
 
 
 ## Support
-To use it, you need to have the following dependency in your pom.xml.
+To use it, user needs to add the following dependency in pom.xml.
 
     <dependency>
          <groupId>com.impetus.kundera.client</groupId>
@@ -134,7 +134,7 @@ Here **"spark.master"** and **"spark.app.name"** properties are _mandatory_. Use
 
 ### Saving data after Querying 
 
-Details of syntax can be found [here](https://github.com/impetus-opensource/Kundera/wiki/Spark-Core-Module#saving-data-after-querying).
+Details of the syntax can be found [here](https://github.com/impetus-opensource/Kundera/wiki/Spark-Core-Module#saving-data-after-querying).
 
 
 To save in Cassandra: 
@@ -158,7 +158,6 @@ To save in FS as JSON:
 
 
 For more details find the [testcase](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-spark/spark-cassandra/src/test/java/com/impetus/client/spark).
-
 
 
 
