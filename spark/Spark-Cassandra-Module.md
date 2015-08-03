@@ -159,5 +159,6 @@ To save in FS as JSON:
 
 For more details find the [testcase](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-spark/spark-cassandra/src/test/java/com/impetus/client/spark).
 
-
+### Limitations:
+Please [check](https://github.com/impetus-opensource/Kundera/wiki/Spark-Core-Module#limitations) for limitations.
 
