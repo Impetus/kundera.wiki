@@ -2,7 +2,7 @@ This module includes support for MongoDB. User can perform Read-Write & Query op
 
 
 ## Support
-To use it, you need to have the following dependency in your `pom.xml`.
+To use it, user needs to add the following dependency in pom.xml.
 
     <dependency>
          <groupId>com.impetus.kundera.client</groupId>
@@ -128,7 +128,7 @@ Here **"spark.master"** and **"spark.app.name"** properties are _mandatory_. Use
 
 ### Saving data after Querying 
 
-Details of syntax can be found [here](https://github.com/impetus-opensource/Kundera/wiki/Spark-Core-Module#saving-data-after-querying).
+Details of the syntax can be found [here](https://github.com/impetus-opensource/Kundera/wiki/Spark-Core-Module#saving-data-after-querying).
 
 To save in FS as CSV:
 
@@ -145,6 +145,5 @@ To save in FS as JSON:
 
 
 For more details find the [testcase](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-spark/spark-mongodb/src/test/java/com/impetus/spark/client/SparkMongoClientTest.java).
-
 
 
