@@ -9,7 +9,7 @@ Being a JPA provider, Kundera provides support for Spark. It allows to perform r
 Spark does not provide the update or delete operation over data. It's a data processing tool used for processing huge amount of data and most of its use cases are related to analytics. So, keeping Spark's philosophy in mind, Kundera provides support only for read-write and querying over data.  
 
 
-Kundera provides 3 modules with Spark:
+Kundera provides 4 modules with Spark:
 
 * **spark-core :**
 This is the core module & mandatory for using kundera-spark. Also, it deals with HDFS and FS(CSV & JSON) part.
@@ -19,5 +19,4 @@ This module is designed for Cassandra. It can be used to read-write and do SQL q
 Similarly, this module is designed for MongoDB.
 * **spark-teradata :** 
 This module is designed for performing read/write operation with Teradata. Currently only read operations are supported in this module, for write operations support will be added soon.
-
 To use this module you need to add [teradata jdbc driver] (http://downloads.teradata.com/download/connectivity/jdbc-driver) in classpath for spark to be able to read via it.
