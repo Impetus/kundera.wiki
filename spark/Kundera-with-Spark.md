@@ -17,4 +17,7 @@ This is the core module & mandatory for using kundera-spark. Also, it deals with
 This module is designed for Cassandra. It can be used to read-write and do SQL querying on data in cassandra.
 * **spark-mongodb :** 
 Similarly, this module is designed for MongoDB.
+* **spark-teradata :** 
+This module is designed for performing read/write operation with Teradata. Currently only read operations are supported in this module, for write operations support will be added soon.
 
+To use this module you need to add [teradata jdbc driver] (http://downloads.teradata.com/download/connectivity/jdbc-driver) in classpath for spark to be able to read via it.
