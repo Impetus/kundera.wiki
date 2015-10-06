@@ -87,6 +87,19 @@ You can now store, retrieve data by using setters and getters of that type.
     User user = entityManager.find(User.class, 1);
     String city = user.getAddress().getCity().
 
+##Collection of UDTs:
+In addition to UDT fields, Kundera also supports Collections of UDTs and it can be used by annotating the field with `@ElementCollection`
+
+**Example:**
+
+    addresses map<text, frozen<address>>
+
+The above field in Cassandra is equivalent to the following in mapped Java entity:
+
+    @ElementCollection
+    Map<String, Address> addresses;
+
+
 ## Indexes on Collections:
 To enable querying on elements in a collection, you have to declare the collection field in `@IndexCollection`.
 
@@ -111,7 +124,6 @@ To enable querying on elements in a collection, you have to declare the collecti
 
 
 ## Limitations:
-*  Support for list of UDTs (on our road map)
 *  Querying on fields inside UDTs
 
 
