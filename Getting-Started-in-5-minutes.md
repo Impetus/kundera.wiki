@@ -108,9 +108,7 @@ Make sure to put it under a META-INF folder in your classpath.
 			<property name="kundera.port" value="9160"/>
 			<property name="kundera.keyspace" value="KunderaExamples"/>
 			<property name="kundera.dialect" value="cassandra"/>
-			<property name="kundera.client.lookup.class" value="com.impetus.client.cassandra.pelops.PelopsClientFactory" />
-			<property name="kundera.cache.provider.class" value="com.impetus.kundera.cache.ehcache.EhCacheProvider"/>
-            <property name="kundera.cache.config.resource" value="/ehcache-test.xml"/>   				
+			<property name="kundera.client.lookup.class" value="com.impetus.client.cassandra.thrift.ThriftClientFactory" />			
 		</properties>		
 	</persistence-unit>
 </persistence>
