@@ -24,30 +24,7 @@ mvn eclipse:clean eclipse:eclipse
 	<version>1.0-SNAPSHOT</version>
 	<name>KunderaPOC</name>
 	<url>http://maven.apache.org</url>
-	<repositories>
-		<repository>
-		    <id>sonatype-nexus</id>
-		    <name>Kundera Public Repository</name>
-		    <url>https://oss.sonatype.org/content/repositories/releases</url>
-		    <releases>
-			<enabled>true</enabled>
-		    </releases>
-		    <snapshots>
-			<enabled>false</enabled>
-		    </snapshots>
-	      </repository>
-  	      <repository>
-		<id>kundera-missing</id>
-		<name>Kundera Public Missing Resources Repository</name>
-		<url>http://kundera.googlecode.com/svn/maven2/maven-missing-resources</url>
-		<releases>
-			<enabled>true</enabled>
-		</releases>
-		<snapshots>
-			<enabled>true</enabled>
-		</snapshots>
-	</repository>
-	</repositories>
+	
 	<dependencies>
 		<dependency>
 			<groupId>com.impetus.kundera.client</groupId>
