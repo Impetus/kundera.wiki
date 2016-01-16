@@ -2,9 +2,8 @@ Here is a compilation of what is not supported currently, but we would like to s
 
 1. Element Collections
 2. [[Primary Key Auto generation]]
-3. [[Schema Generation]]
-4. Native Queries
-5. [[Geospatial Persistence and Queries]]
+3. Native Queries
+4. [[Geospatial Persistence and Queries]]
 
 **Also Note:**
 
