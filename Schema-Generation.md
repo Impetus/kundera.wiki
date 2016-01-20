@@ -38,6 +38,9 @@ All you have to do is to put a property named "kundera.ddl.auto.prepare" under <
 _@IndexCollection(columns = { @Index(name = "someFieldName") })_
 
 
+Here, _someFieldName_ is JPA column name.
+
+
 ## How to use
 
 ### persistence.xml
