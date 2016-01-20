@@ -35,7 +35,7 @@ All you have to do is to put a property named "kundera.ddl.auto.prepare" under <
 **Note:** In case you want to generate secondary indexes on entity columns, you have to specify this using annotation @IndexCollection at entity class like this:
 
 
-_@IndexCollection(columns = { @Index(name = "") })_
+_@IndexCollection(columns = { @Index(name = "someFieldName") })_
 
 
 ## How to use
@@ -72,7 +72,7 @@ _@IndexCollection(columns = { @Index(name = "") })_
 ```
 @Entity
 @Table(name = "PERSONNEL", schema = "KunderaExamples@cassandra")
-@IndexCollection(columns = { @Index(name = "PERSON_NAME"), @Index(name = "AGE") })
+@IndexCollection(columns = { @Index(name = "personName"), @Index(name = "age") })
 public class Personnel
 {
     @Id
