@@ -28,17 +28,19 @@ To use it, user needs to add the following dependency in pom.xml:
 		<properties>
 			<property name="kundera.nodes" value="quickstart.cloudera" />
 			<property name="kundera.port" value="7051" />
+			<property name="kundera.keyspace" value="kudutest" />
 			<property name="kundera.client" value="kudu" />
-			<property name="kundera.client.lookup.class" value="com.impetus.kudu.client.KuduDBClientFactory" />
+			<property name="kundera.ddl.auto.prepare" value="create" />
+			<property name="kundera.client.lookup.class" value="com.impetus.client.kudu.KuduDBClientFactory" />
 		</properties>
 	</persistence-unit>
 
 # Features:
 
 - **CRUD** 
- - User can **C**reate, **R**ead, **U**pdate and **D**elete data in Kudu Table using Kundera. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-kudu/src/test/java/com/impetus/client/kudu/crud/PersonKuduTest.java).
+ - User can **C**reate, **R**ead, **U**pdate and **D**elete data in Kudu Table using Kundera. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-kudu/src/test/java/com/impetus/client/kudu/crud/KuduCRUDTest.java).
 - **Basic Select Queries**
- - User can perform basic **SELECT** queries with `WHERE` clause. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-kudu/src/test/java/com/impetus/client/kudu/crud/PersonKuduTest.java).
+ - User can perform basic **SELECT** queries with `WHERE` clause. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-kudu/src/test/java/com/impetus/client/kudu/query/KuduQueryTest.java).
 
 - **Schema Generation**
  - User can automatically generate schema by using `kundera.ddl.auto.prepare` property in Persistence Unit. Check [Schema-Generation](https://github.com/impetus-opensource/Kundera/wiki/Schema-Generation) for more details.
