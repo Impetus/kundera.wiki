@@ -1,4 +1,4 @@
-This module includes support for HDFS and FS(CSV & JSON). User can write data to a file at HDFS or in  the file system as CSV or JSON. Also, the data can be read from there. SQL queries can also be performed over data.
+This module includes support for HDFS and FS(CSV & JSON). User can read/write data from/to a file at HDFS or in  the file system as CSV or JSON. SQL queries can also be performed over data.
 
 ## Support
 To use it, user needs to add the following dependency in `pom.xml`.
