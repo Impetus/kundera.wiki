@@ -1,4 +1,4 @@
-Recently we did performance test over Kundera-2.0.5. This release enable us to fully utilize usage of secondary index support provided by cassandra. So here are details (given below) :
+Recently we did performance test over Kundera. This release enable us to fully utilize usage of secondary index support provided by cassandra. So here are details (given below) :
 
 ### Release: 2.0.5
  * Enviornment: Amazon AWS ubuntu large instance (ami-09965860).
