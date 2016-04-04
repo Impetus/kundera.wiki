@@ -1,0 +1,150 @@
+Using JPA is never that easy. A user needs to have understanding of `EntityManagerFactory`, `EntityManager` and many more JPA related things. 
+
+Kundera always try to make things simple for users but under the shades of JPA. We tried to make things simpler with Kundera Wieldy. Kundera Wieldy follows a simple data as an object strategy. Using this light weight API, user can perform JPA operations directly on objects rather than creating traditional `EntityManagerFactory`, `EntityManager`.
+
+**Kundera Normal Approach :**
+
+        User user = new User();
+        user.setUserId("0001");
+        user.setFirstName("John");
+        user.setLastName("Smith");
+        user.setCity("London");
+
+        EntityManagerFactory emf = Persistence.createEntityManagerFactory("cassandra_pu");
+        EntityManager em = emf.createEntityManager();
+
+        em.persist(user);
+        em.close();    
+        emf.close(); 
+
+**Kundera Wieldy Approach :**
+
+        User user = new User();
+        user.setUserId("0001");
+        user.setFirstName("John");
+        user.setLastName("Smith");
+        user.setCity("London");
+        user.save();
+
+## How to Use
+
+###JSON instead of persistence.xml
+
+Rather than creating a `META-INF/persistence.xml` user needs to add a JSON properties fie in classpath.
+Example: `client-properties.json`:
+
+    {
+      "com.impetus.kundera.dataasobject.entities.Employee,com.impetus.kundera.dataasobject.entities.Department": {
+        "kundera.nodes": "localhost",
+        "kundera.port": "9160",
+        "kundera.client": "cassandra",
+        "kundera.keyspace": "DAOTest",
+        "kundera.ddl.auto.prepare": "update",
+        "cql.version": "3.0.0",
+        "kundera.client.lookup.class": "com.impetus.client.cassandra.thrift.ThriftClientFactory"
+        }
+    }
+
+###Minor Change in POJO 
+
+POJO class needs to **`extends DefaultKunderaEntity<EntityName, IdDatatype>`**
+
+**Usual Kundera Entity :**
+
+    @Entity
+    public class User 
+    {
+        @Id
+        private String userId;
+
+        @Column
+        private String firstName;
+
+        @Column
+        private String lastName;
+
+        @Column
+        private String city;
+
+        // Getters & Setters
+    }
+
+**Kundera Wieldy Entity :**
+
+    @Entity
+    public class User extends DefaultKunderaEntity<User, String>
+    {
+        @Id
+        private String userId;
+
+        @Column
+        private String firstName;
+
+        @Column
+        private String lastName;
+
+        @Column
+        private String city;
+
+        // Getters & Setters
+    }
+
+###Basic configuration
+
+Before performing any operation on object, User needs to use `bind()` method.
+
+     User.bind("client-properties.json", User.class);
+
+Internally it will create `EntityManagerFactory` and `EntityManager`.
+
+After performing all operations, in the end use `unbind()` method
+
+     User.unbind();
+
+Internally this will close instances of `EntityManagerFactory` and `EntityManager`.
+
+##Supported Operation :
+
+###CRUD
+
+     User.bind("client-properties.json", User.class);
+
+     User user = new User();
+     user.setUserId("101");
+     user.setFirstName("John");
+     user.setLastName("Smith");
+     user.setCity("London");
+
+     // Save
+     user.save();
+
+     //Find
+     User u = new User().find(101);
+
+     u.setFirstName("Adam");
+
+     //Update
+     u.update();
+
+     //Delete
+     u.delete();
+
+Refer [Testcase](https://github.com/impetus-opensource/Kundera/blob/trunk/examples/data-as-object-example/src/test/java/com/impetus/kundera/dataasobject/crud/CassandraCRUDTest.java) for more Details.
+
+###Query
+
+**JPA Query:**
+
+    List<Book> results = new Book().query("select b from Book b where b.bookId=1");
+
+**Native Query:**
+
+    List results = new Book().query("select \"TITLE\" from \"Book\"", QueryType.NATIVE);
+
+Refer [Testcase](https://github.com/impetus-opensource/Kundera/blob/trunk/examples/data-as-object-example/src/test/java/com/impetus/kundera/dataasobject/query/CassandraQueryTest.java) for more Details.
+
+
+
+
+
+
