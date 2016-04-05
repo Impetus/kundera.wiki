@@ -148,7 +148,7 @@ Native queryies (_e.g. CQL queries for cassandra_) can be done using `query()` m
 Refer [Testcase](https://github.com/impetus-opensource/Kundera/blob/trunk/examples/data-as-object-example/src/test/java/com/impetus/kundera/dataasobject/query/CassandraQueryTest.java) for more Details.
 
 
-Additional Features:
+##Additional Features:
 
 If a user is using Kundera only for one datastore i.e. all the entities are having same configuration. Then, don't need to repeat same config for all the entity classes. This config should be used:
 
