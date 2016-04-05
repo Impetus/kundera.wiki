@@ -1,6 +1,6 @@
 Using JPA is never that easy. A user needs to have understanding of `EntityManagerFactory`, `EntityManager` and many more JPA related things. 
 
-Kundera always try to make things simple for users but under the shades of JPA. We tried to make things simpler with Kundera Wieldy. Kundera Wieldy follows a simple data as an object strategy. Using this light weight API, user can perform JPA operations directly on objects rather than creating traditional `EntityManagerFactory`, `EntityManager`.
+Kundera always try to make things simple for users but under the shades of JPA. We tried to make things simpler with Kundera Wieldy. Kundera Wieldy follows a simple **data as an object** strategy. Using this light weight API, user can perform JPA operations directly on objects rather than creating traditional `EntityManagerFactory`, `EntityManager`.
 
 **Kundera Normal Approach :**
 
@@ -47,7 +47,7 @@ Example: `client-properties.json`:
 
 ###Minor Change in POJO 
 
-POJO class needs to **`extends DefaultKunderaEntity<EntityName, IdDatatype>`**
+POJO class needs to **`extends DefaultKunderaEntity<EntityName, IdDatatype>`**. All the remaining things are same.
 
 **Usual Kundera Entity :**
 
@@ -95,9 +95,9 @@ Before performing any operation on object, User needs to use `bind()` method.
 
      User.bind("client-properties.json", User.class);
 
-Internally it will create `EntityManagerFactory` and `EntityManager`.
+Internally it will create `EntityManagerFactory` and `EntityManager` instances.
 
-After performing all operations, in the end use `unbind()` method
+After performing all operations, in the end user needs to use `unbind()` method
 
      User.unbind();
 
@@ -135,16 +135,37 @@ Refer [Testcase](https://github.com/impetus-opensource/Kundera/blob/trunk/exampl
 
 **JPA Query:**
 
+JPA queries can be done using `query()` method. Example:
+
     List<Book> results = new Book().query("select b from Book b where b.bookId=1");
 
 **Native Query:**
+
+Native queryies (_e.g. CQL queries for cassandra_) can be done using `query()` method with `QueryType.NATIVE`. Example:
 
     List results = new Book().query("select \"TITLE\" from \"Book\"", QueryType.NATIVE);
 
 Refer [Testcase](https://github.com/impetus-opensource/Kundera/blob/trunk/examples/data-as-object-example/src/test/java/com/impetus/kundera/dataasobject/query/CassandraQueryTest.java) for more Details.
 
 
+Additional Features:
 
+If a user is using Kundera only for one datastore i.e. all the entities are having same configuration. Then, don't need to repeat same config for all the entity classes. This config should be used:
 
+    {
+      "all": {
+        "kundera.nodes": "localhost",
+        "kundera.port": "9160",
+        "kundera.client": "cassandra",
+        "kundera.keyspace": "DAOTest",
+        "kundera.ddl.auto.prepare": "update",
+        "cql.version": "3.0.0",
+       "kundera.client.lookup.class": "com.impetus.client.cassandra.thrift.ThriftClientFactory"
+      }
+    }
 
+##Limitation
 
+- Working fine for simple entities. Not tested for embedded entities, entities having relations(e.g. _one to many_).
+- Transactions are not supported.
+- No way to clear entity manager level cache.
