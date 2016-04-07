@@ -1,6 +1,6 @@
 Are you a non JPA developer but still wish to leverage the capabilities of Kundera ? Kundera always tries to make things simple for users but under the shades of JPA where  user needs to have an understanding of `EntityManagerFactory`, `EntityManager` and many more JPA related things. 
  
-We have tried to make things simpler with Kundera Wieldy. Kundera Wieldy follows a simple **data as an object** strategy. Using this light weight API, user can perform JPA operations directly on objects rather than creating traditional `EntityManagerFactory`, `EntityManager`.
+We have tried to make things simpler with Kundera - Data As Object. Using Data As Object light weight API, user can perform JPA operations directly on objects rather than creating traditional `EntityManagerFactory`, `EntityManager`.
 
 **Kundera Normal Approach :**
 
@@ -17,7 +17,7 @@ We have tried to make things simpler with Kundera Wieldy. Kundera Wieldy follows
         em.close();    
         emf.close(); 
 
-**Kundera Wieldy Approach :**
+**Data As Object Approach :**
 
         User user = new User();
         user.setUserId("0001");
@@ -30,7 +30,7 @@ We have tried to make things simpler with Kundera Wieldy. Kundera Wieldy follows
 
 ###JSON instead of persistence.xml
 
-Rather than creating a `META-INF/persistence.xml` user needs to add a JSON properties fie in classpath.
+Rather than creating a `META-INF/persistence.xml` user needs to add a JSON properties file in classpath.
 Example: `client-properties.json`:
 
     {
@@ -69,7 +69,7 @@ POJO class needs to **`extends DefaultKunderaEntity<EntityName, IdDatatype>`**. 
         // Getters & Setters
     }
 
-**Kundera Wieldy Entity :**
+**Data As Object Entity :**
 
     @Entity
     public class User extends DefaultKunderaEntity<User, String>
@@ -161,6 +161,24 @@ If a user is using Kundera only for one datastore i.e. all the entities are havi
         "kundera.ddl.auto.prepare": "update",
         "cql.version": "3.0.0",
        "kundera.client.lookup.class": "com.impetus.client.cassandra.thrift.ThriftClientFactory"
+      }
+    }
+
+##Polyglot
+
+Data As Object is in **experimental phase**. For polyglot, user needs to add `persistence.xml`(_same Kundera route_). Check [wiki](https://github.com/impetus-opensource/Kundera/wiki/Polyglot-Persistence) for polyglot for more details. 
+
+Additionly in JSON properties file user needs to add `kundera.pu` name as shown below:
+
+    {
+      "com.impetus.kundera.dataasobject.entities.User": {
+        "kundera.pu": "twirdbms"
+      },
+      "com.impetus.kundera.dataasobject.entities.Tweets": {
+        "kundera.pu": "twingo"
+      },
+     "com.impetus.kundera.dataasobject.entities.Video": {
+        "kundera.pu": "twissandra"
       }
     }
 
