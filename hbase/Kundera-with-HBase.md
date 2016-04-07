@@ -48,9 +48,6 @@ This implementation supports complex queries (nested AND OR queries), CRUD and q
                         <property name="kundera.ddl.auto.prepare" value="create" />
                         <property name="kundera.client.lookup.class"
                                 value="com.impetus.client.hbase.HBaseClientFactory" />
-                        <property name="kundera.cache.provider.class"
-                                value="com.impetus.kundera.cache.ehcache.EhCacheProvider" />
-                        <property name="kundera.cache.config.resource" value="/ehcache-test.xml" />
                 </properties>
 </persistence-unit>
 
