@@ -182,6 +182,8 @@ Additionly in JSON properties file user needs to add `kundera.pu` name as shown 
       }
     }
 
+Refer [Testcase](https://github.com/impetus-opensource/Kundera/blob/trunk/examples/data-as-object-example/src/test/java/com/impetus/kundera/dataasobject/polyglot/PolyglotTest.java) for more Details.
+
 ##Limitation
 
 - Working fine for simple entities. Not tested for embedded entities, entities having relations(e.g. _one to many_).
