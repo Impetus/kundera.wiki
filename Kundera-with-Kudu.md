@@ -1,6 +1,3 @@
-**NOTE:** This will be available in upcoming Kundera **3.4**. Till then, it can be built from trunk. 
-
-
 # Apache Kudu
 
 [Kudu](http://getkudu.io/docs/introduction.html) is a columnar storage manager developed for the Hadoop platform. Kudu shares the common technical properties of Hadoop ecosystem applications: it runs on commodity hardware, is horizontally scalable, and supports highly available operation.
