@@ -2,6 +2,9 @@ Are you a non JPA developer but still wish to leverage the capabilities of Kunde
  
 We have tried to make things simpler with Kundera - Data As Object. Using Data As Object light weight API, user can perform JPA operations directly on objects rather than creating traditional `EntityManagerFactory`, `EntityManager`.
 
+
+_**Note:** This is an experimental feature. We would love to hear from you, the valuable feedback._
+
 **Kundera Normal Approach :**
 
         User user = new User();
