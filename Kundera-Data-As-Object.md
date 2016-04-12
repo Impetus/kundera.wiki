@@ -28,6 +28,14 @@ We have tried to make things simpler with Kundera - Data As Object. Using Data A
 
 ## How to Use
 
+To use it, user needs to add the following dependency in `pom.xml` in addition to the client dependencies:
+
+    <dependency>
+         <groupId>com.impetus.kundera.client</groupId>
+         <artifactId>data-as-object</artifactId>
+         <version>${kundera.version}</version>
+    </dependency>
+
 ###JSON instead of persistence.xml
 
 Rather than creating a `META-INF/persistence.xml` user needs to add a JSON properties file in classpath.
