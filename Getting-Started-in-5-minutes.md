@@ -85,6 +85,7 @@ Make sure to put it under a META-INF folder in your classpath.
 			<property name="kundera.port" value="9160"/>
 			<property name="kundera.keyspace" value="KunderaExamples"/>
 			<property name="kundera.dialect" value="cassandra"/>
+            <property name="kundera.ddl.auto.prepare" value="create" />
 			<property name="kundera.client.lookup.class" value="com.impetus.client.cassandra.thrift.ThriftClientFactory" />			
 		</properties>		
 	</persistence-unit>
