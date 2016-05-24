@@ -133,20 +133,7 @@ public class User
 
 ### Create Keyspace and Column family in cassandra
 
-```
-amresh@impetus-ubuntu:/usr/local/apache-cassandra-1.2.5/bin$ ./cassandra-cli --host localhost --port 9160
-Connected to: "Test Cluster" on localhost/9160
-Welcome to the Cassandra CLI.
-Type 'help;' or '?' for help.
-Type 'quit;' or 'exit;' to quit.
-[default@unknown]create keyspace KunderaExamples;
-[default@unknown]use KunderaExamples;
-[default@KunderaExamples]create column family users with comparator=UTF8Type and default_validation_class=UTF8Type and key_validation_class=UTF8Type;
-
-81852270-2374-11e1-0000-242d50cf1fdd
-Waiting for schema agreement...
-... schemas agree across the cluster
-```
+If you are using `kundera.ddl.auto.prepare` property in your `persistence.xml` (included above), there is no need to create keyspace and tables in Cassandra. 
 
 ### Run below program.
 
