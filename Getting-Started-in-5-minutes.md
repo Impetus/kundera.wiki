@@ -1,4 +1,4 @@
-We are going to give an example on persisting an object into Cassandra. But you are free to choose your own favourite data-store. (HBase, MongoDB and any relational database are other supported options in Kundera as of now.)
+We are going to give an example on persisting an object into Cassandra. But you are free to choose your own favorite [data-store](https://github.com/impetus-opensource/Kundera/wiki/Datastores-Supported).
 
 ## Set up Cassandra server
 
@@ -6,11 +6,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
 
 ## Download and include Kundera Jar
 
-   You can download Kundera dependency jar (only kundera-cassandra required for this example) from maven repository by including below code snippet into you pom.xml for your maven project and running
- 
-```
-mvn eclipse:clean eclipse:eclipse
-```
+   You can download Kundera dependency jar (only kundera-cassandra required for this example) from maven repository by including below code snippet into your pom.xml for your maven project.
 
 
 ### POM.xml
@@ -45,30 +41,6 @@ mvn eclipse:clean eclipse:eclipse
 	</build>
 </project>
 ```
-# Note :
- 
-* Kundera from 2.12 release onwards has become JPA2.1 compliant whose one of the per-requisite is JDK1.7.
-  Support over JPA 2.0 can be found in older branches (kundera-{project-version}-1.x)
-
-* With 2.9.1 release onwards artifact group id has been changed from
-
-```
-		<dependency>
-			<groupId>com.impetus.client</groupId>
-			<artifactId>kundera-cassandra</artifactId>
-			<version>2.9</version>
-		</dependency>
-
-```
-TO
-```
-		<dependency>
-			<groupId>com.impetus.kundera.client</groupId>
-			<artifactId>kundera-cassandra</artifactId>
-			<version>${kundera.version}</version>
-		</dependency>
-```
-
 
 ## Write persistence.xml file
 
@@ -91,6 +63,8 @@ Make sure to put it under a META-INF folder in your classpath.
 	</persistence-unit>
 </persistence>
 ```
+
+You can build the project by running `mvn clean install -DskipTests` command.
 
 ## Write Entity class
 
@@ -217,6 +191,29 @@ RowKey: 0001
 => (column=last_name, value=Smith, timestamp=1323551942371)
 
 1 Row Returned.
+```
+# Note :
+ 
+* Kundera from 2.12 release onwards has become JPA2.1 compliant whose one of the per-requisite is JDK1.7.
+  Support over JPA 2.0 can be found in older branches (kundera-{project-version}-1.x)
+
+* With 2.9.1 release onwards artifact group id has been changed from
+
+```
+		<dependency>
+			<groupId>com.impetus.client</groupId>
+			<artifactId>kundera-cassandra</artifactId>
+			<version>2.9</version>
+		</dependency>
+
+```
+TO
+```
+		<dependency>
+			<groupId>com.impetus.kundera.client</groupId>
+			<artifactId>kundera-cassandra</artifactId>
+			<version>${kundera.version}</version>
+		</dependency>
 ```
 
 
