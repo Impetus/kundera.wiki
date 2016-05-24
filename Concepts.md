@@ -3,7 +3,7 @@
 * Entity and embeddable classes must have a default no-argument constructor.
 * Each entity must have a field annotated with @Id. This will be persisted as row key.
 * There must be 1 and only 1 @Id per entity.
-* Primary Key and Column fields type must be according to [supported data types](https://github.com/impetus-opensource/Kundera-Examples/wiki/Data-Types).
+* Primary Key and Column fields type must be according to [supported data types](https://github.com/impetus-opensource/Kundera/wiki/Object-mapper#data-types-supported).
 * All fields annotated with @Embedded and @ElementCollection are stored within the table. e.g. Super column(s)/User Defined Type(s) in cassandra and nested document(s) in MongoDB.
 * Fields annotated with @Embedded and @ElementCollection must be a class annotated with @Embeddable with their class definition. (The JPA way!)
 * Relationship entities annotated with @OneToOne, @OneToMany etc must be another entity class. (All above rules apply to them). They are stored as separate tables and foreign keys are maintained by kundera. (we'll get to that later)
