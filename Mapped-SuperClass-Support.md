@@ -1,11 +1,11 @@
-### Introduction:
+### Introduction
 Mapped super class is used to define state and mapping information that is common to multiple entity classes.For further details refer [github#56](https://github.com/impetus-opensource/Kundera/issues/56)
 
 ### Why Support it ?
 
 In order to become a stronger JPA provider and enable support of traditional normalized schema Kundera has also enabled support of Mapped Superclasses and Inheritance strategy.
 
-### Mapped SuperClass as concrete class :
+### Mapped SuperClass as concrete class 
 
 Sample Transaction use case
 
@@ -154,8 +154,8 @@ Entity Transaction :
         Assert.assertEquals("debit1", debitResults.get(0).getTxId());
 ```
 
-**Benefits** :
+###Benefits 
 - Mapped Superclass and inheritance Strategy will enable the traditional(normalized) relational database migration to NoSQL.
 
-**To-do** :
+###To-Do 
 - Enable join table support
