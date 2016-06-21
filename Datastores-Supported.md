@@ -6,7 +6,7 @@ Kundera (along with Relational databases) currently supports following NoSQL dat
 </tr>
 <tr>
 <td><a href ="http://cassandra.apache.org/" target="_blank">Cassandra</a></td>
-<td>3.x+ & 2.1+ & 2.0.4 & 1.2.9</td>
+<td>3.x+ & 2.1+</td>
 </tr>
 <tr>
 <td><a href ="http://hbase.apache.org/" target="_blank">HBase</a> </td>
