@@ -154,7 +154,10 @@ public class KunderaExample
         user.setLastName("Smith");
         user.setCity("London");
         
-        EntityManagerFactory emf = Persistence.createEntityManagerFactory("cassandra_pu");
+        //enable CQL3
+        Map<String, String> props = new HashMap<>();
+        props.put(CassandraConstants.CQL_VERSION, CassandraConstants.CQL_VERSION_3_0);
+        EntityManagerFactory emf = Persistence.createEntityManagerFactory("cassandra_pu", props);
         EntityManager em = emf.createEntityManager();
         
         em.persist(user);
