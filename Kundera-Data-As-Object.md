@@ -1,4 +1,4 @@
-Are you a non JPA developer but still wish to leverage the capabilities of Kundera ? Kundera always tries to make things simple for users but under the shades of JPA where  user needs to have an understanding of `EntityManagerFactory`, `EntityManager` and many more JPA related things. 
+Are you a non JPA developer but still wish to leverage the capabilities of Kundera? Kundera always tries to make things simple for users but under the shades of JPA where  user needs to have an understanding of `EntityManagerFactory`, `EntityManager` and many more JPA related things. 
  
 We have tried to make things simpler with Kundera - Data As Object. Using Data As Object light weight API, user can perform JPA operations directly on objects rather than creating traditional `EntityManagerFactory`, `EntityManager`.
 
