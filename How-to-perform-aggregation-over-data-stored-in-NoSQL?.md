@@ -86,4 +86,4 @@ For more details, please refer this [test-case](https://github.com/impetus-opens
 ### TO-DO
 
 * Currently aggregate query support is enabled only with Cassandra which need to be extended for other clients as well.
-* Support for clauses like Group by, having, order by, etc. will also be added in subsequent releases. 
+* Support for clauses like `GROUP BY`, `HAVING`, `ORDER BY`, etc. will also be added in subsequent releases. 
