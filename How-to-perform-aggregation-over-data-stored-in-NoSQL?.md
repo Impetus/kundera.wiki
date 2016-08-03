@@ -88,7 +88,7 @@ String avgQuery = "Select avg(p.price) from Product p";
 ```
 
 
-For more details, please refer this [test-case](https://github.com/impetus-opensource/Kundera/blob/9a1d5d9a6692803d97c2de41a1fe88cca16139d5/src/kundera-elastic-search/src/test/java/com/impetus/client/es/ESAggregationTest.java#L33)
+For more details, please refer this [test-case](https://github.com/impetus-opensource/Kundera/blob/9a1d5d9a6692803d97c2de41a1fe88cca16139d5/src/kundera-elastic-search/src/test/java/com/impetus/client/es/ESAggregationTest.java#L33).
 
 ### Client Specific Test cases
 
