@@ -1,6 +1,6 @@
-Are you a non JPA developer but still wish to leverage the capabilities of Kundera? Kundera always tries to make things simple for users but under the shades of JPA where  user needs to have an understanding of `EntityManagerFactory`, `EntityManager` and many more JPA related things. 
+Are you a non-JPA developer but still wish to leverage the capabilities of Kundera? Kundera always tries to make things simple for users but under the shades of JPA where  a user needs to have an understanding of `EntityManagerFactory`, `EntityManager` and many more JPA related things. 
  
-We have tried to make things simpler with Kundera - Data As Object. Using Data As Object light weight API, user can perform JPA operations directly on objects rather than creating traditional `EntityManagerFactory`, `EntityManager`.
+We have tried to make things simpler with Kundera - Data As Object. Using Data As Object lightweight API, user can perform JPA operations directly on objects rather than create traditional `EntityManagerFactory`, `EntityManager`.
 
 
 _**Note:** This is an experimental feature. We would love to hear from you, the valuable feedback._
@@ -41,7 +41,7 @@ To use it, user needs to add the following dependency in `pom.xml` in addition t
 
 ###JSON instead of persistence.xml
 
-Rather than creating a `META-INF/persistence.xml` user needs to add a JSON properties file in classpath.
+Rather than creating a `META-INF/persistence.xml` user needs to add a JSON properties file in the classpath.
 Example: `client-properties.json`:
 
     {
@@ -102,13 +102,13 @@ POJO class needs to **`extends DefaultKunderaEntity<EntityName, IdDatatype>`**. 
 
 ###Basic configuration
 
-Before performing any operation on object, User needs to use `bind()` method.
+Before performing any operation on an object, User needs to use `bind()` method.
 
      User.bind("client-properties.json", User.class);
 
 Internally it will create `EntityManagerFactory` and `EntityManager` instances.
 
-After performing all operations, in the end user needs to use `unbind()` method
+After performing all operations, in the end, user needs to use `unbind()` method
 
      User.unbind();
 
@@ -161,7 +161,7 @@ Refer [Testcase](https://github.com/impetus-opensource/Kundera/blob/trunk/exampl
 
 ##Additional Features:
 
-If a user is using Kundera only for one datastore i.e. all the entities are having same configuration. Then, don't need to repeat same config for all the entity classes. This config should be used:
+If a user is using Kundera only for one datastore i.e. all the entities are having the same configuration. Then, don't need to repeat the same config for all the entity classes. This config should be used:
 
     {
       "all": {
@@ -179,7 +179,7 @@ If a user is using Kundera only for one datastore i.e. all the entities are havi
 
 Data As Object is in **experimental phase**. For polyglot, user needs to add `persistence.xml`(_same Kundera route_). Check [wiki](https://github.com/impetus-opensource/Kundera/wiki/Polyglot-Persistence) for polyglot for more details. 
 
-Additionly in JSON properties file user needs to add `kundera.pu` name as shown below:
+Additionally in JSON properties file user needs to add `kundera.pu` name as shown below:
 
     {
       "com.impetus.kundera.dataasobject.entities.User": {
