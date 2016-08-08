@@ -11,11 +11,11 @@ Spark does not provide the update or delete operation over data. It's a data pro
 
 Kundera provides 4 modules with Spark:
 
-* **spark-core :**
+* **[spark-core](https://github.com/impetus-opensource/Kundera/wiki/Spark-Core-Module) :**
 This is the core module & mandatory for using kundera-spark. Also, it deals with HDFS and FS(CSV & JSON) part.
-* **spark-cassandra :**
+* **[spark-cassandra](https://github.com/impetus-opensource/Kundera/wiki/Spark-Cassandra-Module) :**
 This module is designed for Cassandra. It can be used to read-write and do SQL querying on data in cassandra.
-* **spark-mongodb :** 
+* **[spark-mongodb](https://github.com/impetus-opensource/Kundera/wiki/Spark-MongoDB-Module) :** 
 Similarly, this module is designed for MongoDB.
 * **spark-teradata :** 
 This module is designed for performing read/write operation with Teradata. Currently only read operations are supported in this module, for write operations support will be added soon.
