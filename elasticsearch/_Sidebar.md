@@ -3,6 +3,7 @@
 * [[Elasticsearch as a data store]]<br/>
 * [[Elasticsearch as an index store]]<br/>
 * [[How to perform aggregation over data stored in NoSQL?]]<br/>
+* [[Elasticsearch specific features]]<br/>
 
 <br/>
 <br/>
