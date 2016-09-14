@@ -32,7 +32,6 @@ Primary Key | Index Id
     @Table(name = "BOOK", schema = "esSchema@es-pu")
     public class Book
     {
-
         @Id
         @Column(name = "BOOK_ID")
         private int bookId;
