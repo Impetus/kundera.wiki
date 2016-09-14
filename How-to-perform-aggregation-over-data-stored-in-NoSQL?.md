@@ -3,7 +3,7 @@ From Kundera 2.15.1 onwards, aggregation query can also be executed over the dat
 
 ## Why aggregations are needed?
 
-Aggregations enable basic numerical operations to be directly performed over the field values. However, most of the NoSQL data stores do not provide this support. By using Kundera along with Elasticsearch as indexing data store you can perform these operations.
+Aggregations enable basic numerical operations to be directly performed over the field values. However, most of the NoSQL data stores do not provide this support. By using **Kundera along with Elasticsearch as indexing data store** you can perform these operations.
 
 ## Supported Operations
 
