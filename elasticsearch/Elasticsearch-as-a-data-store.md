@@ -47,7 +47,6 @@ Primary Key | Index Id
         private int numPages;
 
         // getters and setters
-
     }
 
 ###Testcase
