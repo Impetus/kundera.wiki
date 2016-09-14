@@ -23,4 +23,46 @@ Primary Key | Index Id
 		</properties>
 	</persistence-unit>
 
+##Example
 
+###Entity
+
+
+    @Entity
+    @Table(name = "BOOK", schema = "esSchema@es-pu")
+    public class Book
+    {
+
+        @Id
+        @Column(name = "BOOK_ID")
+        private int bookId;
+
+        @Column(name = "TITLE")
+        private String title;
+
+        @Column(name = "AUTHOR")
+        private String author;
+
+        @Column(name = "NUM_PAGES")
+        private int numPages;
+
+        // getters and setters
+
+    }
+
+###Testcase
+
+
+    EntityManagerFactory emf = Persistence.createEntityManagerFactory("es-pu");
+    EntityManager em = emf.createEntityManager();
+   
+    Book b = new Book();
+    b.setBookId(101);
+    b.setAuthor("George R. R. Martin");
+    b.setTitle("A Game of Thrones");
+    b.setNumPages(694);
+
+    em.persist(b);
+
+
+This book object in persisted in Elasticsearch under `esSchema` schema, `BOOK` index with 101 id.
