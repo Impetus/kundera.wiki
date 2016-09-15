@@ -9,7 +9,7 @@ Kundera supported NoSQL databases that can leverage Elasticsearch as an index st
 - Oracle NoSQL
 - Redis
 
-**Note:** Along with client dependency, `Kunderaelastic-search` dependency will be needed. 
+**Note:** Along with client dependency, `Kundera-elastic-search` dependency will be needed. 
 
 
 ##How to use
