@@ -1,6 +1,6 @@
 Elasticseach can be used to store indexes of NoSQL database to perform _faster aggregations_.
 
-Kundera supported NoSQL databases that can leverage Elasticsearch as an index store:
+Kundera supported NoSQL databases that can leverage Elasticsearch as an indexing store:
 
 - Cassandra
 - Hbase
@@ -16,7 +16,7 @@ Kundera supported NoSQL databases that can leverage Elasticsearch as an index st
 
 **Step 1** 
 
-In `persistence.xml` of a specific client user needs to add - 
+In `persistence.xml` of a specific client, user needs to add the following - 
 
     <property name="kundera.indexer.class" value="com.impetus.client.es.index.ESIndexer"/>
 
