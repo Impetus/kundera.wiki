@@ -30,12 +30,36 @@ Add this property in `persistence.xml`
 _**Note:** Make sure client property xml file reside in the classpath._ 
 
 
-##Refresh Elasticsearch indexes immediately after addition of new Data
+##Refresh Elasticsearch indexes immediately after addition/deletion of new Data
+
+By default, indexes in Elasticsearch are not updated immediately after insertion/deletion of data. So count/find query just after insertion of data may lead to wrong results. User needs to set property to tell Kundera to refresh indexes immediately after insertion/deletion of data.
+
+This can be done at two levels:
+
+- Application Level
+- Entity manager Level 
+
+###Application Level
+
+Add this property in `persistence.xml` 
+
+   ```<property name="kundera.es.refresh.indexes" value="true"/>```
+
+or add this at the time of creation of `EntityManagerFactory`. 
+
+Sample code:
+
+      Properties prop = new Properties();
+      prop.put("kundera.es.refresh.indexes", true);
+      EntityManagerFactory emf = Persistence.createEntityManagerFactory("es-refresh-indexes-pu", prop);
+      EntityManager em = emf.createEntityManager();
+
+Check [testcase](
+https://github.com/impetus-opensource/Kundera/blob/79f9aa851623261212a630c7933a32fc8b766f88/src/kundera-elastic-search/src/test/java/com/impetus/client/es/CRUDTestWithRefreshedIndexesViaExternalProperty.java) for more details.
 
 
-By default, indexes in Elasticsearch are not updated immediately after insertion of data. So count/find query just after insertion of data may lead to wrong results.
+###Entity manager Level 
 
-We added a property to update indexes immediately. If user has a usecase to search on newly added data immediately after addition of it, this entity manager level property can be used.
 
     em.setProperty("es.refresh.indexes", true);
 
