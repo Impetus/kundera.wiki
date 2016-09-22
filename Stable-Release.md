@@ -177,7 +177,7 @@ To build a specific module, you need to execute mvn clean install -P{moduleName}
 * elastic-search
 * spark
 
-For example, to build HBase, you need to execute:
+For example to build HBase, you need to execute:
 
 ```
 mvn clean install -Phbase
