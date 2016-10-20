@@ -31,13 +31,13 @@ _**Solution:** Make sure you have added `@javax.persistence.Entity` in your enti
 ##5. No persistence unit found
 
 ```javax.persistence.PersistenceException: No Persistence provider for EntityManager named xxxx
-	at javax.persistence.Persistence.createEntityManagerFactory(Persistence.java:85)`
+	at javax.persistence.Persistence.createEntityManagerFactory(Persistence.java:85)```
 
 _**Solution:** Make sure persistence unit (which you used to create EntityManagerFactory) present in `persistence.xml`._
 
 ##6. Cassandra Java version issue
 
-java.lang.UnsupportedClassVersionError: org/apache/cassandra/thrift/InvalidRequestException : Unsupported major.minor version 52.0 
+```java.lang.UnsupportedClassVersionError: org/apache/cassandra/thrift/InvalidRequestException : Unsupported major.minor version 52.0 ```
 
 _**Solution:** Make sure you are using Java 8 with Kundera 3.5+ and Cassandra 3.x_
 
