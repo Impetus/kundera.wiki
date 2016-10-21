@@ -60,7 +60,7 @@ object ApplicationBuild extends Build {
  val appVersion = "1.0-SNAPSHOT"
  
  val appDependencies = Seq(
- "com.impetus.client" % "kundera-cassandra" % "2.5",
+ "com.impetus.kundera.client" % "kundera-cassandra" % "3.6",
  javaCore
  )
  
@@ -96,8 +96,6 @@ We are now ready to build our persistence code. First step towards that is writi
  <property name="kundera.keyspace" value="KunderaExamples"/>
  <property name="kundera.dialect" value="cassandra"/>
  <property name="kundera.client.lookup.class" value="com.impetus.client.cassandra.thrift.ThriftClientFactory" />
- <property name="kundera.cache.provider.class" value="com.impetus.kundera.cache.ehcache.EhCacheProvider"/>
- <property name="kundera.cache.config.resource" value="/ehcache-test.xml"/>
  </properties>
  </persistence-unit>
 </persistence>
