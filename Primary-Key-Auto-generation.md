@@ -10,7 +10,7 @@ Kundera supports following types of generation strategies:
 
 ## AUTO generation strategy
 
-Only supported for MongoDB and Elasticsearch. To generate primary key using auto-generation strategy, id attribute in the entity must be of String type.
+**Only supported for MongoDB, Kudu and Elasticsearch.** To generate primary key using auto-generation strategy, id attribute in the entity must be of String type.
   
 In order to use Auto-generation strategy, set strategy to `GenerationType.AUTO`. _(This is default in case you don't specify any strategy)_.
 
@@ -33,7 +33,7 @@ public class User
 
 ## SEQUENCE generation strategy
 
-Only supported for Redis client. To generate primary key using Sequence generation strategy, Id attribute in the entity must be one of the java's numeric types.
+**Only supported for Redis client.** To generate primary key using Sequence generation strategy, Id attribute in the entity must be one of the java's numeric types.
   
 In order to use Sequence-generation strategy, set strategy to `GenerationType.SEQUENCE`. Rest attributes are self-explanatory and have their meanings derived from JPA.
 
@@ -75,7 +75,7 @@ public class User
 ```
 
 ## TABLE generation strategy
-Only supported for HBase and Cassandra clients. To generate primary key using Table generation strategy,  Id attribute in the entity must be one of the java's numeric types.
+**Only supported for HBase and Cassandra clients.** To generate primary key using Table generation strategy,  Id attribute in the entity must be one of the java's numeric types.
 
 In order to use Table-generation strategy, set strategy to `GenerationType.TABLE`. Rest attributes are self-explanatory and have their meanings derived from JPA.
 
