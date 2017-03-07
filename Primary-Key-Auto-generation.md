@@ -1,4 +1,4 @@
-Kundera allows you to store objects with generated primary key value in NoSQL. (Currently supported for MongoDB, HBase, Cassandra and Redis).
+Kundera allows you to store objects with generated primary key value in NoSQL. (Currently supported for MongoDB, HBase, Cassandra, Kudu and Redis).
 
 To enable this feature, Entities must have @GeneratedValue annotation along with @Id annotation.
 
