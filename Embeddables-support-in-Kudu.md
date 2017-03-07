@@ -36,9 +36,50 @@ The above embeddable `Address` is stored in `Table: PERSON_EMBED_KUDU` as follow
 
 Columns:
 ```
-personId : String (Primary Key)
+personId : String (Primary Key = true)
 personName: String
 street: String
 city: String
 country: String
 ```
+
+# Support for EmbeddableId
+
+Embeddable objects can also be used as a primary key to define composite primary key in Kudu.
+
+### Metrics.java
+```
+@Entity
+@Table(name = "METRICS", schema = "kudutest@kudu")
+public class Metrics
+{
+    @EmbeddedId
+    private MetricsId id;
+
+    private double value;
+}
+```
+
+### MetricsId.java
+```
+@Embeddable
+public class MetricsId
+{
+    private String host;
+
+    private String metric;
+
+    private long time;
+}
+```
+
+`Table: METRICS` is created in Kudu as follows:
+
+Columns:
+```
+host: String (Primary Key = true)
+metric: String (Primary Key = true)
+time: Int64 (Primary Key = true)
+value: Double
+```
+
