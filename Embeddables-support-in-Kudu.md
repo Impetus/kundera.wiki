@@ -1,4 +1,4 @@
-Support for Embeddable objects has been added to Kundera-Kudu from 3.8 release. Embeddable columns are stored parallel to columns in primary table.
+Support for Embeddable objects has been added to Kundera-Kudu in 3.8 release. Embeddable columns are stored parallel to columns in primary table.
 
 ### EmbeddablePerson.java
 
