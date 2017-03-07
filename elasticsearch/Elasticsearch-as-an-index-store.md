@@ -5,6 +5,7 @@ Kundera supported NoSQL databases that can leverage Elasticsearch as an indexing
 - Cassandra
 - Hbase
 - MongoDB
+- Kudu
 - CouchDB
 - Oracle NoSQL
 - Redis
