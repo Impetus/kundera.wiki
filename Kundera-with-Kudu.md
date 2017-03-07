@@ -42,6 +42,11 @@ To use it, user needs to add the following dependency in pom.xml:
 - **Schema Generation**
  - User can automatically generate schema by using `kundera.ddl.auto.prepare` property in Persistence Unit. Check [Schema-Generation](https://github.com/impetus-opensource/Kundera/wiki/Schema-Generation) for more details.
 
+- **Primary Key Auto Generation**
+ - User can generate primary keys automatically. Check [Primary-Key-Auto-generation](https://github.com/impetus-opensource/Kundera/wiki/Primary-Key-Auto-generation) for more details.
+
+
+
 #Limitation:
 
 - CRUD on simple entities (without relationships, inheritance, embeddable) is possible.
