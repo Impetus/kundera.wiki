@@ -43,6 +43,8 @@ city: String
 country: String
 ```
 
+Check [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-kudu/src/test/java/com/impetus/client/kudu/embeddables/KuduEmbeddableTest.java) for more details.
+
 # Support for EmbeddableId
 
 Embeddable objects can also be used as a primary key to define composite primary key in Kudu.
@@ -83,3 +85,4 @@ time: Int64 (Primary Key = true)
 value: Double
 ```
 
+Check [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-kudu/src/test/java/com/impetus/client/kudu/embeddables/KuduEmbeddableIdTest.java) for more details.
