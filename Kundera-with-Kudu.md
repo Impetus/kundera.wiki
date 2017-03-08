@@ -36,6 +36,8 @@ To use it, user needs to add the following dependency in pom.xml:
 
 - **CRUD** 
  - User can **C**reate, **R**ead, **U**pdate and **D**elete data in Kudu Table using Kundera. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-kudu/src/test/java/com/impetus/client/kudu/crud/KuduCRUDTest.java).
+ - [Embeddables in Kundera Kudu](https://github.com/impetus-opensource/Kundera/wiki/Embeddables-support-in-Kudu)
+
 - **Basic Select Queries**
  - User can perform basic **SELECT** queries with `WHERE` clause. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-kudu/src/test/java/com/impetus/client/kudu/query/KuduQueryTest.java).
 
