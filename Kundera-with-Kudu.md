@@ -47,7 +47,7 @@ To use it, user needs to add the following dependency in pom.xml:
 
 - **Secondary indexes using elasticsearch**
  - User can create secondary indexes using elasticsearch. Check [Elasticsearch as a Index Store
-](https://github.com/impetus-opensource/Kundera/wiki/Primary-Key-Auto-generation) for more details. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-kudu/src/test/java/com/impetus/client/kudu/es/KuduESAggregationTest.java).
+](https://github.com/impetus-opensource/Kundera/wiki/Elasticsearch-as-an-index-store) for more details. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-kudu/src/test/java/com/impetus/client/kudu/es/KuduESAggregationTest.java).
 
 
 #Limitation:
