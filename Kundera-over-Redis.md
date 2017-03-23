@@ -81,7 +81,7 @@ To configure transaction timeout and connection pool size over Redis connection 
 <property name="kundera.transaction.timeout" value="30" /> 
 <property name="kundera.pool.size.max.active" value="10" />
 ```
-* Please refer [RedisTransactionTest](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-redis/src/test/java/com/impetus/client/RedisTransactionTest.java) for usage for JPA transaction test.
+* Please refer [RedisTransactionTest](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-redis/src/test/java/com/impetus/client/RedisTransactionTest.java) for usage for JPA transaction test.
 
 ### CRUD
 
