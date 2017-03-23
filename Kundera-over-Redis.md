@@ -135,7 +135,7 @@ To configure transaction timeout and connection pool size over Redis connection 
 
         results = query.getResultList();
 ```
-* Please refer [RedisQueryTest](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-redis/src/test/java/com/impetus/client/RedisQueryTest.java) for more details over JPA query support.
+* Please refer [RedisQueryTest](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-redis/src/test/java/com/impetus/client/RedisQueryTest.java) for more details over JPA query support.
 
 **_You may also refer [junits](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-redis/src/test/java/com/impetus/client) for more examples._**
 
