@@ -10,7 +10,7 @@
 * HashSet of string
 
 ## JPA Way
-As a JPA provider, Kundera provides support for Redis. It allows to perform CRUD and query operation over Redis in jpa way. Let's look into how to use Kundera over Redis as database.
+As a JPA provider, Kundera provides support for Redis. It allows to perform CRUD and query operation over Redis in JPA way. Let's look into how to use Kundera over Redis as a database.
 
 * **Entity**
 ```
@@ -137,7 +137,7 @@ To configure transaction timeout and connection pool size over Redis connection 
 ```
 * Please refer [RedisQueryTest](https://github.com/impetus-opensource/Kundera/blob/trunk/kundera-redis/src/test/java/com/impetus/client/RedisQueryTest.java) for more details over JPA query support.
 
-**_You may also refer [junits](https://github.com/impetus-opensource/Kundera/tree/trunk/kundera-redis/src/test/java/com/impetus/client) for more examples._**
+**_You may also refer [junits](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-redis/src/test/java/com/impetus/client) for more examples._**
 
 ### Under the hood
-Kundera relies on Hashset for storing entity and builds inverted indexes of non key fields and store them as sorted set to provide JPQL support over non key fields.
+Kundera relies on HashSet for storing entity and builds inverted indexes of non-key fields and store them as Sorted set to provide JPQL support over non-key fields.
