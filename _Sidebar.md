@@ -33,19 +33,19 @@
      * [[Data store Specific Configuration]]
           * [Cassandra](https://github.com/impetus-opensource/Kundera/wiki/Cassandra-Specific-Features)        
           * [MongoDB](https://github.com/impetus-opensource/Kundera/wiki/MongoDB-Specific-Features)
-          * [Neo4j] (https://github.com/impetus-opensource/Kundera/wiki/Neo4J-Specific-Configuration)<br/>
-* [Kundera with Couchdb] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-with--Couchdb)<br/>
-* [Kundera with Elasticsearch] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-Elasticsearch)<br/>
-* [Kundera with HBase] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-HBase)<br/>
-* [Kundera with Kudu] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-Kudu)<br/>
-* [Kundera with MongoDB] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-MongoDB)<br/>
-* [Kundera with OracleNoSQL] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL)<br/>
-* [Kundera with Redis] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-over-Redis)<br/>
-* [Kundera with Spark] (https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-Spark)<br/>
+          * [Neo4j](https://github.com/impetus-opensource/Kundera/wiki/Neo4J-Specific-Configuration)<br/>
+* [Kundera with Couchdb](https://github.com/impetus-opensource/Kundera/wiki/Kundera-with--Couchdb)<br/>
+* [Kundera with Elasticsearch](https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-Elasticsearch)<br/>
+* [Kundera with HBase](https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-HBase)<br/>
+* [Kundera with Kudu](https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-Kudu)<br/>
+* [Kundera with MongoDB](https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-MongoDB)<br/>
+* [Kundera with OracleNoSQL](https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL)<br/>
+* [Kundera with Redis](https://github.com/impetus-opensource/Kundera/wiki/Kundera-over-Redis)<br/>
+* [Kundera with Spark](https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-Spark)<br/>
 * [Extend Kundera](https://github.com/impetus-opensource/Kundera/wiki/Kundera%27s-Client-Extension-Framework)<br/>
 * [[Sample Codes and Examples]]
    * [Datastax Java Driver Support](https://github.com/impetus-opensource/Kundera/wiki/Datastax-java-driver-support-for-Cassandra-using-Kundera)
-* [Blogs and Articles] (https://github.com/impetus-opensource/Kundera/wiki/Blogs--and-Articles)<br/>
+* [Blogs and Articles](https://github.com/impetus-opensource/Kundera/wiki/Blogs--and-Articles)<br/>
 * **Tutorials**<br/>
           * [Kundera with Openshift](https://github.com/impetus-opensource/Kundera/wiki/Deploying-Polyglot-(RDBMS---NoSQL)-Applications-on-Openshift)<br/>
           * [Kundera with Play Framework](https://github.com/impetus-opensource/Kundera/wiki/Using-Kundera-with-Play!-Framework)<br/>
