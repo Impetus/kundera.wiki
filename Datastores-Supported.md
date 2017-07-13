@@ -17,6 +17,10 @@ Kundera (along with Relational databases) currently supports following NoSQL dat
 <td>2.6.x & 3.0.x</td>
 </tr>
 <tr>
+<td><a href ="https://kudu.apache.org/" target="_blank">Apache Kudu</a></td>
+<td>1.2.x</td>
+</tr>
+<tr>
 <td><a href ="http://redis.io/" target="_blank">Redis</a></td>
 <td>2.8.5</td>
 </tr>
@@ -35,10 +39,6 @@ Kundera (along with Relational databases) currently supports following NoSQL dat
 <tr>
 <td><a href ="http://www.elasticsearch.org/" target="_blank">Elastic Search</a></td>
 <td>2.3.x</td>
-</tr>
-<tr>
-<td><a href ="https://kudu.apache.org/" target="_blank">Apache Kudu</a></td>
-<td>1.2.x</td>
 </tr>
 </table>
 ***
