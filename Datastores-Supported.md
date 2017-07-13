@@ -36,6 +36,10 @@ Kundera (along with Relational databases) currently supports following NoSQL dat
 <td><a href ="http://www.elasticsearch.org/" target="_blank">Elastic Search</a></td>
 <td>2.3.x</td>
 </tr>
+<tr>
+<td><a href ="https://kudu.apache.org/" target="_blank">Apache Kudu</a></td>
+<td>1.2.x</td>
+</tr>
 </table>
 ***
 
