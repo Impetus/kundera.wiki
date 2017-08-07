@@ -25,7 +25,7 @@ We are going to give an example on persisting an object into Cassandra. But you 
 		<dependency>
 			<groupId>com.impetus.kundera.client</groupId>
 			<artifactId>kundera-cassandra</artifactId>
-			<version>3.4</version>
+			<version>3.9</version>
 		</dependency>
 	</dependencies>
 	<build>
@@ -33,8 +33,8 @@ We are going to give an example on persisting an object into Cassandra. But you 
 			<plugin>
 				<artifactId>maven-compiler-plugin</artifactId>
 				<configuration>
-					<source>1.7</source>
-					<target>1.7</target>
+					<source>1.8</source>
+					<target>1.8</target>
 				</configuration>
 			</plugin>
 		</plugins>
