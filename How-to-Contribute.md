@@ -49,4 +49,6 @@ Create sample projects using Kundera. For example, you can create sample web app
 
 ### Add support for new data source
 
-Check Kundera supported [databases](https://github.com/impetus-opensource/Kundera/wiki/Datastores-Supported). You can pick any new data source. Check out our newly created Kudu [client](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-kudu) and it's [wiki](https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-Kudu) to get idea of the source code as Kudu client has less features so easy to understand. 
+Check Kundera supported [databases](https://github.com/impetus-opensource/Kundera/wiki/Datastores-Supported) and [Kundera's Client Extension Framework](https://github.com/impetus-opensource/Kundera/wiki/Kundera's-Client-Extension-Framework) for technical details on adding a new datasource. Check out our newly created Kudu [client](https://github.com/impetus-opensource/Kundera/tree/trunk/src/kundera-kudu) and it's [wiki](https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-Kudu) to get idea of the source code as Kudu client has less features so it's easier to understand. 
+
+
