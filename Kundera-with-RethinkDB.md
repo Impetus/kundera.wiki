@@ -1,4 +1,4 @@
-### _This is an experimental feature. We encourage community to [contribute](https://github.com/impetus-opensource/Kundera/wiki/How-to-Contribute#contribution-guidelines) in the development and testing of it._ 
+### _This is an experimental feature. We encourage the community to [contribute](https://github.com/impetus-opensource/Kundera/wiki/How-to-Contribute#contribution-guidelines) to the development and testing of it._ 
 ------------------------------
 
 # RethinkDB 
@@ -11,7 +11,7 @@ Being a JPA provider, Kundera provides support for RethinkDB. Kundera maps _JPA 
 
 ![](https://docs.google.com/drawings/d/1DP0QSwJOybsBrQGwqc0lknZPIAXk8BFVaC19jfw47wg/pub?w=578&h=238)
 
-To use it, user needs to add the following dependency in pom.xml:
+To use it, the user needs to add the following dependency in pom.xml:
 
     <dependency>
          <groupId>com.impetus.kundera.client</groupId>
