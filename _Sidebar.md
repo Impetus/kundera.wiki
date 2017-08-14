@@ -38,6 +38,7 @@
 * [Kundera with Elasticsearch](https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-Elasticsearch)<br/>
 * [Kundera with HBase](https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-HBase)<br/>
 * [Kundera with Kudu](https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-Kudu)<br/>
+* [Kundera with RethinkDB](https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-RethinkDB)<br/>
 * [Kundera with MongoDB](https://github.com/impetus-opensource/Kundera/wiki/Kundera-with-MongoDB)<br/>
 * [Kundera with OracleNoSQL](https://github.com/impetus-opensource/Kundera/wiki/Kundera-OracleNoSQL)<br/>
 * [Kundera with Redis](https://github.com/impetus-opensource/Kundera/wiki/Kundera-over-Redis)<br/>
