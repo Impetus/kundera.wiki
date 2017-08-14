@@ -37,6 +37,10 @@ Kundera (along with Relational databases) currently supports following NoSQL dat
 <td>1.5.0+</td>
 </tr>
 <tr>
+<td><a href ="https://rethinkdb.com/" target="_blank">RethinkDB</a> </td>
+<td>2.3.5</td>
+</tr>
+<tr>
 <td><a href ="http://www.elasticsearch.org/" target="_blank">Elastic Search</a></td>
 <td>2.3.x</td>
 </tr>
