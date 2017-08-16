@@ -37,7 +37,7 @@ To use it, you need to have the following dependency in your pom.xml.
         // setters and getters. 
         }
 
-###Persistence unit configuration
+### Persistence unit configuration
 
         <persistence-unit name="mongo_pu">
                 <provider>com.impetus.kundera.KunderaPersistence</provider>
@@ -81,7 +81,7 @@ Insert, Find, Update and Remove operations are straightforward
         em.close();
         emf.close();
 
-##Queries
+## Queries
 
 * **Find by key**
  
@@ -108,6 +108,6 @@ Insert, Find, Update and Remove operations are straightforward
 
 For more details find this [testcase](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-mongo/src/test/java/com/impetus/client/crud/PersonMongoTest.java).
 
-###GeoSpatial Queries
+### GeoSpatial Queries
 
 Kundera also supports GeoSpatial querying and that too in JPA way. Please find [junits](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-mongo/src/test/java/com/impetus/client/gis/MongoGISTest.java) for more details.
