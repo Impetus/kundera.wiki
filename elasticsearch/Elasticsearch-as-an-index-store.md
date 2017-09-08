@@ -13,7 +13,7 @@ Kundera supported NoSQL databases that can leverage Elasticsearch as an indexing
 **Note:** Along with client dependency, `Kundera-elastic-search` dependency will be needed. 
 
 
-##How to use
+## How to use
 
 **Step 1** 
 
@@ -41,6 +41,6 @@ Example:
 
 All set for strong indexes in Elasticsearch.
 
-##Aggregation on NoSQL data using Kundera Elasticsearch
+## Aggregation on NoSQL data using Kundera Elasticsearch
 
 [How to perform aggregation over data stored in NoSQL?](https://github.com/impetus-opensource/Kundera/wiki/How-to-perform-aggregation-over-data-stored-in-NoSQL%3F)
