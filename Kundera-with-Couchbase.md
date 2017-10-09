@@ -1,6 +1,6 @@
 # Apache Couchbase
 
-Couchbase Server (https://developer.couchbase.com/documentation/server/current/introduction/intro.html) is an open source, distributed, NoSQL document-oriented database. It exposes a fast key-value store with managed cache for submillisecond data operations, purpose-built indexers for fast queries and a query engine for executing SQL-like queries.
+[Couchbase Server](https://developer.couchbase.com/documentation/server/current/introduction/intro.html) is an open source, distributed, NoSQL document-oriented database. It exposes a fast key-value store with managed cache for submillisecond data operations, purpose-built indexers for fast queries and a query engine for executing SQL-like queries.
 
 # Support
 
