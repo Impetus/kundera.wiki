@@ -103,16 +103,16 @@ To use it, user needs to add the following dependency in pom.xml:
 # Features:
 
 - **CRUD** 
- - User can **C**reate, **R**ead, **U**pdate and **D**elete data in CouchBase Buckets using Kundera. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-couchbase/src/test/java/com/impetus/client/couchbase/crud/CouchbaseCRUDTest.java).
+  - User can **C**reate, **R**ead, **U**pdate and **D**elete data in Couchbase Buckets using Kundera. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-couchbase/src/test/java/com/impetus/client/couchbase/crud/CouchbaseCRUDTest.java).
 
 - **Basic Select Queries**
- - User can perform basic **SELECT** queries with `WHERE` clause. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-couchbase/src/test/java/com/impetus/client/couchbase/query/CouchbaseQueryTest.java#L87).
+  - User can perform basic **SELECT** queries with `WHERE` clause. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-couchbase/src/test/java/com/impetus/client/couchbase/query/CouchbaseQueryTest.java#L87).
 
 - **Native Queries**
- - Native queries can also be performed using `entityManager.createNativeQuery()` method. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-couchbase/src/test/java/com/impetus/client/couchbase/query/CouchbaseQueryTest.java#L74).
+  - Native queries can also be performed using `entityManager.createNativeQuery()` method. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-couchbase/src/test/java/com/impetus/client/couchbase/query/CouchbaseQueryTest.java#L74).
 
 - **Schema Generation**
- - User can automatically generate schema by using `kundera.ddl.auto.prepare` property in Persistence Unit. Check [Schema Generation](https://github.com/impetus-opensource/Kundera/wiki/Schema-Generation) for more details.
+  - User can automatically generate schema by using `kundera.ddl.auto.prepare` property in Persistence Unit. Check [Schema Generation](https://github.com/impetus-opensource/Kundera/wiki/Schema-Generation) for more details.
 
 # Limitations:
 
