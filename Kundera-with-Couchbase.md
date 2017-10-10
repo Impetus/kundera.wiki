@@ -103,7 +103,7 @@ To use it, user needs to add the following dependency in pom.xml:
 # Features:
 
 - **CRUD** 
- - User can **C**reate, **R**ead, **U**pdate and **D**elete data in RethinkDB Table using Kundera. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-couchbase/src/test/java/com/impetus/client/couchbase/crud/CouchbaseCRUDTest.java).
+ - User can **C**reate, **R**ead, **U**pdate and **D**elete data in CouchBase Buckets using Kundera. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-couchbase/src/test/java/com/impetus/client/couchbase/crud/CouchbaseCRUDTest.java).
 
 - **Basic Select Queries**
  - User can perform basic **SELECT** queries with `WHERE` clause. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-couchbase/src/test/java/com/impetus/client/couchbase/query/CouchbaseQueryTest.java#L87).
