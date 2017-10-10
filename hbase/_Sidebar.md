@@ -6,7 +6,7 @@
 <br/>
 
 
-**[Kundera Wiki Home] (https://github.com/impetus-opensource/Kundera/wiki)**
+**[Kundera Wiki Home](https://github.com/impetus-opensource/Kundera/wiki)**
 
 
 
