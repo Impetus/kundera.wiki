@@ -52,8 +52,16 @@ Consider this `Person` Entity `TEST_DB` database.
       "kundera_enity": "person"
     }
 
-with primary key **`person_101`**
+with primary key **`person_101`** in **`TEST_DB`** bucket.
 
+_Did you observe an extra key `kundera_enity`_?
+
+This key is used while JPA querying. 
+
+
+
+
+### Dependency
 
 To use it, user needs to add the following dependency in pom.xml:
 
