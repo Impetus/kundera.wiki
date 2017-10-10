@@ -30,3 +30,4 @@ Where `kunderaCouchbaseTest.xml` is your xml file.
        </datastores>
     </clientProperties>
 
+Refer [kunderaCouchbaseTest.xml](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-couchbase/src/test/resources/kunderaCouchbaseTest.xml).
