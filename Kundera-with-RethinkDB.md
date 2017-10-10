@@ -36,13 +36,13 @@ To use it, the user needs to add the following dependency in pom.xml:
 # Features:
 
 - **CRUD** 
- - User can **C**reate, **R**ead, **U**pdate and **D**elete data in RethinkDB Table using Kundera. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-rethinkdb/src/test/java/com/impetus/client/rethink/crud/RethinkCRUDTest.java).
+  - User can **C**reate, **R**ead, **U**pdate and **D**elete data in RethinkDB Table using Kundera. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-rethinkdb/src/test/java/com/impetus/client/rethink/crud/RethinkCRUDTest.java).
 
 - **Basic Select Queries**
- - User can perform basic **SELECT** queries with `WHERE` clause. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-rethinkdb/src/test/java/com/impetus/client/rethink/query/RethinkQueryTest.java).
+  - User can perform basic **SELECT** queries with `WHERE` clause. Refer [test-case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-rethinkdb/src/test/java/com/impetus/client/rethink/query/RethinkQueryTest.java).
 
 - **Schema Generation**
- - User can automatically generate schema by using `kundera.ddl.auto.prepare` property in Persistence Unit. Check [Schema Generation](https://github.com/impetus-opensource/Kundera/wiki/Schema-Generation) for more details.
+  - User can automatically generate schema by using `kundera.ddl.auto.prepare` property in Persistence Unit. Check [Schema Generation](https://github.com/impetus-opensource/Kundera/wiki/Schema-Generation) for more details.
 
 # Limitation:
 
