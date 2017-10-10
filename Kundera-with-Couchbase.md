@@ -23,7 +23,7 @@ Object | Document
 
 ### Lets understand with an example.
 
-Consider this `Person` Entity `TEST_DB` database.
+Consider this `Person` entity in `TEST_DB` database.
 
     @Entity
     public class Person
@@ -53,7 +53,7 @@ Consider this `Person` Entity `TEST_DB` database.
       "id": "101",
       "name": "Dev",
       "age": 25,
-      "kundera_enity": "person"
+      "kundera_enity": "Person"
     }
 
 with primary key **`person_101`** in **`TEST_DB`** bucket.
