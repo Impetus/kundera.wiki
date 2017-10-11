@@ -120,4 +120,7 @@ To use it, user needs to add the following dependency in pom.xml:
 - CRUD on simple entities (without embeddables, relationships and inheritance) is possible.
 - Only queries with `WHERE` clause are allowed.
 
+# ToDo:
 
+- Externalize different ports and timeouts.
+- Support secondary indexes.
