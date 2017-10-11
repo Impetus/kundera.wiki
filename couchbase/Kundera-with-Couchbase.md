@@ -99,6 +99,7 @@ To use it, user needs to add the following dependency in pom.xml:
 		</properties>
 	</persistence-unit>
 
+`kundera.username` and `kundera.password` are credentials for cluster-wide operations.
 
 # Features:
 
