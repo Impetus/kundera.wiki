@@ -1,11 +1,11 @@
 Batch insert/update is an important feature keeping use cases of NoSQL and system's performance in mind.
 
-##Feature Available
+## Feature Available
 
 MongoDB, from version 2.6 has native support available for performing bulk operations. Kundera also enabled this support via its kundera-mongo module.
 
-##How to Use 
-####Persistence.xml
+## How to Use 
+#### Persistence.xml
 
  Modify persistence.xml to add a property:
 
@@ -14,7 +14,7 @@ MongoDB, from version 2.6 has native support available for performing bulk opera
 You can configure value as required batch size.
 
 
-####Order of Bulk Operation
+#### Order of Bulk Operation
 
 MongoDB categorizes Bulk operations as : 
 
@@ -33,8 +33,8 @@ Also, by default, operations in MongoDB will be performed with ACKNOWLEDGED Writ
     em.setProperty(MongoDBClientProperties.WRITE_CONCERN, WriteConcern.UNACKNOWLEDGED);
 
 
-##Sample Example
+## Sample Example
 [MongoBatchProcessorTest](https://github.com/impetus-opensource/Kundera/blob/b5c61bb727993d13085c8474019ba67e822185f2/src/kundera-mongo/src/test/java/com/impetus/client/crud/MongoBatchProcessorTest.java). 
 
-##Under the Hood 
+## Under the Hood 
 Kundera uses methods of `BulkWriteOperation` from `Mongo Java Driver` to perform this bulk insert & update.
