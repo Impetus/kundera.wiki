@@ -30,7 +30,17 @@ Feel free to use any database. Let [us](https://gitter.im/impetus-opensource/Kun
 
 # How to use
 
-Add **`kundera-ethereum.properties`** file in the classpath. You need to put following properties in this file - 
+### Add dependency  
+
+    <dependency>
+         <groupId>com.impetus.kundera.client</groupId>
+         <artifactId>kundera-ethereum</artifactId>
+         <version>${kundera.version}</version>
+    </dependency>
+
+### Add **`kundera-ethereum.properties`** file in the classpath
+
+You need to put following properties in this file - 
 
 **Database specific properties:**
 
@@ -49,9 +59,36 @@ Add **`kundera-ethereum.properties`** file in the classpath. You need to put fol
   - Using Infura end point. e.g. `https://mainnet.infura.io/<your-token>` 
   - `ethereum.node.os` (optional) - Set `windows`, only needed if you are using IPC socket file to connect in the above property and its located on windows OS.
 
-_Check sample [here](https://github.com/impetus-opensource/Kundera/blob/trunk/examples/basic-examples/kundera-ethereum-example/src/main/resources/kundera-ethereum.properties)._
+_Check sample properties file [here](https://github.com/impetus-opensource/Kundera/blob/trunk/examples/basic-examples/kundera-ethereum-example/src/main/resources/kundera-ethereum.properties)._
 
-That's it! Start importing data now.
+**That's it! Start importing data now.**
+
+- To import all the data starting from genesis block:
+
+      BlockchainImporter importer = BlockchainImporter.initialize();
+      importer.importUptoLatestBlock();
+
+
+- To import all the data starting from 1000000th block:
+
+      BlockchainImporter importer = BlockchainImporter.initialize();
+      importer.importUptoLatestBlock(BigInteger.valueOf(1000000));
+
+- To import all the data starting from 1000000th to 2000000th block:
+
+      BlockchainImporter importer = BlockchainImporter.initialize();
+      importer.importBlocks(BigInteger.valueOf(1000000), BigInteger.valueOf(2000000));
+
+
+### Sync upcoming blocks
+
+You can also opt for saving upcoming blocks:
+
+     BlockchainImporter importer = BlockchainImporter.initialize();
+     importer.importUptoLatestAndSyncNewBlocks();
+
+
+Check [testcase](https://github.com/impetus-opensource/Kundera/blob/trunk/examples/basic-examples/kundera-ethereum-example/src/main/java/com/impetus/kundera/KunderaEthereumImporterTest.java) for more features.
 
 
 
