@@ -30,7 +30,28 @@ Feel free to use any database. Let [us](https://gitter.im/impetus-opensource/Kun
 
 # How to use
 
-- Add 
+Add **`kundera-ethereum.properties`** file in the classpath. You need to put following properties in this file - 
+
+**Database specific properties:**
+
+- `database.type` - Mention database type like MongoDB, HBase, etc. 
+- `database.host` - IP address or hostname of the database
+- `database.port` - port number of the database
+- `database.name` - Name of the database in which you want to store `Block` and `Transaction` Table. 
+- `schema.auto.generate` (optional) - Set true, if you want Kundera to create database and tables for you.
+- `schema.drop.existing` (optional) - Set true, if you want Kundera to delete existing database and tables for you.
+
+**Ethereum specific properties:**
+
+- `ethereum.node.endpoint` - There are 3 options here
+  - Using RPC HTTP end point. e.g. `http://localhost:8545/`
+  - Using IPC socket file location. e.g. `/home/dev/ethereum/geth.ipc`
+  - Using Infura end point. e.g. `https://mainnet.infura.io/<your-token>` 
+  - `ethereum.node.os` (optional) - Set `windows`, only needed if you are using IPC socket file to connect in the above property and its located on windows OS.
+
+_Check sample [here](https://github.com/impetus-opensource/Kundera/blob/trunk/examples/basic-examples/kundera-ethereum-example/src/main/resources/kundera-ethereum.properties)._
+
+That's it! Start importing data now.
 
 
 
