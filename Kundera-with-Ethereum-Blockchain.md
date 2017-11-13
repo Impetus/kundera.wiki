@@ -63,6 +63,8 @@ _Check sample properties file [here](https://github.com/impetus-opensource/Kunde
 
 **That's it! Start importing data now.**
 
+### Import data 
+
 - To import all the data starting from genesis block:
 
       BlockchainImporter importer = BlockchainImporter.initialize();
@@ -80,7 +82,7 @@ _Check sample properties file [here](https://github.com/impetus-opensource/Kunde
       importer.importBlocks(BigInteger.valueOf(1000000), BigInteger.valueOf(2000000));
 
 
-### Sync upcoming blocks
+### Sync with upcoming blocks
 
 You can also opt for saving upcoming blocks:
 
@@ -91,7 +93,17 @@ You can also opt for saving upcoming blocks:
 Check [testcase](https://github.com/impetus-opensource/Kundera/blob/trunk/examples/basic-examples/kundera-ethereum-example/src/main/java/com/impetus/kundera/KunderaEthereumImporterTest.java) for more features.
 
 
+### JPA queries
 
+After importing data, JPA queries can be performed using normal Kundera way.
+Sample:
+
+    Query query = em.createQuery(
+                "Select t.gas,t.gasPrice from Transaction t where t.blockNumber='0x455a56' and t.from='0x6c15291028d082e1b9358e19f15c83b9c54f2b35'");
+    List<Transaction> results = query.getResultList();
+
+## Sample project
+[kundera-ethereum-example](https://github.com/impetus-opensource/Kundera/tree/trunk/examples/basic-examples/kundera-ethereum-example)
 
 
 
