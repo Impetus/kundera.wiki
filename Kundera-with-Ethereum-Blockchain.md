@@ -1,5 +1,3 @@
-## _This is an experimental feature_. 
-
 ## Ethereum
 
 [Ethereum](https://www.ethereum.org) is a decentralized platform that runs smart contracts: applications that run exactly as programmed without any possibility of downtime, censorship, fraud or third party interference.
