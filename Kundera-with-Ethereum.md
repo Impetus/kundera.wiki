@@ -40,8 +40,10 @@ You need to put following properties in this file -
 
 - `database.type` - Mention database type like MongoDB, HBase, etc. 
 - `database.host` - IP address or hostname of the database
-- `database.port` - port number of the database
+- `database.port` - Port number of the database
 - `database.name` - Name of the database in which you want to store `Block` and `Transaction` Table. 
+- `database.username` (optional) - Username of the database
+- `database.password` (optional) - Password of the database
 - `schema.auto.generate` (optional) - Set true, if you want Kundera to create database and tables for you.
 - `schema.drop.existing` (optional) - Set true, if you want Kundera to delete existing database and tables for you.
 
