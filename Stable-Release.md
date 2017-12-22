@@ -123,6 +123,11 @@ Add dependency for Kundera (_as given below_) under dependencies section. Includ
    <artifactId>kundera-rethinkdb</artifactId>
    <version>3.12</version>
 </dependency>
+ <dependency>
+   <groupId>com.impetus.kundera.client</groupId>
+   <artifactId>kundera-ethereum</artifactId>
+   <version>3.12</version>
+ </dependency>
 ```
 
 ## 2. Build From Source
@@ -147,6 +152,7 @@ Kundera is a maven based project and it contains following modules:
 * kundera-couchdb
 * kundera-kudu
 * kundera-rethinkdb
+* kundera-ethereum
 * kundera-spark
    *  kundera-spark-cassandra
    *  kundera-spark-mongo
@@ -190,6 +196,7 @@ To build a specific module, you need to execute mvn clean install -P{moduleName}
 * rethinkdb
 * elastic-search
 * spark
+* ethereum
 
 For example to build HBase, you need to execute:
 
