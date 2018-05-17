@@ -39,7 +39,7 @@ To use it, user needs to add the following dependency in `pom.xml` in addition t
          <version>${kundera.version}</version>
     </dependency>
 
-###JSON instead of persistence.xml
+### JSON instead of persistence.xml
 
 Rather than creating a `META-INF/persistence.xml` user needs to add a JSON properties file in the classpath.
 Example: `client-properties.json`:
@@ -56,7 +56,7 @@ Example: `client-properties.json`:
         }
     }
 
-###Minor Change in POJO 
+### Minor Change in POJO 
 
 POJO class needs to **`extends DefaultKunderaEntity<EntityName, IdDatatype>`**. All the remaining things are same.
 
@@ -100,7 +100,7 @@ POJO class needs to **`extends DefaultKunderaEntity<EntityName, IdDatatype>`**. 
         // Getters & Setters
     }
 
-###Basic configuration
+### Basic configuration
 
 Before performing any operation on an object, User needs to use `bind()` method.
 
@@ -114,9 +114,9 @@ After performing all operations, in the end, user needs to use `unbind()` method
 
 Internally this will close instances of `EntityManagerFactory` and `EntityManager`.
 
-##Supported Operation :
+## Supported Operation :
 
-###CRUD
+### CRUD
 
      User.bind("client-properties.json", User.class);
 
@@ -142,7 +142,7 @@ Internally this will close instances of `EntityManagerFactory` and `EntityManage
 
 Refer [Testcase](https://github.com/impetus-opensource/Kundera/blob/trunk/examples/data-as-object-example/src/test/java/com/impetus/kundera/dataasobject/crud/CassandraCRUDTest.java) for more Details.
 
-###Query
+### Query
 
 **JPA Query:**
 
@@ -159,7 +159,7 @@ Native queryies (_e.g. CQL queries for cassandra_) can be done using `query()` m
 Refer [Testcase](https://github.com/impetus-opensource/Kundera/blob/trunk/examples/data-as-object-example/src/test/java/com/impetus/kundera/dataasobject/query/CassandraQueryTest.java) for more Details.
 
 
-##Additional Features:
+## Additional Features:
 
 If a user is using Kundera only for one datastore i.e. all the entities are having the same configuration. Then, don't need to repeat the same config for all the entity classes. This config should be used:
 
@@ -175,7 +175,7 @@ If a user is using Kundera only for one datastore i.e. all the entities are havi
       }
     }
 
-##Polyglot
+## Polyglot
 
 Data As Object is in **experimental phase**. For polyglot, user needs to add `persistence.xml`(_same Kundera route_). Check [wiki](https://github.com/impetus-opensource/Kundera/wiki/Polyglot-Persistence) for polyglot for more details. 
 
@@ -195,7 +195,7 @@ Additionally in JSON properties file user needs to add `kundera.pu` name as show
 
 Refer [Testcase](https://github.com/impetus-opensource/Kundera/blob/trunk/examples/data-as-object-example/src/test/java/com/impetus/kundera/dataasobject/polyglot/PolyglotTest.java) for more Details.
 
-##Limitation
+## Limitation
 
 - Working fine for simple entities. Not tested for embedded entities, entities having relations(e.g. _one to many_).
 - Transactions are not supported.
