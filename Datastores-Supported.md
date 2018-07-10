@@ -45,7 +45,10 @@ Kundera (along with Relational databases) currently supports following NoSQL dat
 <td>2.3.x</td>
 </tr>
 </table>
-***
+
+
+
+Additionally, Spark enabled support for Hive, Teradata, HDFS, CSV is also supported.
 
  
 
