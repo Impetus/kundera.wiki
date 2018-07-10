@@ -1,3 +1,41 @@
+## Release 3.13
+### Github Bug Fixes:
+1. https://github.com/Impetus/Kundera/issues/987
+2. https://github.com/Impetus/Kundera/issues/1000
+3. https://github.com/Impetus/Kundera/issues/1003
+4. https://github.com/Impetus/Kundera/issues/1005
+
+## Release 3.12
+### Github Bug Fixes:
+1. https://github.com/impetus-opensource/Kundera/issues/974
+2. https://github.com/impetus-opensource/Kundera/issues/977
+3. https://github.com/impetus-opensource/Kundera/issues/979
+
+## Release 3.11
+### Github Bug Fixes:
+1. https://github.com/impetus-opensource/Kundera/issues/833
+2. https://github.com/impetus-opensource/Kundera/issues/958
+3. https://github.com/impetus-opensource/Kundera/issues/967
+4. https://github.com/impetus-opensource/Kundera/issues/972
+
+## Release 3.10
+### Github Bug Fixes:
+1. https://github.com/impetus-opensource/Kundera/issues/805
+2. https://github.com/impetus-opensource/Kundera/issues/943
+3. https://github.com/impetus-opensource/Kundera/issues/953
+
+## Release 3.9
+### Github Bug Fixes:
+1. https://github.com/impetus-opensource/Kundera/issues/928
+2. https://github.com/impetus-opensource/Kundera/issues/930
+3. https://github.com/impetus-opensource/Kundera/issues/931
+4. https://github.com/impetus-opensource/Kundera/issues/932
+5. https://github.com/impetus-opensource/Kundera/issues/933
+6. https://github.com/impetus-opensource/Kundera/issues/935
+7. https://github.com/impetus-opensource/Kundera/issues/936
+
+
+
 ## Release 3.8
 ### Github Bug Fixes:
 1. https://github.com/impetus-opensource/Kundera/issues/892
@@ -75,7 +113,7 @@
 
 ## Release 3.1
 ### Github Bug Fixes:
-1. https://github.com/impetus-opensource/Kundera/issues/782​
+1. https://github.com/impetus-opensource/Kundera/issues/782
 1. https://github.com/impetus-opensource/Kundera/issues/781
 1. https://github.com/impetus-opensource/Kundera/issues/780
 1. https://github.com/impetus-opensource/Kundera/issues/778
@@ -395,15 +433,15 @@
 
 ## Release 2.2
 
-1. Issue 136 - JPQL queries without WHERE clause or parameters fail
-1. Issue 135 - MongoDB: enable WriteConcern, Safe mode and other properties on operation level. 
-1. Issue 133 - Externalize the database connection configuration 
-1. Issue 132 - problem in loading entity metadata when giving class name in class tag of persistence.xml
-1. Issue 130 - Row not fully deleted from cassandra on em.remove(obj) - then cannot reinsert row with same key
+1. https://github.com/Impetus/Kundera/issues/136
+1. https://github.com/Impetus/Kundera/issues/135
+1. https://github.com/Impetus/Kundera/issues/133
+1. https://github.com/Impetus/Kundera/issues/132
+1. https://github.com/Impetus/Kundera/issues/130
 
 ## Release 2.1
  
-1. https://github.com/impetus-opensource/Kundera/issues/90
+1.    https://github.com/impetus-opensource/Kundera/issues/90
 1.    https://github.com/impetus-opensource/Kundera/issues/91
 1.    https://github.com/impetus-opensource/Kundera/issues/92
 1.    https://github.com/impetus-opensource/Kundera/issues/93
