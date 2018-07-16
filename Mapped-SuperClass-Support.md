@@ -154,8 +154,8 @@ Entity Transaction :
         Assert.assertEquals("debit1", debitResults.get(0).getTxId());
 ```
 
-###Benefits 
+### Benefits 
 - Mapped Superclass and inheritance Strategy will enable the traditional(normalized) relational database migration to NoSQL.
 
-###To-Do 
+### To-Do 
 - Enable join table support
