@@ -10,7 +10,7 @@ Table Name  | Index Type
 Primary Key | Index Id
 
 
-##Persistence unit configuration
+## Persistence unit configuration
 
 	<persistence-unit name="es-pu">
 		<provider>com.impetus.kundera.KunderaPersistence</provider>
@@ -23,9 +23,9 @@ Primary Key | Index Id
 		</properties>
 	</persistence-unit>
 
-##Example
+## Example
 
-###Entity
+### Entity
 
 
     @Entity
@@ -48,7 +48,7 @@ Primary Key | Index Id
         // getters and setters
     }
 
-###Testcase
+### Testcase
 
 
     EntityManagerFactory emf = Persistence.createEntityManagerFactory("es-pu");
