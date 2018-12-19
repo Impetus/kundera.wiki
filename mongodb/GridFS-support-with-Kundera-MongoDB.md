@@ -1,6 +1,6 @@
 ## GridFS
 
-[GridFS] (http://docs.mongodb.org/manual/core/gridfs/) is a MongoDB specification for storing and retrieving files that exceed the _BSON-document size limit of 16MB_.
+[GridFS](http://docs.mongodb.org/manual/core/gridfs/) is a MongoDB specification for storing and retrieving files that exceed the _BSON-document size limit of 16MB_.
 
 Instead of storing a file in a single document, GridFS divides a file into chunks and stores each of those chunks as a separate document. By default, GridFS limits chunk size to 255k. GridFS uses two collections to store files. One collection stores the file chunks, and the other stores file metadata.
 
@@ -42,7 +42,7 @@ Other fields (id, title) are saved in `metadata` of `GridFSInputFile`
 
 ## CRUD and Querying 
 
-Refer this [test case] (https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-mongo/src/test/java/com/impetus/client/crud/gfs/GridFSTest.java).
+Refer this [test case](https://github.com/impetus-opensource/Kundera/blob/trunk/src/kundera-mongo/src/test/java/com/impetus/client/crud/gfs/GridFSTest.java).
 
 ## Limitation
 * CRUD on simple entities (without relationships, inheritance, embeddable) is possible.
